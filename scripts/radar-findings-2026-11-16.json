@@ -1,0 +1,44 @@
+{
+  "cycle_date": "2026-11-16",
+  "source": "radar-log-to-findings (daily Market Radar log)",
+  "professions": [
+    {
+      "slug": "realtor",
+      "items": [
+        {
+          "id": "radar-2026-11-10-realtor-zia3wu",
+          "date": "2026-11-10",
+          "headline": "BLS CPI за октябрь — +0,4% за месяц и core +0,3%: выше прогноза, годовой ставки нет, ФРС смотрит на декабрьское повышение",
+          "so_what": "headline +0,4% м/м (в сентябре +0,6%, консенсус +0,3%), core +0,3% м/м — выше ожиданий. 12-месячный темп BLS НЕ публикует: данные за октябрь 2025 не собирались из-за прошлогоднего шатдауна. Это последний CPI перед заседанием ФРС 8–9 декабря; до релиза трейдеры почти уверенно ждали повышения на четверть пункта в декабре (WSJ), а губернатор Waller заявил ночью, что при core около 0,3%+ стоит рассмотреть более крупное повышение.",
+          "source_url": "",
+          "impact": -1,
+          "reason": "риск растёт для ставко-чувствительных профессий · BLS, Consumer Price Index — October 2026, 10.11.2026 (пересказ WSJ, 10.11.2026; USA Today, 10.11.2026)",
+          "task": {
+            "title": "Run your active pipeline at a higher-rate scenario: note which buyers would stall if the Fed hikes in December, and draft a plain-English rate explainer for them",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "graphic-designer",
+      "items": [
+        {
+          "id": "radar-2026-11-09-graphic-designer-117oi1j",
+          "date": "2026-11-09",
+          "headline": "Remote Labor Index — Claude Fable 5.2 закрывает 41,3% реальных фриланс-проектов, вдвое выше следующего",
+          "so_what": "240 реальных проектов с Upwork от 358 верифицированных фрилансеров, суммарно ~$144 000, в среднем $632,60 и ~29 часов человеческой работы; оценку делают эксперты-люди, не AI-судьи. Fable 5.2 — 41,3% проектов на уровне, который клиент бы принял; Opus 5.5 — 21,25%, GPT-6 Astra — 20,83%, Fable 5.1 — 17,92%; на запуске индекса в окт. 2025 лучший результат был 2,5%. Крупнейшие приросты — аудио/музыкальный монтаж, архитектура и интерьер, 3D-моделирование; слабые места — industrial product design и анимация. Оговорки: выборка фиксированная, доверительный интервал Scale не публикует, индекс не измеряе",
+          "source_url": "",
+          "impact": -1,
+          "reason": "риск растёт · Scale Labs / Center for AI Safety (Remote Labor Index leaderboard, данные на 11.11.2026); MLQ.ai, 10.11.2026; Maccus, 11.11.2026",
+          "task": {
+            "title": "Take your last freelance project and mark which parts an AI model could now deliver client-ready, then pick one human-only part — original concept, client judgment or revision handling — to showcase first in your portfolio",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    }
+  ]
+}

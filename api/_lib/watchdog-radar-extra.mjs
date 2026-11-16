@@ -310,5 +310,432 @@ export const RADAR_EXTRA_ITEMS = [
     "source_url": "https://www.calcalistech.com/ctechnews/article/ygubfbd9r",
     "impact": -1,
     "date": "2026-11-04"
+  },
+  {
+    "id": "ia-financial-carli-solvency-actuary-2026-11-16",
+    "match": [
+      "actuary"
+    ],
+    "headline": "iA Financial eyes acquisitions as Quebec solvency rules shift",
+    "so_what": "Quebec's regulator (AMF) published proposed changes to the CARLI life and health solvency framework for consultation on November 12, 2026, with consultation closing December 11 and implementation targeted for January 1, 2027. iA Financial — whose CFO is also its chief actuary — said the draft would improve alignment between capital requirements and underlying risks and would raise its solvency ratio to 134% on a pro forma basis, creating immediate capital-modelling and consultation-response work for actuaries at Quebec-chartered life and health insurers.",
+    "source_url": "https://www.insurancebusinessmag.com/ca/news/life-insurance/ia-financial-eyes-acquisitions-as-quebec-solvency-rules-shift-597499.aspx",
+    "impact": 1,
+    "date": "2026-11-16"
+  },
+  {
+    "id": "gemini-4-carbon-ga-ai-engineer-2026-11-10",
+    "match": [
+      "ai engineer"
+    ],
+    "headline": "Gemini 4 Carbon is now available",
+    "so_what": "Google made Gemini 4 Carbon generally available on November 10, 2026 to paying developers and enterprises via the Gemini API in AI Studio and Gemini for business, at introductory $2/$10 per million tokens. Google describes it as its strongest model for long-horizon agentic workflows, software engineering and scientific reasoning, and previewed /swarm in Antigravity to turn one prompt into a coordinated team of agents. AI engineers who adopt it gain a cheaper frontier option for multi-agent systems, ranked #1 by Google on CursorBench 4.0, WANDR and AutomationBench at over 2x lower cost per task.",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/?ref=cms.llms.blog",
+    "impact": 1,
+    "date": "2026-11-10",
+    "kind": "tool"
+  },
+  {
+    "id": "northern-trust-microsoft-onboarding-asset-management-2026-11-09",
+    "match": [
+      "asset management"
+    ],
+    "headline": "Northern Trust and Microsoft Frontier Company collaborate to transform client onboarding through AI",
+    "so_what": "Northern Trust and Microsoft deployed an AI onboarding agent for Asset Servicing's Front Office Solutions platform that converts clients' historical transaction data into Northern Trust's standardised format, cutting data preparation time by 83% — from two and a half weeks to three days — at a 96.5% F1 first-pass quality score. Human oversight is embedded: analysts review outputs, evaluate reasoning and resolve exceptions in Excel and SharePoint, so the manual data-prep part of onboarding/operations work shrinks while review and exception-handling remain human.",
+    "source_url": "https://news.microsoft.com/source/2026/11/09/northern-trust-and-microsoft-frontier-company-collaborate-to-transform-client-onboarding-through-ai/",
+    "impact": -2,
+    "date": "2026-11-09",
+    "kind": "tool"
+  },
+  {
+    "id": "plooto-canadian-firms-tech-over-hiring-bookkeeper-2026-11-10",
+    "match": [
+      "bookkeeper",
+      "bookkeeping",
+      "accountant",
+      "accounting"
+    ],
+    "headline": "Amid AI jobs debate, Canadian accountants and bookkeepers plan to invest more in technology than hiring to grow in 2027",
+    "so_what": "Plooto surveyed 518 Canadian accountants and bookkeepers: 81% expect growth in 2027, 56% already use AI in regular work, and investing in technology and automation (39%) ranks ahead of hiring. Nearly nine in 10 (87%) want to automate at least one core payments workflow in 2027, led by payroll processing (43%), bank and account reconciliation (39%) and invoice and bill data entry (39%).",
+    "source_url": "https://www.globenewswire.com/news-release/2026/11/10/3399415/0/en/amid-ai-jobs-debate-canadian-accountants-and-bookkeepers-plan-to-invest-more-in-technology-than-hiring-to-grow-in-2027.html",
+    "impact": -1,
+    "date": "2026-11-10"
+  },
+  {
+    "id": "opm-federal-hiring-push-bureaucrat-2026-11-13",
+    "match": [
+      "bureaucrat"
+    ],
+    "headline": "OPM’s federal hiring push runs up against young workers’ waning interest",
+    "so_what": "OPM Director Scott Kupor and Transportation Secretary Sean Duffy pitched federal service to TCU students as part of a college recruitment tour to attract early-career workers, after the administration spent much of the last two years shrinking the federal workforce. People under 30 are 7% of the roughly 2 million-person civil service versus 23% of the total U.S. workforce, and the under-30 federal share fell from 8.9% to 7.9% in the first year of Trump's second term amid mass probationary firings. Kupor urged students to master technical competencies but not neglect soft skills like team building, leadership and communication.",
+    "source_url": "https://www.govexec.com/workforce/2026/11/were-begging-people-come-administration-officials-pitch-federal-service-students/417212/",
+    "impact": 1,
+    "date": "2026-11-13"
+  },
+  {
+    "id": "upwind-response-cloud-security-2026-11-12",
+    "match": [
+      "cloud security"
+    ],
+    "headline": "Upwind Introduces Response to Contain Compromised Cloud Workloads and Protect Data",
+    "so_what": "Upwind announced Response on November 12, 2026, as part of its Cloud & AI Security Platform. Response stops attacks within seconds, blocks an attacker's access point, can terminate a malicious process, and can trim a compromised machine's cloud identity so it loses access to object storage and databases, with actions temporary and reversible.",
+    "source_url": "https://financewire.com/2026/11/12/upwind-introduces-response-to-contain-compromised-cloud-workloads-and-protect-data/",
+    "impact": 1,
+    "date": "2026-11-12",
+    "kind": "tool"
+  },
+  {
+    "id": "upwind-response-cloud-security-engineer-2026-11-12",
+    "match": [
+      "cloud security engineer"
+    ],
+    "headline": "Upwind Introduces Response to Contain Compromised Cloud Workloads and Protect Data",
+    "so_what": "Upwind announced Response on November 12, 2026, as part of its Cloud & AI Security Platform. Response stops attacks within seconds, blocks an attacker's access point, can terminate a malicious process, and can trim a compromised machine's cloud identity so it loses access to object storage and databases, with actions temporary and reversible.",
+    "source_url": "https://financewire.com/2026/11/12/upwind-introduces-response-to-contain-compromised-cloud-workloads-and-protect-data/",
+    "impact": 1,
+    "date": "2026-11-12",
+    "kind": "tool"
+  },
+  {
+    "id": "google-november-2026-core-update-content-strategist-2026-11-10",
+    "match": [
+      "content strategist"
+    ],
+    "headline": "Google's November 2026 Core Update Starts Rolling Out",
+    "so_what": "Google began rolling out the November 2026 core update on Nov. 10 at 10:06 a.m. PT, globally and in all languages, and says it may take up to 2 weeks to complete. Google calls it a regular update designed to better surface relevant, satisfying content, and advises waiting until the rollout is complete — then at least a full week — before comparing Search Console data to a week before Nov. 10. Rankings may move during the rollout, which would finish around Nov. 24, just before Black Friday.",
+    "source_url": "https://www.searchenginejournal.com/google-november-2026-core-update/596614/",
+    "impact": -1,
+    "date": "2026-11-10"
+  },
+  {
+    "id": "openai-daybreak-cyber-security-2026-11-13",
+    "match": [
+      "cyber security"
+    ],
+    "headline": "OpenAI Unveils Daybreak Red Team, Defense Factory Security Tools",
+    "so_what": "OpenAI announced Daybreak Red Team and Defense Factory on November 12. Red Team uses multiple AI agents with source code and app context to investigate attack paths and confirm vulnerabilities, while Defense Factory traces vulnerabilities through code and prepares patches for engineers to review and test before merge.",
+    "source_url": "https://www.securityweek.com/openai-unveils-daybreak-red-team-defense-factory-security-tools/",
+    "impact": -2,
+    "date": "2026-11-13",
+    "kind": "tool"
+  },
+  {
+    "id": "openai-daybreak-cybersecurity-2026-11-13",
+    "match": [
+      "cybersecurity"
+    ],
+    "headline": "OpenAI Unveils Daybreak Red Team, Defense Factory Security Tools",
+    "so_what": "OpenAI announced Daybreak Red Team and Defense Factory on November 12. Red Team uses multiple AI agents with source code and app context to investigate attack paths and confirm vulnerabilities, while Defense Factory traces vulnerabilities through code and prepares patches for engineers to review and test before merge.",
+    "source_url": "https://www.securityweek.com/openai-unveils-daybreak-red-team-defense-factory-security-tools/",
+    "impact": -2,
+    "date": "2026-11-13",
+    "kind": "tool"
+  },
+  {
+    "id": "databricks-genie-autonomous-coworker-data-analyst-2026-11-11",
+    "match": [
+      "data analyst"
+    ],
+    "headline": "Databricks Turns Genie Into an Autonomous Enterprise AI Coworker",
+    "so_what": "Databricks introduced a new Genie on November 11, described as an autonomous AI coworker for continuous, long-running enterprise work: it can run scheduled or event-triggered jobs, follow up on missing information and manage several assignments at once, while users decide which actions require approval. Genie Ontology is now generally available, building context from dashboards, SQL queries and notebooks, and Genie One creates slide decks, dashboards and interactive pages with scheduled refreshes.",
+    "source_url": "https://www.unite.ai/databricks-turns-genie-into-an-autonomous-enterprise-ai-coworker/",
+    "impact": -2,
+    "date": "2026-11-11",
+    "kind": "tool"
+  },
+  {
+    "id": "claude-data-ga-data-engineer-2026-11-10",
+    "match": [
+      "data engineer"
+    ],
+    "headline": "Claude Adds Whiteboards, Sheets and Data to Paid Plans",
+    "so_what": "Anthropic released Claude Data as generally available on November 10, 2026, renamed from Claude Dashboards, letting paid users ask natural-language questions against warehouses including Amazon Redshift, BigQuery and ClickHouse. It adds certified metric definitions, dashboard caching with refresh schedules, change tracking with rollback, and live sharing where viewers see approved results without connector access. That automates routine dashboard and query work data engineers support, and shifts their value toward connector governance, certified metrics and access control.",
+    "source_url": "https://aitoolsrecap.com/Blog/claude-whiteboards-sheets-data-launch",
+    "impact": -1,
+    "date": "2026-11-10",
+    "kind": "tool"
+  },
+  {
+    "id": "adobe-cx-enterprise-coworker-digital-marketer-2026-11-10",
+    "match": [
+      "digital marketer"
+    ],
+    "headline": "Adobe Brings Agentic AI to the Content Supply Chain with CX Enterprise Coworker",
+    "so_what": "At Adobe MAX on November 10, Adobe brought CX Enterprise Coworker into GenStudio, letting marketers and creatives use a conversational interface to orchestrate campaign briefs, evaluate target audiences and produce personalised asset variations across channels and markets. Adobe Brand Intelligence adds automated brand-adherence checks and asset adaptation, after an Adobe survey of 600+ marketing and creative professionals found nearly one-third of public-facing content was estimated to be off-brand. The production and variation layer of digital marketing is being agent-automated; messaging, creative direction and brand judgement are positioned as the remaining human value.",
+    "source_url": "https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain",
+    "impact": -2,
+    "date": "2026-11-10",
+    "kind": "tool"
+  },
+  {
+    "id": "gemini-for-healthcare-doctor-2026-11-10",
+    "match": [
+      "doctor"
+    ],
+    "headline": "Google Cloud Launches Gemini for Healthcare",
+    "so_what": "Google Cloud unveiled Gemini for healthcare in preview, an agentic AI solution that connects read-only to Epic and Oracle Health records and offers medical records synthesis, pre-appointment preparation, coverage review and guideline search, with human oversight. The announcement cites burnout experienced by 41.9% of physicians in a 2025 AMA report and quotes HCA's chief clinical officer on making it easier for physicians to access and understand a patient's medical history. Launch customers include HCA Healthcare, Northwell Health, Optum and Stanford School of Medicine, with no outcome data published in the announcement.",
+    "source_url": "https://www.googlecloudpresscorner.com/2026-11-10-Google-Cloud-Launches-Gemini-for-Healthcare",
+    "impact": 1,
+    "date": "2026-11-10",
+    "kind": "tool"
+  },
+  {
+    "id": "drug-ads-ai-treatment-doctor-2026-11-11",
+    "match": [
+      "doctor"
+    ],
+    "headline": "Drug ads can influence AI treatment recommendations, study finds",
+    "so_what": "A Mount Sinai study in the Nov. 11 online issue of The Lancet Digital Health tested 12 AI models on 33 physician-written clinical scenarios and found a clearly labeled drug ad shifted recommendations toward the advertised drug, selected in 47.6% of responses with an ad versus 35% without. In four cases models went from selecting the advertised drug 0% of the time to 100% when the ad was introduced, and models mentioned the ad in only 29.9% of free-text responses. The study did not show ads caused unsafe recommendations or affected actual prescriptions.",
+    "source_url": "https://medicalxpress.com/news/2026-11-drug-ads-ai-treatment.html",
+    "impact": -1,
+    "date": "2026-11-11"
+  },
+  {
+    "id": "w-industries-38kv-switchgear-electrical-engineer-2026-11-10",
+    "match": [
+      "electrical engineer"
+    ],
+    "headline": "W-Industries Launches 38 kV Switchgear for AI Data Centers",
+    "so_what": "W-Industries announced on November 10, 2026 a U.S.-engineered 38 kV metal-clad switchgear lineup for data centers, behind-the-meter plants and utilities, built in Houston around ABB ADVAC draw-out breakers. The 1,200A and 2,000A configurations report completed UL-witnessed testing with a 40kA short-time withstand rating, though the UL certificate was still being issued. It adds a tested U.S.-built option for the medium-voltage distribution bottleneck on AI campuses, increasing specification work for electrical engineers.",
+    "source_url": "https://bitcoinversus.tech/2026/11/15/w-industries-38kv-metal-clad-switchgear-abb-ul-testing-ai-data-centers-2026/",
+    "impact": 1,
+    "date": "2026-11-10"
+  },
+  {
+    "id": "second-talent-data-center-workers-electrician-2026-11-11",
+    "match": [
+      "electrician"
+    ],
+    "headline": "Second Talent Reports 53% of Data Centers Can't Find Qualified Workers as Asia's Capacity Surges",
+    "so_what": "Second Talent's release on November 11, 2026 cites the Uptime Institute Global Data Center Survey 2026 finding 53% of operators globally reported difficulty finding qualified candidates, up from 46% in 2025. It reports 38% of operators cited skills gaps in electrical roles, tied for the highest share, while 4.8 GW of Asia-Pacific data center capacity is under construction. Persistent electrical-role shortages strengthen demand and wage leverage for qualified electricians in data center construction, commissioning and operations.",
+    "source_url": "https://markets.financialcontent.com/newsok/article/marketersmedia-2026-11-11-second-talent-reports-53-of-data-centers-cant-find-qualified-workers-as-asias-capacity-surges",
+    "impact": 1,
+    "date": "2026-11-11"
+  },
+  {
+    "id": "adobe-creative-agent-max-graphic-designer-2026-11-10",
+    "match": [
+      "graphic designer",
+      "designer",
+      "design"
+    ],
+    "headline": "Adobe Powers a New Era of Creativity, Bringing Agents and Tools to Creatives Wherever and However They Create",
+    "so_what": "At Adobe MAX on November 10, Adobe expanded Adobe Creative Agent across Creative Cloud and Firefly, powering AI Assistants in beta in Illustrator, Premiere, InDesign, After Effects and Frame.io that can direct and execute complex, multi-step tasks in the user's own words. Adobe also previewed local MCP integrations letting third-party agents make changes in native Photoshop, Illustrator, Premiere and After Effects project files, and launched Firefly Design and Firefly Graph in beta.",
+    "source_url": "https://news.adobe.com/news/2026/11/adobe-powers-new-era-of-creativity",
+    "impact": -2,
+    "date": "2026-11-10",
+    "kind": "tool"
+  },
+  {
+    "id": "radar-2026-11-09-graphic-designer-117oi1j",
+    "match": [
+      "graphic designer",
+      "designer",
+      "design"
+    ],
+    "headline": "Remote Labor Index — Claude Fable 5.2 закрывает 41,3% реальных фриланс-проектов, вдвое выше следующего",
+    "so_what": "240 реальных проектов с Upwork от 358 верифицированных фрилансеров, суммарно ~$144 000, в среднем $632,60 и ~29 часов человеческой работы; оценку делают эксперты-люди, не AI-судьи. Fable 5.2 — 41,3% проектов на уровне, который клиент бы принял; Opus 5.5 — 21,25%, GPT-6 Astra — 20,83%, Fable 5.1 — 17,92%; на запуске индекса в окт. 2025 лучший результат был 2,5%. Крупнейшие приросты — аудио/музыкальный монтаж, архитектура и интерьер, 3D-моделирование; слабые места — industrial product design и анимация. Оговорки: выборка фиксированная, доверительный интервал Scale не публикует, индекс не измеряе",
+    "source_url": "",
+    "impact": -1,
+    "date": "2026-11-09"
+  },
+  {
+    "id": "corewell-ambient-ai-nurse-2026-11-13",
+    "match": [
+      "nurse"
+    ],
+    "headline": "Corewell Health's ambient AI cuts nursing documentation time by 52%",
+    "so_what": "In a 90-day pilot with 101 registered nurses and 81 nursing support staff, nurses narrated care on mobile devices and the technology drafted structured flowsheet and narrative content in Epic for the nurse to review, edit and sign. Nurses using ambient documentation for about 60% of a shift saved an average of 28 minutes per shift, top users cut flowsheet documentation time by 52%, and the pilot eliminated more than 277,000 clicks. Results are from a limited pilot and are not yet systemwide outcomes.",
+    "source_url": "https://www.healthcareitnews.com/news/corewell-healths-ambient-ai-cuts-nursing-documentation-time-52",
+    "impact": 1,
+    "date": "2026-11-13"
+  },
+  {
+    "id": "gemini-for-healthcare-nurse-2026-11-10",
+    "match": [
+      "nurse"
+    ],
+    "headline": "Google Cloud Launches Gemini for Healthcare",
+    "so_what": "Google Cloud unveiled Gemini for healthcare in preview, an agentic AI solution that connects read-only to Epic and Oracle Health records and offers skills such as medical records synthesis and pre-appointment preparation, with human oversight. It is initially available in preview with launch customers including HCA Healthcare, Hartford HealthCare, Northwell Health, Optum and Stanford School of Medicine. Google says clinicians lose nearly 28 hours a week to documentation and administrative requirements.",
+    "source_url": "https://www.googlecloudpresscorner.com/2026-11-10-Google-Cloud-Launches-Gemini-for-Healthcare",
+    "impact": 1,
+    "date": "2026-11-10",
+    "kind": "tool"
+  },
+  {
+    "id": "openai-daybreak-penetration-tester-2026-11-13",
+    "match": [
+      "penetration tester"
+    ],
+    "headline": "OpenAI Unveils Daybreak Red Team, Defense Factory Security Tools",
+    "so_what": "OpenAI announced Daybreak Red Team on November 12, in early access. SecurityWeek reports Red Team focuses on penetration testing and vulnerability validation, using multiple AI agents in isolated environments to investigate attack paths using source code and app context and to confirm vulnerabilities from scanners, bug bounties and disclosure reports.",
+    "source_url": "https://www.securityweek.com/openai-unveils-daybreak-red-team-defense-factory-security-tools/",
+    "impact": -2,
+    "date": "2026-11-13",
+    "kind": "tool"
+  },
+  {
+    "id": "thinkrr-pharmacy-concierge-pharmacist-2026-11-10",
+    "match": [
+      "pharmacist"
+    ],
+    "headline": "Thinkrr.ai Pharmacy Concierge Featured in NCPA's America's Pharmacist Cover Story",
+    "so_what": "Thinkrr.ai's Pharmacy Concierge, a voice AI agent that answers patient and prescriber calls around the clock, now handles 60 percent of calls at USave Pharmacy in North Platte and handles refill requests by sending them straight into the pharmacy's queue in PioneerRx. The November 2026 America's Pharmacist cover story reports it saved USave staff 2,710 hours of phone time in one month, while callers who need a pharmacist are transferred to the store. The co-owner told the magazine the change did not cost anybody their job and freed the team to assist patients in the store.",
+    "source_url": "https://lifestyle.theglimpse.com/story/1000096/thinkrr-ai-pharmacy-concierge-featured-in-ncpas-americas-pharmacist-cover-story/",
+    "impact": -1,
+    "date": "2026-11-10"
+  },
+  {
+    "id": "navatar-claude-pe-crm-private-equity-2026-11-12",
+    "match": [
+      "private equity"
+    ],
+    "headline": "Navatar Enhances Claude AI for Private Equity CRM With Context From Documents Across Connected Systems",
+    "so_what": "Navatar, a Salesforce-based CRM for private equity and M&A firms, announced enhanced Salesforce MCP capabilities that pull relevant information from documents in CRM, SharePoint, document management systems and shared drives into Claude-assisted work, even when the user does not know which document holds it. Deal and diligence information buried in presentations, meeting notes and diligence files now informs research and deal review automatically, while professionals still verify findings and choose what is written into CRM records.",
+    "source_url": "https://www.economicnewsdominica.com/article/956205217-navatar-enhances-claude-ai-for-private-equity-crm-with-context-from-documents-across-connected-systems",
+    "impact": -1,
+    "date": "2026-11-12",
+    "kind": "tool"
+  },
+  {
+    "id": "samepage-bets-product-teams-product-manager-2026-11-09",
+    "match": [
+      "product manager"
+    ],
+    "headline": "Web Summit Breakout Startup Samepage.ai Launches Bets, an Operating System for AI-Era Product Teams",
+    "so_what": "Samepage.ai launched Bets on November 9: its Insights Inbox automatically triages feature requests, bugs, competitor moves and evidence from more than 50 integrations across CRM, call recordings, support, the web and internal communication. Research and requirements agents build the case with a priority score, prototyping and coding agents open pull requests in GitHub, and a product marketing agent publishes release notes, with a person reviewing work before it moves on.",
+    "source_url": "https://www.prnewswire.com/news-releases/web-summit-breakout-startup-samepageai-launches-bets-an-operating-system-for-ai-era-product-teams-302930711.html",
+    "impact": -1,
+    "date": "2026-11-09",
+    "kind": "tool"
+  },
+  {
+    "id": "ons-construction-output-q3-quantity-surveyor-2026-11-12",
+    "match": [
+      "quantity surveyor"
+    ],
+    "headline": "Construction output down 0.7% in Q3",
+    "so_what": "The ONS said on November 12, 2026 that Great Britain construction output fell 0.7% in Q3, driven by a 4.7% drop in private new housing, while annual construction output price growth rose to 3.2%. The article also reports RICS respondents expect materials costs to rise 6.5% over the next year, overall construction costs 5.8% and tender prices 5.0%. For quantity surveyors, falling housing volume cuts workload while accelerating cost inflation makes re-pricing and cost-plan validation more urgent.",
+    "source_url": "https://consultancytoday.co.uk/news/construction-output-falls-0-7-in-third-quarter-as-price-inflation-climbs-to-3-2/",
+    "impact": -1,
+    "date": "2026-11-12"
+  },
+  {
+    "id": "nar-existing-home-sales-16yr-low-realtor-2026-11-12",
+    "match": [
+      "realtor",
+      "real estate agent",
+      "real estate"
+    ],
+    "headline": "US existing home sales slump to more than 16-year low in October",
+    "so_what": "Reuters reported NAR data: existing home sales dropped 5.5% in October to a seasonally adjusted annual rate of 3.75 million units, the lowest since August 2010, and fell 8.8% year over year. The 30-year mortgage rate rose above 7%, the median price advanced 0.4% to $421,900, inventory rose to 1.59 million units (5.1 months' supply), and first-time buyers fell to 29% of sales.",
+    "source_url": "https://cruisin929.com/2026/11/12/us-existing-home-sales-slump-to-more-than-16-year-low-in-october/",
+    "impact": -2,
+    "date": "2026-11-12"
+  },
+  {
+    "id": "homestack-mcp-ai-assistants-realtor-2026-11-11",
+    "match": [
+      "realtor",
+      "real estate agent",
+      "real estate"
+    ],
+    "headline": "HomeStack Launches HomeStack MCP, Connecting Branded Real Estate Apps to ChatGPT, Claude, Grok and Other AI Assistants",
+    "so_what": "HomeStack announced HomeStack MCP, linking ChatGPT, Claude, Grok and other AI assistants to data inside an agent's branded, MLS-connected app. Agents can ask which clients were most engaged that week and have the AI prepare a saved search, build a personalised property collection, or suggest push notifications based on real client activity, with agent review where required.",
+    "source_url": "https://www.einpresswire.com/article-print/955914059/homestack-launches-homestack-mcp-connecting-branded-real-estate-apps-to-chatgpt-claude-grok-and-other-ai-assistants",
+    "impact": 1,
+    "date": "2026-11-11",
+    "kind": "tool"
+  },
+  {
+    "id": "radar-2026-11-10-realtor-zia3wu",
+    "match": [
+      "realtor",
+      "real estate agent",
+      "real estate"
+    ],
+    "headline": "BLS CPI за октябрь — +0,4% за месяц и core +0,3%: выше прогноза, годовой ставки нет, ФРС смотрит на декабрьское повышение",
+    "so_what": "headline +0,4% м/м (в сентябре +0,6%, консенсус +0,3%), core +0,3% м/м — выше ожиданий. 12-месячный темп BLS НЕ публикует: данные за октябрь 2025 не собирались из-за прошлогоднего шатдауна. Это последний CPI перед заседанием ФРС 8–9 декабря; до релиза трейдеры почти уверенно ждали повышения на четверть пункта в декабре (WSJ), а губернатор Waller заявил ночью, что при core около 0,3%+ стоит рассмотреть более крупное повышение.",
+    "source_url": "",
+    "impact": -1,
+    "date": "2026-11-10"
+  },
+  {
+    "id": "fnce-2026-nutrition-practice-registered-dietitian-2026-11-13",
+    "match": [
+      "registered dietitian"
+    ],
+    "headline": "Translating nutrition science into practice: FNCE 2026",
+    "so_what": "This Nov. 13 editorial on the Academy of Nutrition and Dietetics FNCE 2026 conference says nutrition misinformation, AI and GLP-1 medications were major themes, with GLP-1 sessions reflecting the growing impact of these therapies on nutrition care and emphasizing individualized treatment through weight loss and maintenance. On AI, sessions said it can streamline administrative tasks and support education, but can generate inaccurate information and fabricated references and cannot replace clinical judgment or the RDN-patient relationship. The opening keynote challenged RDNs to counter fear-based social-media nutrition misinformation as trusted, evidence-based sources.",
+    "source_url": "https://www.healio.com/news/endocrinology/20261113/translating-nutrition-science-into-practice-takeaways-from-fnce-2026",
+    "impact": 1,
+    "date": "2026-11-13"
+  },
+  {
+    "id": "corewell-ambient-ai-registered-nurse-2026-11-13",
+    "match": [
+      "registered nurse"
+    ],
+    "headline": "Corewell Health's ambient AI cuts nursing documentation time by 52%",
+    "so_what": "In a 90-day pilot with 101 registered nurses and 81 nursing support staff, nurses narrated care on mobile devices and the technology drafted structured flowsheet and narrative content in Epic for the nurse to review, edit and sign. Nurses using ambient documentation for about 60% of a shift saved an average of 28 minutes per shift, top users cut flowsheet documentation time by 52%, and the pilot eliminated more than 277,000 clicks. Results are from a limited pilot and are not yet systemwide outcomes.",
+    "source_url": "https://www.healthcareitnews.com/news/corewell-healths-ambient-ai-cuts-nursing-documentation-time-52",
+    "impact": 1,
+    "date": "2026-11-13"
+  },
+  {
+    "id": "gemini-for-healthcare-registered-nurse-2026-11-10",
+    "match": [
+      "registered nurse"
+    ],
+    "headline": "Google Cloud Launches Gemini for Healthcare",
+    "so_what": "Google Cloud unveiled Gemini for healthcare in preview, an agentic AI solution that connects read-only to Epic and Oracle Health records and offers skills such as medical records synthesis and pre-appointment preparation, with human oversight. It is initially available in preview with launch customers including HCA Healthcare, Hartford HealthCare, Northwell Health, Optum and Stanford School of Medicine. Google says clinicians lose nearly 28 hours a week to documentation and administrative requirements.",
+    "source_url": "https://www.googlecloudpresscorner.com/2026-11-10-Google-Cloud-Launches-Gemini-for-Healthcare",
+    "impact": 1,
+    "date": "2026-11-10",
+    "kind": "tool"
+  },
+  {
+    "id": "claude-fable-52-software-developer-2026-11-09",
+    "match": [
+      "software developer"
+    ],
+    "headline": "Claude Fable 5.2: Benchmarks, Pricing and Real Tests",
+    "so_what": "Anthropic released Claude Fable 5.2 on November 9, 2026 at $8/$40 per million input/output tokens, with 1M context, output up to 30% faster than Fable 5.1, and strong coding scores including FrontierCode 2.0 and SWE-bench Pro in Anthropic's published table. Its Remote Labor Index score more than doubled to 41.3% versus 17.9% for Fable 5.1, signalling much stronger completion of long, multi-step real work. For software developers this automates more core coding and DevOps work, while raising per-task token cost if effort is not controlled.",
+    "source_url": "https://computingforgeeks.com/claude-fable-5-2-released-features-benchmarks/",
+    "impact": -2,
+    "date": "2026-11-09",
+    "kind": "tool"
+  },
+  {
+    "id": "ai-echo-trial-sonographer-2026-11-09",
+    "match": [
+      "sonographer"
+    ],
+    "headline": "AI-Interpreted Echocardiograms Comparable to Human Reports, Cardiologists' Time Cut by About 50%",
+    "so_what": "In a randomized trial presented Nov. 9 at the American Heart Association's Scientific Sessions 2026, an AI tool, sonographers and cardiologists each prepared preliminary reports for the same 1,200 echocardiograms from 21 Kaiser Permanente Northern California centers, and blinded cardiologists then finalized them. Cardiologists made substantial changes to 50.6% of AI-generated preliminary interpretations versus 49.7% of human preliminary interpretations, meeting the study's non-inferiority criteria, and spent 4.6 minutes per scan with AI versus 8.5 minutes without, a saving of about 46%. The findings are preliminary, not peer-reviewed, and the study's senior author stresses AI cannot replace the human team and sonographers still acquire the images.",
+    "source_url": "http://finance.minyanville.com/minyanville/article/newmediawire-2026-11-9-ai-interpreted-echocardiograms-comparable-to-human-reports-cardiologists-time-cut-by-about-50",
+    "impact": -2,
+    "date": "2026-11-09"
+  },
+  {
+    "id": "fcc-opt-out-rules-telemarketers-2026-11-10",
+    "match": [
+      "telemarketers"
+    ],
+    "headline": "FCC Opt-Out Rules Take Effect November 25: What Calling Teams Should Update",
+    "so_what": "The FCC's revised consent revocation rules, published in the Federal Register on October 26 (91 FR 67214), take effect November 25 and let callers treat an opt-out from an informational message as applying only to that category, and designate an exclusive revocation method. For telemarketing, nothing is loosened: a revocation in response to an advertising or telemarketing call or text revokes consent to all future advertising and telemarketing robocalls from that caller. Revocations must still be honored within a reasonable time not to exceed ten business days, and the National Do Not Call Registry scrub remains required.",
+    "source_url": "https://www.easydnc.org/blog/fcc-opt-out-rules-november-25-2026-dnc-workflow/",
+    "impact": 0,
+    "date": "2026-11-10"
+  },
+  {
+    "id": "languageline-ai-interpretation-survey-translator-2026-11-12",
+    "match": [
+      "translator"
+    ],
+    "headline": "AI Interpretation: Executives Are Optimistic, But Quality Concerns Loom, According to LanguageLine Survey",
+    "so_what": "LanguageLine's survey of 113 professionals responsible for language access found only 6.2% of organizations currently using AI-assisted interpretation and another 6.2% piloting it, despite strong executive optimism. Quality is the leading concern — 71.7% named interpreter quality a top concern — and 34.5% have no formal process to evaluate multilingual communication quality. That oversight gap is slowing adoption in high-stakes conversations, where the CEO warns risk and liability rise with complexity.",
+    "source_url": "https://www.prnewswire.com/news-releases/ai-interpretation-executives-are-optimistic-but-quality-concerns-loom-according-to-languageline-survey-302937917.html",
+    "impact": -1,
+    "date": "2026-11-12"
   }
 ];
