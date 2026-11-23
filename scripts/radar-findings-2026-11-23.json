@@ -1,0 +1,46 @@
+{
+  "cycle_date": "2026-11-23",
+  "source": "radar-log-to-findings (daily Market Radar log)",
+  "professions": [
+    {
+      "slug": "bookkeeper",
+      "items": [
+        {
+          "id": "radar-2026-11-17-bookkeeper-puzn94",
+          "date": "2026-11-17",
+          "headline": "PwC + Harvey — Pillar Two Tax AI Assistant: 17 000+ пользователей внутри PwC, публичный запуск",
+          "so_what": "исследовательский ассистент по глобальному минимальному налогу OECD Pillar Two (15% для групп с выручкой €750 млн+): правила OECD + материалы фирм сети PwC по 21 стране, только проверенные официальные источники. По Harvey: развёрнут на 17 000+ пользователей PwC в 21 стране, 70 000+ активностей в 24 000+ тредов, месячное использование выросло ~17 раз (с ~700 активностей в окт. 2025 до 12 000+ в сент. 2026); ассистент также выкачен клиентам, есть кастомный агент для дашбордов CbCR safe harbor. Цифры — Harvey/PwC, не независимый аудит. Демонстрация — PwC Tax Evolution Summit, 18.11.2026, Мадрид.",
+          "source_url": "https://www.harvey.ai/blog/pillar-two-tax-ai-assistant-from-pwc-and-harvey",
+          "impact": 0,
+          "reason": "риск растёт / возможность для проверяющих · Harvey, «Inside the Pillar Two Tax AI Assistant From PwC and Harvey», 17.11.2026; Blockchain.news, 17.11.2026",
+          "task": null
+        },
+        {
+          "id": "radar-2026-11-18-bookkeeper-4d2i8l",
+          "date": "2026-11-18",
+          "headline": "OpenAI — ChatGPT for Accounting: плагин для инвойсов, сверок и закрытия месяца внутри QuickBooks, Xero и NetSuite",
+          "so_what": "первый собственный Accounting plugin OpenAI (v1.0.0, ChatGPT Work и Business) плюс партнёрские коннекторы: Intuit QuickBooks, Xero, Oracle NetSuite, BILL, FreshBooks, Rillet, Campfire. Задачи: черновики проводок и инвойсов из писем и чеков, классификация счетов, банковская сверка, data entry, подготовка закрытия месяца и аудита; неясное — человеку на проверку, финальные проводки — только после подтверждения человеком. Xero 19.11 расширила свою интеграцию (ревью закрытия месяца, обзор портфеля клиентов, квартальные ревью), на старте — только США. Цен и измеренной экономии OpenAI не назвала — эт",
+          "source_url": "https://dataconomy.com/2026/11/19/openai-launches-chatgpt-for-accounting-with-finance/",
+          "impact": -2,
+          "reason": "риск растёт / возможность для внедренцев · OpenAI (анонс через @ChatGPT), 18.11.2026; Dataconomy, 19.11.2026; CryptoBriefing, 19.11.2026; ANI, 19.11.2026",
+          "task": {
+            "title": "Set up ChatGPT for Accounting on a test QuickBooks or Xero file and run one bank reconciliation as drafts only, checking every suggested account coding before you approve anything",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        },
+        {
+          "id": "radar-2026-11-21-bookkeeper-1pof7uu",
+          "date": "2026-11-21",
+          "headline": "Нью-Йорк — CPA-путь 120 часов + 2 года опыта вступил в силу 21 ноября",
+          "so_what": "наряду с традиционным путём 150 часов + 1 год опыта теперь действует второй путь лицензирования CPA в Нью-Йорке: бакалавриат / 120 semester hours (минимум 27 часов professional accountancy, из них 18 upper-level, и 30 часов general business) + 2 года опыта + экзамен. Закон принят в 2025, в предыдущих запусках радара фиксировался как будущее событие — с 21.11.2026 это действующее требование, а не анонс. С 01.08.2027 150-часовой путь заменяется CPA Evolution Model.",
+          "source_url": "https://300hours.com/new-york-cpa-requirements/",
+          "impact": 1,
+          "reason": "возможность растёт · NYSED, Regulations of the Commissioner of Education, §52.13(d) и §70 (Chapter 530 of the Laws of 2025); NYS Senate, Education Law §7404 (пометка «Effective November 21, 2026»); разбор требований: 300hours, обновл. ноябрь 2026",
+          "task": null
+        }
+      ]
+    }
+  ]
+}

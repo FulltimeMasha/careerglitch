@@ -737,5 +737,355 @@ export const RADAR_EXTRA_ITEMS = [
     "source_url": "https://www.prnewswire.com/news-releases/ai-interpretation-executives-are-optimistic-but-quality-concerns-loom-according-to-languageline-survey-302937917.html",
     "impact": -1,
     "date": "2026-11-12"
+  },
+  {
+    "id": "pwc-harvey-pillar-two-accountant-2026-11-17",
+    "match": [
+      "accountant"
+    ],
+    "headline": "PwC and Harvey launch Pillar Two Tax AI Assistant, already used by 17,000+ PwC staff",
+    "so_what": "Harvey's blog (Nov 17, 2026) says the Pillar Two Tax AI Assistant combines OECD global minimum tax rules with PwC network material for 21 countries, drafts cited memos, and has been rolled out to more than 17,000 PwC users across 21 countries with 70,000+ activities; monthly use grew about 17x in a year. It also powers a custom agent that tests CbCR safe harbours. For accountants, the cross-border tax-research layer is now a product, not a manual country-by-country search — the human value moves to checking citations and applying the rules to a client's facts.",
+    "source_url": "https://www.harvey.ai/blog/pillar-two-tax-ai-assistant-from-pwc-and-harvey",
+    "impact": -1,
+    "date": "2026-11-17",
+    "kind": "tool"
+  },
+  {
+    "id": "chatgpt-for-accounting-accountant-2026-11-18",
+    "match": [
+      "accountant"
+    ],
+    "headline": "OpenAI launches ChatGPT for Accounting with QuickBooks, Xero and NetSuite plugins",
+    "so_what": "OpenAI launched ChatGPT for Accounting on November 18, 2026 (Dataconomy, Nov 19): an Accounting plugin v1.0.0 for ChatGPT Work and Business plus eight partner integrations (QuickBooks, Xero, Oracle NetSuite, BILL, FreshBooks, Rillet, Campfire) targeting invoice processing, bank reconciliation, month-end reports, data entry and audit preparation. Final entries still require human approval before any change is applied.",
+    "source_url": "https://dataconomy.com/2026/11/19/openai-launches-chatgpt-for-accounting-with-finance/",
+    "impact": -1,
+    "date": "2026-11-18"
+  },
+  {
+    "id": "ny-cpa-120-hour-pathway-accountant-2026-11-21",
+    "match": [
+      "accountant"
+    ],
+    "headline": "New York's 120-hour + 2-year CPA pathway is now in effect",
+    "so_what": "From November 21, 2026, New York offers a second CPA licensure route alongside 150 hours + 1 year of experience: a bachelor's degree with 120 semester hours (27 accounting hours, 18 of them upper-level, plus 30 business hours) + 2 years of experience + the CPA exam, per NYSED requirements summarised by 300hours. The 150-hour pathway is replaced by the CPA Evolution Model from August 1, 2027.",
+    "source_url": "https://300hours.com/new-york-cpa-requirements/",
+    "impact": 1,
+    "date": "2026-11-21"
+  },
+  {
+    "id": "gemini-4-neon-ai-engineer-2026-11-18",
+    "match": [
+      "ai engineer"
+    ],
+    "headline": "Gemini 4 Neon is now available: #1 on the Coding Agent Index at $3/$15 per million tokens",
+    "so_what": "Google introduced Gemini 4 Neon on November 18, 2026, rolling out in the Gemini API in AI Studio, Gemini for business, Antigravity and the Gemini app at $3/$15 per million tokens with a 1M-token context. Google reports it ranks #1 overall on the Artificial Analysis Coding Agent Index (58.6), 65.2% on Terminal-Bench 4.1, and #1 on AutomationBench — a cheaper frontier option for long-horizon agentic workflows, including orchestrating parallel subagents in Antigravity.",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "impact": 1,
+    "date": "2026-11-18",
+    "kind": "tool"
+  },
+  {
+    "id": "radar-2026-11-17-bookkeeper-puzn94",
+    "match": [
+      "bookkeeper",
+      "bookkeeping",
+      "accountant",
+      "accounting"
+    ],
+    "headline": "PwC + Harvey — Pillar Two Tax AI Assistant: 17 000+ пользователей внутри PwC, публичный запуск",
+    "so_what": "исследовательский ассистент по глобальному минимальному налогу OECD Pillar Two (15% для групп с выручкой €750 млн+): правила OECD + материалы фирм сети PwC по 21 стране, только проверенные официальные источники. По Harvey: развёрнут на 17 000+ пользователей PwC в 21 стране, 70 000+ активностей в 24 000+ тредов, месячное использование выросло ~17 раз (с ~700 активностей в окт. 2025 до 12 000+ в сент. 2026); ассистент также выкачен клиентам, есть кастомный агент для дашбордов CbCR safe harbor. Цифры — Harvey/PwC, не независимый аудит. Демонстрация — PwC Tax Evolution Summit, 18.11.2026, Мадрид.",
+    "source_url": "https://www.harvey.ai/blog/pillar-two-tax-ai-assistant-from-pwc-and-harvey",
+    "impact": 0,
+    "date": "2026-11-17"
+  },
+  {
+    "id": "radar-2026-11-18-bookkeeper-4d2i8l",
+    "match": [
+      "bookkeeper",
+      "bookkeeping",
+      "accountant",
+      "accounting"
+    ],
+    "headline": "OpenAI — ChatGPT for Accounting: плагин для инвойсов, сверок и закрытия месяца внутри QuickBooks, Xero и NetSuite",
+    "so_what": "первый собственный Accounting plugin OpenAI (v1.0.0, ChatGPT Work и Business) плюс партнёрские коннекторы: Intuit QuickBooks, Xero, Oracle NetSuite, BILL, FreshBooks, Rillet, Campfire. Задачи: черновики проводок и инвойсов из писем и чеков, классификация счетов, банковская сверка, data entry, подготовка закрытия месяца и аудита; неясное — человеку на проверку, финальные проводки — только после подтверждения человеком. Xero 19.11 расширила свою интеграцию (ревью закрытия месяца, обзор портфеля клиентов, квартальные ревью), на старте — только США. Цен и измеренной экономии OpenAI не назвала — эт",
+    "source_url": "https://dataconomy.com/2026/11/19/openai-launches-chatgpt-for-accounting-with-finance/",
+    "impact": -2,
+    "date": "2026-11-18",
+    "kind": "tool"
+  },
+  {
+    "id": "radar-2026-11-21-bookkeeper-1pof7uu",
+    "match": [
+      "bookkeeper",
+      "bookkeeping",
+      "accountant",
+      "accounting"
+    ],
+    "headline": "Нью-Йорк — CPA-путь 120 часов + 2 года опыта вступил в силу 21 ноября",
+    "so_what": "наряду с традиционным путём 150 часов + 1 год опыта теперь действует второй путь лицензирования CPA в Нью-Йорке: бакалавриат / 120 semester hours (минимум 27 часов professional accountancy, из них 18 upper-level, и 30 часов general business) + 2 года опыта + экзамен. Закон принят в 2025, в предыдущих запусках радара фиксировался как будущее событие — с 21.11.2026 это действующее требование, а не анонс. С 01.08.2027 150-часовой путь заменяется CPA Evolution Model.",
+    "source_url": "https://300hours.com/new-york-cpa-requirements/",
+    "impact": 1,
+    "date": "2026-11-21"
+  },
+  {
+    "id": "gtig-exploit-agent-cyber-security-2026-11-16",
+    "match": [
+      "cyber security"
+    ],
+    "headline": "GTIG: attackers ran the first fully autonomous patch-to-exploit AI framework",
+    "so_what": "Google's Threat Intelligence Group reported on November 16, 2026 (via The Register) the first observed framework, exploit_agent, that fully automates vulnerability discovery and exploitation with no human in the loop: it continuously diffs popular web software before and after patches, drafts exploits and executes them. The staging server held stolen victim data; telemetry pointed at French media, entertainment and education sites. GTIG says such frameworks are highly likely to keep spreading.",
+    "source_url": "https://www.theregister.com/research/2026/11/16/google-ai-agent-turned-a-security-patch-into-a-working-exploit-with-no-human-help/5309926",
+    "impact": 1,
+    "date": "2026-11-16"
+  },
+  {
+    "id": "anthropic-disclosure-30-days-cyber-security-2026-11-16",
+    "match": [
+      "cyber security"
+    ],
+    "headline": "Anthropic cuts vulnerability disclosure window from 90 to 30 days for high/critical issues",
+    "so_what": "Anthropic announced on November 16, 2026 that it is shortening its coordinated vulnerability disclosure window from 90 days to 30 days for high- and critical-severity issues (45 days for others), for vulnerabilities reported on or after January 1, 2027. Escalation to an external coordinator drops to 15 days, and full technical details will be shared 30 days after a patch instead of 45, because AI makes independent rediscovery of the same bug far more likely.",
+    "source_url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
+    "impact": -1,
+    "date": "2026-11-16"
+  },
+  {
+    "id": "gtig-exploit-agent-cybersecurity-2026-11-16",
+    "match": [
+      "cybersecurity"
+    ],
+    "headline": "GTIG: attackers ran the first fully autonomous patch-to-exploit AI framework",
+    "so_what": "Google's Threat Intelligence Group reported on November 16, 2026 (via The Register) the first observed framework, exploit_agent, that fully automates vulnerability discovery and exploitation with no human in the loop: it continuously diffs popular web software before and after patches, drafts exploits and executes them. The staging server held stolen victim data; telemetry pointed at French media, entertainment and education sites. GTIG says such frameworks are highly likely to keep spreading.",
+    "source_url": "https://www.theregister.com/research/2026/11/16/google-ai-agent-turned-a-security-patch-into-a-working-exploit-with-no-human-help/5309926",
+    "impact": 1,
+    "date": "2026-11-16"
+  },
+  {
+    "id": "anthropic-disclosure-30-days-cybersecurity-2026-11-16",
+    "match": [
+      "cybersecurity"
+    ],
+    "headline": "Anthropic cuts vulnerability disclosure window from 90 to 30 days for high/critical issues",
+    "so_what": "Anthropic announced on November 16, 2026 that it is shortening its coordinated vulnerability disclosure window from 90 days to 30 days for high- and critical-severity issues (45 days for others), for vulnerabilities reported on or after January 1, 2027. Escalation to an external coordinator drops to 15 days, and full technical details will be shared 30 days after a patch instead of 45, because AI makes independent rediscovery of the same bug far more likely.",
+    "source_url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
+    "impact": -1,
+    "date": "2026-11-16"
+  },
+  {
+    "id": "gemini-4-neon-data-analyst-2026-11-18",
+    "match": [
+      "data analyst"
+    ],
+    "headline": "Gemini 4 Neon ranks #1 on Surge AI finance, accounting and spreadsheet benchmarks",
+    "so_what": "Google's November 18, 2026 launch post for Gemini 4 Neon says it ranks #1 on most Surge AI benchmarks across finance, accounting, spreadsheet modeling and complex constraint following, scores 73.5% on Chartography for reading dense professional charts, and synthesises spreadsheets, PDFs, charts, audio and video in a single 1M-token context into structured deliverables. It is rolling out in the Gemini API, Gemini for business and the Gemini app.",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "impact": -1,
+    "date": "2026-11-18",
+    "kind": "tool"
+  },
+  {
+    "id": "openai-healthcare-agents-doctor-2026-11-16",
+    "match": [
+      "doctor"
+    ],
+    "headline": "OpenAI computer-use agents draft EHR inbox work for clinician review",
+    "so_what": "OpenAI published results on November 16, 2026 for computer-use agents in ChatGPT for Healthcare and ChatGPT for Clinicians: on synthetic data an agent reviewed visit notes and imaging, drafted an MRI order, an encounter note and a patient reply for clinician review, then prepared the prior-authorization request. Physicians rated the work very or extremely helpful in 93% of 646 assessments, and 99% of 325 reviewed inbox tasks were rated safe — all figures from OpenAI's own evaluation, with drafts kept for clinician approval.",
+    "source_url": "https://news.longevitydocs.org/technology/openai-computer-use-agents-healthcare-ehr-prior-authorization-2026",
+    "impact": -1,
+    "date": "2026-11-16"
+  },
+  {
+    "id": "abc-nonresidential-data-center-electrician-2026-11-19",
+    "match": [
+      "electrician"
+    ],
+    "headline": "ABC analysis of BLS data: nonresidential construction added 13,300 jobs in October, lifted by the data center boom",
+    "so_what": "A November 19, 2026 update citing Associated Builders and Contractors' analysis of Bureau of Labor Statistics data says nonresidential construction added 13,300 jobs in October while construction overall lost 3,000, average hourly construction pay was up 4.7% year on year, and ABC's chief economist said the data center boom lifted nonresidential hiring. BLS projects electrician employment to grow 9% from 2025 to 2035, with a May 2025 median of $63,190.",
+    "source_url": "https://aistockwire.com/blog/ai-data-center-jobs-pay-100000-without-degree-electricians-september-2026",
+    "impact": 1,
+    "date": "2026-11-19"
+  },
+  {
+    "id": "canva-ai-controls-graphic-designer-2026-11-19",
+    "match": [
+      "graphic designer",
+      "designer",
+      "design"
+    ],
+    "headline": "Canva adds AI Controls: a switch to turn off most generative AI features",
+    "so_what": "Canva announced two AI Controls on November 19, 2026 (Engadget): a switch under Profile > Settings > Permissions ('Enable generative AI features') that hides supported generative tools such as Magic Write, Magic Design, Magic Edit, Dream Lab and Canva Code, and a second setting that reduces AI-generated content in the library. Both are free for Free and Pro users and reversible; Background Remover and Magic Grab stay on because Canva classifies them as assistive, not generative.",
+    "source_url": "https://www.engadget.com/2321318/canva-will-let-users-switch-off-most-generative-ai/",
+    "impact": 0,
+    "date": "2026-11-19",
+    "kind": "tool"
+  },
+  {
+    "id": "abc-nonresidential-data-center-hvac-technician-2026-11-19",
+    "match": [
+      "hvac technician"
+    ],
+    "headline": "ABC analysis of BLS data: nonresidential construction added 13,300 jobs in October, lifted by the data center boom",
+    "so_what": "A November 19, 2026 update citing Associated Builders and Contractors' analysis of Bureau of Labor Statistics data says nonresidential construction added 13,300 jobs in October while construction overall lost 3,000, and ABC's chief economist said the data center boom lifted nonresidential hiring. Data centers are cooling-intensive buildings, and BLS projects HVAC technician employment to grow 11% from 2025 to 2035 — faster than electricians — with a May 2025 median of $61,010.",
+    "source_url": "https://aistockwire.com/blog/ai-data-center-jobs-pay-100000-without-degree-electricians-september-2026",
+    "impact": 1,
+    "date": "2026-11-19"
+  },
+  {
+    "id": "model-ml-investment-banking-2026-11-17",
+    "match": [
+      "investment banking"
+    ],
+    "headline": "Model ML raises $250M to automate investment banking grunt work",
+    "so_what": "TechCrunch (November 17, 2026) reports Model ML raised $250 million in Series B at a $1.5 billion valuation (co-led by General Atlantic and QED) to automate work traditionally performed by junior bankers and consultants: building financial models, preparing pitch decks and writing due diligence reports. Its agents integrate with Excel and PowerPoint and auto-update models and presentations when deal facts change; the company says ARR grew 12x year on year in Q3 2026.",
+    "source_url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
+    "impact": -2,
+    "date": "2026-11-17"
+  },
+  {
+    "id": "openai-healthcare-agents-nurse-2026-11-16",
+    "match": [
+      "nurse"
+    ],
+    "headline": "OpenAI computer-use agents move into healthcare admin: referrals, authorizations, discharge planning",
+    "so_what": "OpenAI published results on November 16, 2026 for computer-use agents in ChatGPT for Healthcare, ChatGPT for Clinicians and the API: the agents read screens, click and type across EHRs and payer portals to handle referrals, prior authorizations, discharge planning and document sending. CVS Health says one agent cleared a months-long document backlog over a weekend and another handles system steps for tens of thousands of consults a day, with staff checking screenshots and action logs. Reviewers rated 99% of 325 EHR inbox tasks safe (OpenAI's own evaluation).",
+    "source_url": "https://news.longevitydocs.org/technology/openai-computer-use-agents-healthcare-ehr-prior-authorization-2026",
+    "impact": -1,
+    "date": "2026-11-16"
+  },
+  {
+    "id": "gtig-exploit-agent-penetration-tester-2026-11-16",
+    "match": [
+      "penetration tester"
+    ],
+    "headline": "GTIG: attackers ran the first fully autonomous patch-to-exploit AI framework",
+    "so_what": "Google's Threat Intelligence Group reported on November 16, 2026 (via The Register) the first observed framework, exploit_agent, that fully automates vulnerability discovery and exploitation with no human in the loop: it continuously diffs popular web software before and after patches, drafts exploits and executes them. The staging server held stolen victim data; telemetry pointed at French media, entertainment and education sites. GTIG says such frameworks are highly likely to keep spreading.",
+    "source_url": "https://www.theregister.com/research/2026/11/16/google-ai-agent-turned-a-security-patch-into-a-working-exploit-with-no-human-help/5309926",
+    "impact": 1,
+    "date": "2026-11-16"
+  },
+  {
+    "id": "gemini-4-neon-pentest-penetration-tester-2026-11-18",
+    "match": [
+      "penetration tester"
+    ],
+    "headline": "Gemini 4 Neon tops Google's WebExploitBench for penetration testing (trusted defenders only)",
+    "so_what": "In its November 18, 2026 launch post, Google says Gemini 4 Neon is state-of-the-art on WebExploitBench v1.2 (51.26%) at half the cost of competing large models, and state-of-the-art on SEC-bench Pro for finding vulnerabilities (90.5%). The cyber variant rolls out only to trusted defenders in the Fairwind Program — the exploitation-validation part of penetration testing is being automated for vetted teams first.",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "impact": -1,
+    "date": "2026-11-18"
+  },
+  {
+    "id": "model-ml-private-equity-2026-11-17",
+    "match": [
+      "private equity"
+    ],
+    "headline": "Model ML raises $250M for personal AI agents for bankers, consultants and investors",
+    "so_what": "TechCrunch (November 17, 2026) reports Model ML raised $250 million in Series B at a $1.5 billion valuation. Its personal agents work inside a firm's systems and data (Excel, PowerPoint and internal tools), understand the full context of deals, and automatically update financial models and presentations when new developments affect the analysis — a workflow investors use for due diligence and portfolio work.",
+    "source_url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
+    "impact": -1,
+    "date": "2026-11-17"
+  },
+  {
+    "id": "copilot-autopilot-product-manager-2026-11-17",
+    "match": [
+      "product manager"
+    ],
+    "headline": "Microsoft Copilot Autopilot starts rolling out: an always-on agent that manages projects",
+    "so_what": "Microsoft's Ignite post (November 17, 2026) says Autopilot, an always-on autonomous agent with its own Entra Agent ID, memory and tools, is beginning to roll out to Frontier customers. It watches Teams channels, follows up on emails, runs recurring work and can manage a project without waiting for a prompt — including building a supplier-review schedule and workback plan and chasing stakeholders for updates, with check-ins before key actions.",
+    "source_url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "impact": -1,
+    "date": "2026-11-17",
+    "kind": "tool"
+  },
+  {
+    "id": "nar-ai-ethics-realtor-2026-11-20",
+    "match": [
+      "realtor",
+      "real estate agent",
+      "real estate"
+    ],
+    "headline": "NAR: 'the Realtor remains responsible for how AI is used' — 11 AI risks tied to the Code of Ethics",
+    "so_what": "Real Estate News (November 20, 2026) reports NAR's Professional Standards Committee promoted two new resources at its annual conference: 'AI and the Realtor Code of Ethics: 11 Risks Every Realtor Should Know' and transaction checklists for buyer and listing agents. The AI resource stresses that the Realtor remains responsible for AI output — including convincing but incorrect AI contract language and listing photos that break the code's true-picture mandate. It is guidance, not a new rule, and NAR calls it a living document.",
+    "source_url": "https://www.realestatenews.com/2026/11/20/new-resources-tie-nars-code-of-ethics-to-ai-use-transactions",
+    "impact": 0,
+    "date": "2026-11-20"
+  },
+  {
+    "id": "openai-healthcare-agents-registered-nurse-2026-11-16",
+    "match": [
+      "registered nurse"
+    ],
+    "headline": "OpenAI computer-use agents move into healthcare admin: referrals, authorizations, discharge planning",
+    "so_what": "OpenAI published results on November 16, 2026 for computer-use agents in ChatGPT for Healthcare, ChatGPT for Clinicians and the API: the agents read screens, click and type across EHRs and payer portals to handle referrals, prior authorizations, discharge planning and document sending. CVS Health says one agent cleared a months-long document backlog over a weekend and another handles system steps for tens of thousands of consults a day, with staff checking screenshots and action logs. Reviewers rated 99% of 325 EHR inbox tasks safe (OpenAI's own evaluation).",
+    "source_url": "https://news.longevitydocs.org/technology/openai-computer-use-agents-healthcare-ehr-prior-authorization-2026",
+    "impact": -1,
+    "date": "2026-11-16"
+  },
+  {
+    "id": "gtig-exploit-agent-soc-analyst-2026-11-16",
+    "match": [
+      "soc analyst"
+    ],
+    "headline": "GTIG: attackers ran the first fully autonomous patch-to-exploit AI framework",
+    "so_what": "Google's Threat Intelligence Group reported on November 16, 2026 (via The Register) the first observed framework, exploit_agent, that fully automates vulnerability discovery and exploitation with no human in the loop: it continuously diffs popular web software before and after patches, drafts exploits and executes them. The staging server held stolen victim data; telemetry pointed at French media, entertainment and education sites. GTIG says such frameworks are highly likely to keep spreading.",
+    "source_url": "https://www.theregister.com/research/2026/11/16/google-ai-agent-turned-a-security-patch-into-a-working-exploit-with-no-human-help/5309926",
+    "impact": 1,
+    "date": "2026-11-16"
+  },
+  {
+    "id": "gemini-4-neon-software-developer-2026-11-18",
+    "match": [
+      "software developer"
+    ],
+    "headline": "Gemini 4 Neon launches: #1 on the Coding Agent Index, frontier coding at $3/$15",
+    "so_what": "Google introduced Gemini 4 Neon on November 18, 2026, available via the Gemini API, AI Studio, Gemini for business, Antigravity and the Gemini app at $3/$15 per million tokens. Google reports #1 overall on the Artificial Analysis Coding Agent Index (58.6), 65.2% on Terminal-Bench 4.1 and 46.2% on FrontierCode 2.0, with multi-file debugging and refactoring across repositories — frontier-level coding-agent work at a mid-tier price.",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "impact": -1,
+    "date": "2026-11-18",
+    "kind": "tool"
+  },
+  {
+    "id": "anthropic-disclosure-30-days-software-developer-2026-11-16",
+    "match": [
+      "software developer"
+    ],
+    "headline": "Anthropic cuts vulnerability disclosure window from 90 to 30 days for high/critical issues",
+    "so_what": "Anthropic announced on November 16, 2026 that it is shortening its coordinated vulnerability disclosure window from 90 days to 30 days for high- and critical-severity issues (45 days for others), for vulnerabilities reported on or after January 1, 2027. Escalation to an external coordinator drops to 15 days, and full technical details will be shared 30 days after a patch instead of 45, because AI makes independent rediscovery of the same bug far more likely.",
+    "source_url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
+    "impact": -1,
+    "date": "2026-11-16"
+  },
+  {
+    "id": "deephealth-thyroid-ultrasound-sonographer-2026-11-19",
+    "match": [
+      "sonographer"
+    ],
+    "headline": "DeepHealth: AI thyroid ultrasound reporting kept unchanged in 88.7% of nodules across 90,000+ exams",
+    "so_what": "DeepHealth's GlobeNewswire release (November 19, 2026) ahead of RSNA 2026 reports a prospective, real-world deployment of its Thyroid Solution across more than 90,000 US exams: radiologists retained all five AI-generated nodule descriptors without modification in 88.7% of nodules, which the company says supports incorporating AI-generated reporting into routine care to improve consistency and speed workflow. The evidence is about the reporting layer of ultrasound, not image acquisition.",
+    "source_url": "https://pr.capecorallivingmagazine.com/article/DeepHealth-to-Present-Recent-Clinical-Evidence-Demonstrating-the-Breadth-and-Impact-of-Its-AI-Portfolio-at-RSNA-2026/6afed78e578f51787f2850f4",
+    "impact": 0,
+    "date": "2026-11-19"
+  },
+  {
+    "id": "pg-supply-automation-supply-chain-analyst-2026-11-19",
+    "match": [
+      "supply chain analyst"
+    ],
+    "headline": "P&G to cut 20-30% of product-supply workforce by 2030 as it automates its supply chain",
+    "so_what": "At its November 19, 2026 investor day, Procter & Gamble said it plans to cut 20% to 30% of its product-supply jobs, including contractors, by 2030 as it implements more automation into its supply chain (Dow Jones via Morningstar). The cut is part of $1.8 billion in annual productivity savings under its Supply 3.0 program of digitising and automating the supply chain; P&G did not give an absolute headcount.",
+    "source_url": "https://www.morningstar.com/news/dow-jones/2026111910700/pg-to-cut-up-to-30-of-product-supply-workers-amid-automation-push",
+    "impact": -2,
+    "date": "2026-11-19"
+  },
+  {
+    "id": "florida-ai-rule-teacher-2026-11-19",
+    "match": [
+      "teacher"
+    ],
+    "headline": "Florida's AI rule: every district must adopt an AI policy by July 1, 2027; Sarasota adopted its policy this week",
+    "so_what": "The Education Press (November 19, 2026) explains Florida State Board Rule 6A-1.0957: every district and charter board must adopt an AI amendment to its internet safety policy by July 1, 2027, with 18 requirements including parent notice and opt-in, a public list of approved tools, a ban on AI companions, and mandatory staff training on AI risks and safety. Sarasota County's board adopted its seven-page policy on November 17. The rule states AI must supplement, not replace, teachers' professional judgement, and may never make grading or discipline decisions without human review.",
+    "source_url": "https://theeducationpress.com/news/florida-ai-rule-schools-july-2027-sarasota-policy/",
+    "impact": 0,
+    "date": "2026-11-19"
   }
 ];
