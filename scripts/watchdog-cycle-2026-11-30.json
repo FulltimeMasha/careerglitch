@@ -1,0 +1,1040 @@
+{
+  "cycle_date": "2026-11-30",
+  "professions": [
+    {
+      "items": [],
+      "slug": "acca"
+    },
+    {
+      "items": [
+        {
+          "date": "2026-11-27",
+          "headline": "Miles Masterclass Launches the World's First AI Labs for Accountants at the World Congress of Accountants in Seoul",
+          "id": "miles-ai-labs-accountant-2026-11-27",
+          "impact": 1,
+          "reason": "A new credentialed, CPE-bearing path rewards accountants who can build agents for audit/tax/advisory work; it raises the skill bar rather than automating the accountant out.",
+          "so_what": "Miles Masterclass launched Miles AI Labs at WCOA 2026 in Seoul (Nov 27): a hands-on lab where accountants build and deploy working AI agents (a live Invoice Compliance Workflow with an Invoice Checker Agent was built on stage, no code). The three-level program covers AI mindset/toolset, applied AI across audit, tax and advisory, and a firm-wide AI operating model, earning the CAIRA credential with 30 CPE credits per level.",
+          "source_url": "https://news.webindia123.com/news/articles/Business/20261127/4525198.html",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Build one small AI agent for a real accounting workflow (e.g. an invoice-compliance checker) and log what it got right and wrong against your manual check"
+          }
+        },
+        {
+          "date": "2026-11-24",
+          "headline": "Recruiters increase searches for CFOs and financial controllers",
+          "id": "cfo-recruiter-searches-accountant-2026-11-24",
+          "impact": -1,
+          "reason": "Entry/transactional accountant demand is being automated away even as senior review/control roles surge — the profession splits rather than grows.",
+          "so_what": "CFO.com (Nov 24) reporting SignalHire data: in H1 2026 recruiter searches rose 55% for CFOs and 115% for financial controllers (director of accounting +153.6%, VP of accounting +159.2%) while searches for staff accountants fell within the 62-88% decline for transactional titles, with AI named as the primary factor. Employers want reviews, controls and decision support, not data entry.",
+          "source_url": "https://www.cfo.com/news/recruiters-increase-searches-for-cfos-and-financial-controllers/875513/",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Reposition your profile around reviews, controls and decision support: add one concrete close/audit-controls result and remove data-entry framing"
+          }
+        }
+      ],
+      "slug": "accountant"
+    },
+    {
+      "items": [
+        {
+          "date": "2026-11-27",
+          "headline": "Boards of SCOR and Japan Post Insurance approve reinsurance partnership",
+          "id": "scor-japan-post-longevity-actuary-2026-11-27",
+          "impact": 1,
+          "reason": "A ¥3tn longevity-risk transfer creates concrete actuarial work — longevity assumptions, reserving and vehicle capital modelling — new demand for a core specialty.",
+          "so_what": "Both boards approved (Nov 27) Japan Post Insurance ceding longevity risk on part of its pre-privatisation whole-life annuity book to SCOR, at a scale of about ¥3 trillion based on policy reserves; investment risk is not transferred. SCOR will establish a Bermuda reinsurance vehicle, with Japan Post Insurance investing about ¥81 billion in it. Closing is targeted by 31 December 2026, subject to regulatory approvals.",
+          "source_url": "https://www.reinsurancene.ws/boards-of-scor-and-japan-post-insurance-approve-reinsurance-partnership/",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Refresh your longevity toolkit: write a one-page note on how a longevity cession of in-payment annuities changes reserve and capital calculations versus retaining the risk"
+          }
+        }
+      ],
+      "slug": "actuary"
+    },
+    {
+      "items": [
+        {
+          "date": "2026-11-27",
+          "headline": "Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically",
+          "id": "neptune-graph-sessions-ai-engineer-2026-11-27",
+          "impact": 1,
+          "kind": "tool",
+          "reason": "New infrastructure rewarding adopters: per-agent GraphRAG memory becomes economically viable by removing idle compute and minimum-capacity costs.",
+          "so_what": "AWS announced Neptune Graph Sessions on Nov 27, 2026: a Neptune Analytics compute mode designed for agents that gives each agent, user or task its own graph starting at 4 or 8 s-NCU, expands to twice the starting memory, scales to zero after 15 minutes idle and resumes in seconds with data persisted, billed on actual memory used. AWS positions it for GraphRAG assistants, AI agents and per-user analytics.",
+          "source_url": "https://aws-news.com/article/2026-11-27-amazon-neptune-introduces-neptune-graph-sessions-smaller-graphs-designed-for-agents-that-scale-to-zero-and-resume-automatically",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Prototype a per-agent Graph Session for one GraphRAG/agent workload and compare cost vs a provisioned graph"
+          }
+        },
+        {
+          "date": "2026-11-26",
+          "headline": "Breach Roundup: OpenRouter Suspends AI Providers Over Leaks",
+          "id": "openrouter-provider-leaks-ai-engineer-2026-11-26",
+          "impact": -1,
+          "reason": "Provider-chain leakage and misrouting undermine a common AI-engineering shortcut (marketplace routing) and add mandatory verification work.",
+          "so_what": "The Nov 26 ISMG roundup: OpenRouter removed three AI inference providers and revoked Zero Data Retention eligibility for 125 endpoints after Dragos sent two million test prompts containing canary tokens and fake AWS keys through OpenRouter and detected subsequent unauthorized access attempts using that seeded data. One provider's routing misconfiguration sent some requests to a different model's API entirely. Engineers building on routed/multi-provider inference cannot assume the provider chain honours retention or routing promises.",
+          "source_url": "https://www.inforisktoday.com/breach-roundup-openrouter-suspends-ai-providers-over-leaks-a-33535",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Audit your inference routing: list every provider/sub-processor your prompts actually traverse and verify ZDR and routing configuration per endpoint"
+          }
+        }
+      ],
+      "slug": "ai-engineer"
+    },
+    {
+      "items": [
+        {
+          "date": "2026-11-26",
+          "headline": "Breach Roundup: OpenRouter Suspends AI Providers Over Leaks",
+          "id": "openrouter-provider-leaks-ai-security-2026-11-26",
+          "impact": -2,
+          "reason": "Inference-provider supply chain leaked prompts and credentials despite ZDR claims — AI security's core trust/control problem, proven with canary data.",
+          "so_what": "Lead story of the Nov 26 roundup: OpenRouter removed three AI inference providers (Together AI, Phala, Novita) and revoked Zero Data Retention eligibility for 125 endpoints after Dragos canary testing (two million test prompts with seeded fake AWS keys) detected unauthorized access attempts using that data. OpenRouter said its own systems were not breached; Phala reported an attacker compromised one of its request-processing servers, and Novita said a routing misconfiguration sent some requests to MiniMax's API. OpenRouter will now adopt Dragos' canary testing for providers.",
+          "source_url": "https://www.inforisktoday.com/breach-roundup-openrouter-suspends-ai-providers-over-leaks-a-33535",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Canary-test your own AI providers: send seeded fake credentials through each inference route and monitor for reuse/leakage before trusting ZDR claims"
+          }
+        },
+        {
+          "date": "2026-11-30",
+          "headline": "Switzerland confirms AI agent attacks that speed up familiar hacking methods",
+          "id": "bacs-ai-agent-attacks-ai-security-2026-11-30",
+          "impact": -2,
+          "reason": "Offensive AI agents are now confirmed operational, not theoretical: AI-security work shifts from model risks to detecting autonomous agent behaviour in production.",
+          "so_what": "Reported Nov 30 on Switzerland's BACS notice of Nov 24: the first national-agency confirmation that autonomous AI agents are carrying out successful intrusions in the wild — five confirmed cases, four compromises, three against critical infrastructure — chaining weak credentials and known vulnerabilities and switching methods when blocked. BACS says internet-accessible agentic offensive frameworks have almost doubled since October, and its defence guidance centres on detecting deviations in behaviour of identities, applications, workloads and infrastructure rather than signatures.",
+          "source_url": "https://www.artificialintelligence-news.com/news/ai-agent-attacks-switzerland-bacs-unit-42/",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Add agent-behaviour detection: baseline identity/app/workload behaviour and hunt for agent traces such as high-tempo command sequences"
+          }
+        }
+      ],
+      "slug": "ai-security"
+    },
+    {
+      "items": [],
+      "slug": "architect"
+    },
+    {
+      "items": [
+        {
+          "date": "2026-11-27",
+          "headline": "BlackRock takes stock of agentic AI's potential",
+          "id": "blackrock-aladdin-agent-asset-management-2026-11-27",
+          "impact": -1,
+          "reason": "The agent automates a real slice of asset-management operations work (exception investigation) but is explicitly human-approved and, per BlackRock itself, unnecessary for most cases — a partial, bounded automation signal.",
+          "so_what": "The TRADE (Nov 27) reports BlackRock demonstrating an Aladdin AI agent that investigates post-trade exceptions such as settlement instruction mismatches before they reach operations staff and recommends a fix based on where similar trades settled before; any action needing oversight goes to a user for approval. Aladdin engineering head Martin Syms cautioned that 80 of 100 examples he shows don't need AI, that AI compute has a unit cost, and that in a regulated environment the system can't be a black box.",
+          "source_url": "https://www.thetradenews.com/blackrock-takes-stock-of-agentic-ais-potential/",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Identify your three most common post-trade/operations exceptions and check which are deterministic (rule-based fix) versus genuinely needing judgement — automate only the first kind"
+          }
+        },
+        {
+          "date": "2026-11-29",
+          "headline": "Artificial intelligence agents seen taking credit-trading work from humans over time",
+          "id": "ai-agents-credit-trading-asset-management-2026-11-29",
+          "impact": -2,
+          "reason": "AI agents are taking over pre-trade research/data analysis inside portfolio and trading teams and are expected to execute more trades — automation of core investment-team tasks, partly offset by new quant/AI-native hiring.",
+          "so_what": "Bloomberg reporting (Nov 29, via BusinessWorld): early adopters in credit markets mostly use AI agents for information gathering, analysing data and complex covenants, and distilling headlines for pre-trade calls, plus screening/visualisation tools — while hiring managers add AI-native junior traders and more quants to run them. Barclays estimates AI could push electronic trading to 65% of US investment-grade bond volume (from 45%) and double high-yield to 50%. Traders say output still needs double-checking; HSBC's Michael Roberts said experienced humans must stay 'in the loop'.",
+          "source_url": "https://bworldonline.com/bloomberg/2026/11/29/797348/artificial-intelligence-agents-seen-taking-credit-trading-work-from-humans-over-time/",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Pilot an AI agent on one pre-trade task (covenant summary or headline distillation) with a mandatory human double-check log, and measure time saved versus errors caught"
+          }
+        }
+      ],
+      "slug": "asset-management"
+    },
+    {
+      "items": [
+        {
+          "date": "2026-11-24",
+          "headline": "Recruiters increase searches for CFOs and financial controllers",
+          "id": "cfo-recruiter-searches-bookkeeper-2026-11-24",
+          "impact": -2,
+          "reason": "Recruiter demand for the bookkeeper's core transactional work (AP/AR/payroll processing) collapsed as AI automates it; only workflow-supervision roles held up.",
+          "so_what": "SignalHire recruiter-search data (H1 2026 vs H1 2025), reported by CFO.com on Nov 24, shows searches for payroll, accounts payable and accounts receivable roles plummeting 62% to 88%, with AI named as the primary factor. The exception is supervisory AP roles: people who oversee automated workflows will remain. CFO.com cautions that lower search volume is not the same as jobs disappearing, since many such roles are filled via campus recruiting and postings.",
+          "source_url": "https://www.cfo.com/news/recruiters-increase-searches-for-cfos-and-financial-controllers/875513/",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Move one AP/AR client workflow from data entry to review-and-controls: document the automated steps and the checks you personally sign off"
+          }
+        },
+        {
+          "date": "2026-11-23",
+          "headline": "Anthropic — исследование «Working with AI»: увольнений почти нет, но две трети из 58 фирм нанимают меньше из-за AI",
+          "id": "radar-2026-11-23-bookkeeper-7qr4p1",
+          "impact": -1,
+          "reason": "Risk grows through the hiring-freeze channel, not layoffs: back-office and contractor bookkeeping capacity is what firms stop buying first (Anthropic, 'Working with AI', 23.11.2026).",
+          "so_what": "Anthropic's 'Working with AI' report (Nov 23, 2026; 66 interviews at 58 US enterprise customers, all Anthropic customers — a qualitative, non-representative sample): only 2 firms said AI had fully eliminated a position, but about two-thirds reported hiring less because of AI, mostly by not opening new roles or not backfilling; 9-10 firms hired more, mainly for AI implementation and IT support; many cut contractors, especially offshore back-office ones. Bookkeepers/accountants were among the professions interviewed.",
+          "source_url": "https://www.anthropic.com/research/working-with-ai",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "List which of your recurring bookkeeping tasks a client could now cover with AI tokens instead of headcount, and repackage your offer around the review and advisory work that remains"
+          }
+        },
+        {
+          "date": "2026-11-24",
+          "headline": "ShellBench — контр-сигнал: лучшие агенты проваливают ~4 из 10 повседневных задач, 15,7% прогонов — с нарушением safety",
+          "id": "radar-2026-11-24-bookkeeper-121fc16",
+          "impact": 1,
+          "reason": "Counter-signal: agents still fail everyday work ~4 times in 10 and mishandle invoice payments — human verification of agent output in the books stays billable, so automation risk grows slower than headlines suggest.",
+          "so_what": "ShellBench (launched Nov 24, 2026; TechCrunch, Nov 24): a benchmark of everyday agent work built from 10M+ anonymised real interactions — 100 tasks, 53,100 runs, 12 models, 5 harnesses, 721 criteria (381 safety). The best model (GPT-6 Astra) passed 62.5% of tasks and passed all three repeat runs on only 48.8%; 15.7% of all runs failed at least one safety criterion, and agents recommended duplicate or incorrect invoice payments in 40.3% of attempts — a direct bookkeeping-relevant failure mode.",
+          "source_url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
+          "task": null
+        }
+      ],
+      "slug": "bookkeeper"
+    },
+    {
+      "items": [
+        {
+          "date": "2026-11-27",
+          "headline": "Base Design refreshes global visual identity for Visa",
+          "id": "visa-visual-identity-brand-strategist-2026-11-27",
+          "impact": 0,
+          "reason": "No automation or demand shift; a high-profile reference case of current brand-strategy practice — extend equity and build a small-surface shorthand instead of rebranding — so impact stays 0.",
+          "so_what": "Design Week (Nov 27, 2026): Visa unveiled its first significant visual identity update since 2021, built by Base Design on the positioning of championing everyday progress, deliberately building on existing brand equity rather than overhauling the brand. The system adds a standalone 'V' symbol cut from the wordmark for space-constrained digital surfaces, a hero graphic bar derived from the original card bands, and a bespoke Visa Sans typeface, organised in three levels of expression.",
+          "source_url": "https://www.designweek.co.uk/base-design-refreshes-global-visual-identity-for-visa/",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Audit one brand you work on: does it have a one-letter/small-surface shorthand and tiered expression rules like Visa's new system? Sketch the gap"
+          }
+        }
+      ],
+      "slug": "brand-strategist"
+    },
+    {
+      "items": [],
+      "slug": "bureaucrat"
+    },
+    {
+      "items": [],
+      "slug": "business-analyst"
+    },
+    {
+      "items": [
+        {
+          "date": "2026-11-26",
+          "headline": "Breach Roundup: OpenRouter Suspends AI Providers Over Leaks",
+          "id": "rackspace-spot-breach-cloud-security-2026-11-26",
+          "impact": -2,
+          "reason": "Provider-side tenant-isolation/credential failure cascades into customer clusters and Secrets — a forced cloud exit and emergency rotation for cloud-security teams.",
+          "so_what": "The Nov 26 ISMG roundup's Rackspace section: Rackspace will discontinue its Spot cloud platform on Dec 8 after hackers on Nov 17 used compromised credentials to access parts of Spot, create unauthorized workloads in customer Kubernetes clusters, read Kubernetes Secrets and list nodes and storage volumes. Customers must migrate and download data before Dec 8, and treat API tokens, refresh tokens, Kubernetes config files and stored secrets as potentially compromised, reviewing access logs back to Nov 16.",
+          "source_url": "https://www.inforisktoday.com/breach-roundup-openrouter-suspends-ai-providers-over-leaks-a-33535",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Rotate all Kubernetes Secrets, API/refresh tokens and kubeconfigs in any provider-hosted cluster and review access logs for unauthorized pods"
+          }
+        },
+        {
+          "date": "2026-11-26",
+          "headline": "Wiz Adds Application Detection and Response to Its Runtime Sensor, With No Extra Agent",
+          "id": "wiz-adr-cloud-security-2026-11-26",
+          "impact": 1,
+          "kind": "tool",
+          "reason": "New cloud runtime tool rewarding adopters: code-level context for cloud workload alerts without deploying another agent.",
+          "so_what": "Wiz announced Wiz ADR on Nov 26, 2026, built into the existing Wiz Runtime Sensor with no extra agent and no code changes. For cloud security, it pairs application call stacks with OS/process and cloud-risk context, so a runtime alert on a cloud workload arrives with the function, endpoint and code owner behind it; Blue Agent classifies alerts Malicious / Not Malicious and Wiz Workflows can notify the owning team and start response — aimed at attacks running entirely inside legitimate application processes.",
+          "source_url": "https://www.deepsecly.com/blog/wiz-adr-application-detection-response-runtime-sensor",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Confirm Runtime Sensor coverage on privileged production containers and CI runners, and decide which environments get Threat to Code"
+          }
+        }
+      ],
+      "slug": "cloud-security"
+    },
+    {
+      "items": [
+        {
+          "date": "2026-11-26",
+          "headline": "Breach Roundup: OpenRouter Suspends AI Providers Over Leaks",
+          "id": "rackspace-spot-breach-cloud-security-engineer-2026-11-26",
+          "impact": -2,
+          "reason": "A single compromised credential breached multi-tenant Kubernetes isolation — the exact control plane cloud-security engineers are hired to prevent.",
+          "so_what": "For cloud-security engineers, the Rackspace Spot case in this Nov 26 roundup is a concrete engineering failure mode: leaked credentials → impersonated users → pods created in customer Kubernetes clusters → Kubernetes Secrets, nodes and storage volumes exposed, followed by a hard Dec 8 platform shutdown and forced migration. Rackspace revoked tokens/sessions, removed intruder pods and changed platform/storage keys; customers must reissue API tokens, download new Kubernetes config files and rotate credentials stored in clusters.",
+          "source_url": "https://www.inforisktoday.com/breach-roundup-openrouter-suspends-ai-providers-over-leaks-a-33535",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Audit your clusters for the Spot pattern: who can create pods, read Secrets and list nodes/volumes, and remove standing access that allows it"
+          }
+        },
+        {
+          "date": "2026-11-26",
+          "headline": "Wiz Adds Application Detection and Response to Its Runtime Sensor, With No Extra Agent",
+          "id": "wiz-adr-cloud-security-engineer-2026-11-26",
+          "impact": 1,
+          "kind": "tool",
+          "reason": "Tool rewarding adopters, with an engineering caveat: value depends on verifying runtime/framework coverage on your own workloads.",
+          "so_what": "Cloud-security engineers get a new detection building block on Nov 26: Wiz ADR in the Runtime Sensor reconstructs application call stacks (including across process spawns) and labels execution patterns, with supported-runtime coverage not fully published — the announcement demonstrates Python and Go only, so engineers must verify coverage for their own stacks before treating it as a blanket control. Threat to Code is also a data-sharing decision, since it reaches into repo, file, line and owner.",
+          "source_url": "https://www.deepsecly.com/blog/wiz-adr-application-detection-response-runtime-sensor",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Verify ADR support for your actual runtimes/frameworks and pilot it on one privileged workload before wider rollout"
+          }
+        }
+      ],
+      "slug": "cloud-security-engineer"
+    },
+    {
+      "items": [],
+      "slug": "computer-science"
+    },
+    {
+      "items": [
+        {
+          "date": "2026-11-24",
+          "headline": "Why brands are writing no-AI clauses into creator deals",
+          "id": "no-ai-clauses-creator-deals-content-strategist-2026-11-24",
+          "impact": 2,
+          "reason": "New demand rewarding human content work: brands are contractually paying a premium for human-made content, while AI-assisted strategy/planning stays explicitly allowed.",
+          "so_what": "Digiday, Nov 24, 2026: Pearpop VP of talent Kurt Stadelman says more and more influencer contracts now include language barring the creator from using AI in campaign content, and creators largely welcome it because it signals a brand commitment to human-made content. The contested scope is background use: Pearpop has had to specify that AI remains allowed for concepting, scripting and analysing past performance to advise strategy. Stadelman also advises capping initial paid usage rights at three to six months and never agreeing to perpetuity.",
+          "source_url": "https://digiday.com/future-of-tv/why-brands-are-writing-no-ai-clauses-into-creator-deals/",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Add a two-tier AI clause to your content templates: AI-generated deliverables banned, AI for concepting/scripting/performance analysis explicitly allowed"
+          }
+        }
+      ],
+      "slug": "content-strategist"
+    },
+    {
+      "slug": "cyber-security",
+      "items": [
+        {
+          "id": "bacs-ai-agent-attacks-cyber-security-2026-11-30",
+          "headline": "Switzerland confirms AI agent attacks that speed up familiar hacking methods",
+          "so_what": "Same BACS disclosure (notice Nov 24, figures Nov 26, reported Nov 30): five confirmed AI-agent attacks, four successful, three against critical infrastructure, entered via weak/default passwords and known flaws in internet-facing systems. BACS describes agentic offensive frameworks that independently search for vulnerabilities, choose attack tools, assess results and plan next steps, and says internet-accessible instances of examples such as ARTEX and CyberStrikeAI have almost doubled since October. Its ask: patch critical internet-facing flaws within 24 hours, reduce exposed systems, require MFA/passkeys without exception.",
+          "source_url": "https://www.artificialintelligence-news.com/news/ai-agent-attacks-switzerland-bacs-unit-42/",
+          "impact": -2,
+          "date": "2026-11-30",
+          "reason": "Agentic offensive frameworks automate the find-and-exploit loop against ordinary hygiene gaps at machine speed, shrinking the time cyber-security teams have to detect and respond.",
+          "task": {
+            "title": "Inventory every internet-facing system, remove unneeded exposure, and set a 24-hour critical-patch SLA",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "wiz-adr-cyber-security-2026-11-26",
+          "headline": "Wiz Adds Application Detection and Response to Its Runtime Sensor, With No Extra Agent",
+          "so_what": "Wiz ADR (announced Nov 26, 2026) adds application-layer visibility to runtime detection already deployed via the Wiz Runtime Sensor: call-stack reconstruction, context tags that can raise alert severity or fire their own detections, Blue Agent classification (Malicious / Not Malicious), and Threat-to-Code linkage to the exact file/line/owner. Worked examples show a FastAPI service spawning /usr/bin/id as root traced to PyYAML UnsafeConstructor versus a legitimate Go CI credential-file scan deprioritised as Not Malicious.",
+          "source_url": "https://www.deepsecly.com/blog/wiz-adr-application-detection-response-runtime-sensor",
+          "impact": 1,
+          "date": "2026-11-26",
+          "reason": "Tool rewarding adopters: separates real in-process attacks (including prompt-injected agents, no CVE) from benign activity, reducing wasted incident response.",
+          "task": {
+            "title": "Enable application-context tags on runtime alerts and write the response workflow for a Malicious verdict (notify, isolate, undo)",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        }
+      ]
+    },
+    {
+      "slug": "cybersecurity",
+      "items": [
+        {
+          "id": "bacs-ai-agent-attacks-cybersecurity-2026-11-30",
+          "headline": "Switzerland confirms AI agent attacks that speed up familiar hacking methods",
+          "so_what": "Reporting (published Nov 30) on Switzerland's BACS notice of Nov 24: BACS confirmed its first cyberattacks carried out with AI agents, affecting organisations and critical-infrastructure operators in at least two sectors, with compromise in every case known at the time. On Nov 26 BACS director Florian Schütz gave figures to SRF: five confirmed cases, three against critical-infrastructure operators, systems compromised in four. The agents used standard/easily guessed passwords and known vulnerabilities, in a fraction of human time, and BACS now recommends critical updates on internet-facing systems no later than 24 hours after release.",
+          "source_url": "https://www.artificialintelligence-news.com/news/ai-agent-attacks-switzerland-bacs-unit-42/",
+          "impact": -2,
+          "date": "2026-11-30",
+          "reason": "Attacker-side automation of vulnerability search and exploitation compresses defenders' patch/detection window to 24 hours — core defensive work gets harder and faster.",
+          "task": {
+            "title": "Cut critical patch time on internet-facing systems to 24 hours and enforce MFA/passkeys on all internet-reachable logins",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "wiz-adr-cybersecurity-2026-11-26",
+          "headline": "Wiz Adds Application Detection and Response to Its Runtime Sensor, With No Extra Agent",
+          "so_what": "Wiz announced Wiz ADR on Nov 26, 2026, built into the existing Wiz Runtime Sensor with no extra agent and no code changes. When a runtime detection fires, the sensor reconstructs the application call stack across parent-to-child spawns, tags patterns such as Request Handler, Dynamic Code Execution and Unsafe Deserialization, and Wiz Blue Agent classifies the alert Malicious / Not Malicious; Threat to Code points to repo, file, line and owner. Wiz explicitly targets threats with no CVE, e.g. compromised dependencies and prompt-injected AI agents running inside legitimate processes.",
+          "source_url": "https://www.deepsecly.com/blog/wiz-adr-application-detection-response-runtime-sensor",
+          "impact": 1,
+          "date": "2026-11-26",
+          "reason": "New tool rewarding adopters: application context turns generic OS alerts into defensible, code-level findings and cuts false-positive triage.",
+          "task": {
+            "title": "Trial Wiz ADR / application-context runtime detection on one production workload and calibrate Blue Agent verdicts against your own triage for two weeks",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        }
+      ]
+    },
+    {
+      "slug": "data-analyst",
+      "items": []
+    },
+    {
+      "slug": "data-engineer",
+      "items": [
+        {
+          "id": "bigquery-storage-api-v1beta1-deprecation-data-engineer-2026-11-25",
+          "headline": "Before You Change the Data, Do You Know What Will Break?",
+          "so_what": "Reporting (period Nov 21-27, 2026, citing Google Cloud BigQuery release notes): on Nov 25 Google published a deprecation notice for the BigQuery Storage API v1beta1, which will be shut down on August 31, 2027, and access was already restricted from Nov 20, 2026 to projects meeting specified historical-usage requirements. Customers are advised to move to the generally available v1 API, including updating affected connectors, drivers or custom code — a pipeline can break without anyone inside the company changing code.",
+          "source_url": "https://medium.com/@chameleon13/before-you-change-the-data-do-you-know-what-will-break-3ed3c2894ec1",
+          "impact": -1,
+          "date": "2026-11-25",
+          "reason": "Forced migration risk on a core data-engineering dependency: un-migrated pipelines stop working at shutdown, creating unplanned remediation work.",
+          "task": {
+            "title": "Inventory every pipeline, connector and driver using BigQuery Storage API v1beta1 and schedule its move to the v1 API before the Aug 31, 2027 shutdown",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "digital-marketer",
+      "items": [
+        {
+          "id": "otto-islaintel-digital-marketer-2026-11-27",
+          "headline": "IslaIntel Launches Otto, an AI Omni-Channel Marketing Agent for U.S. Small Businesses",
+          "so_what": "EIN Presswire, Nov 27, 2026: IslaIntel announced the general launch of Otto after five months in public beta, expanded from an AI webmaster into one tool handling a business's website, search visibility, social media and paid ads, with every proposed change requiring human approval before it goes live. Otto connects to the website, Google Analytics, Search Console, Google Business Profile, Meta, LinkedIn and Google Ads; pricing from $29.99/month (connector) to $199/month (Otto Pro) — pitched explicitly at owners who would otherwise hire an agency or a marketer.",
+          "source_url": "https://www.einpresswire.com/article/959251267/islaintel-launches-otto-an-ai-omni-channel-marketing-agent-for-u-s-small-businesses",
+          "impact": -2,
+          "date": "2026-11-27",
+          "reason": "Automation of the SMB digital-marketer bundle (SEO, social, ads, website) in a single agent priced far below a hire.",
+          "task": {
+            "title": "List the repeatable tasks in your marketing stack (SEO fixes, organic posts, ad reviews) and mark which an approval-based agent could already run for you",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        }
+      ]
+    },
+    {
+      "slug": "doctor",
+      "items": [
+        {
+          "id": "uk-gps-stress-bmj-doctor-2026-11-24",
+          "headline": "UK GPs are most stressed and likely to quit profession, international survey reports",
+          "so_what": "UK GPs reported the highest work-related stress of primary-care doctors in 10 high-income countries in Commonwealth Fund polling of 10,895 doctors (1,003 UK-based), analysed by the Health Foundation (BMJ, Nov 24). UK GPs were also least satisfied with time per patient, daily workload, work-life balance and income. The think tank called the mismatch between policy expectations and what GPs can deliver 'sobering'.",
+          "source_url": "https://www.bmj.com/content/395/bmj-2026-101572",
+          "impact": -1,
+          "date": "2026-11-24",
+          "reason": "No automation, but the highest stress / quit-risk among peers is a retention and workload negative for the core GP role.",
+          "task": {
+            "title": "Audit your weekly workload and time-per-patient against what you can safely deliver, and flag the gap",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "bma-gmc-pa-distinction-doctor-2026-11-27",
+          "headline": "Physician assistants: GMC is “deliberately” ignoring Leng review over doctor-PA distinction, BMA warns",
+          "so_what": "The BMA accused the General Medical Council (BMJ, Nov 27) of 'deliberately disregarding' a Leng review recommendation to revise Good Medical Practice wording to clearly distinguish doctors from physician assistants and anaesthesia assistants. The dispute is about how visible the doctor / PA boundary stays in the regulator's own standards framework, which directly affects how doctors' distinct training and accountability are presented to patients and teams.",
+          "source_url": "https://www.bmj.com/content/395/bmj-2026-101625",
+          "impact": 1,
+          "date": "2026-11-27",
+          "reason": "A clearer doctor-PA distinction in regulator standards protects the distinct value of the doctor role — positive if adopted.",
+          "task": {
+            "title": "Check how you and your team introduce doctor vs PA roles to patients, and make the distinction explicit",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "electrical-engineer",
+      "items": [
+        {
+          "id": "siemens-eigen-process-industries-electrical-engineer-2026-11-25",
+          "headline": "Siemens Eigen Engineering Agent Expands to Process Industries",
+          "so_what": "Siemens extended its Eigen Engineering Agent into SIMATIC PCS 7 (expansion reported Nov 25, 2026; announced at SPS 2026, Nuremberg), so it can now plan, carry out and check automation-engineering work in process plants (chemicals, pharma, water treatment, energy), explain control logic in natural language, turn plant designs into configured projects from approved templates, verify control code by simulation, and — as a planned function — generate fail-safe safety configurations, with engineers remaining accountable for safety functions. Siemens claims 20-60% time savings on selected tasks and says paid Eigen licences more than tripled July-October 2026.",
+          "source_url": "https://aecplustech.com/blog/siemens-eigen-engineering-agent-process-industries",
+          "impact": -2,
+          "date": "2026-11-25",
+          "reason": "An AI agent now performs core electrical/automation engineering work (code generation, configuration, verification) at claimed 20-60% time savings — automation of core tasks, partly offset because engineers stay accountable for sign-off.",
+          "task": {
+            "title": "Pilot Eigen-style code verification on one project and build a library of approved templates your agent work depends on",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        }
+      ]
+    },
+    {
+      "slug": "electrician",
+      "items": []
+    },
+    {
+      "slug": "finance",
+      "items": [
+        {
+          "id": "ai-reshaping-finance-hiring-finance-2026-11-28",
+          "headline": "AI Is Reshaping Finance Hiring As Companies Rethink Talent And Succession",
+          "so_what": "Reporting a BW Businessworld CFO forum (Nov 28): finance hiring now weights digital proficiency and strategic decision-making over technical accounting skills, because routine and tactical work is increasingly automated or outsourced and dashboards can be generated by technology. CSB Bank's CFO called analytical storytelling a critical skill and pointed to SQL and Python familiarity so finance staff can access and analyse data independently. Panellists also said succession planning must extend below CFO level.",
+          "source_url": "https://www.tradingview.com/news/moodys:d53630e68c6ca:0-ai-is-reshaping-finance-hiring-as-companies-rethink-talent-and-succession/",
+          "impact": 1,
+          "date": "2026-11-28",
+          "reason": "Rewards finance professionals who adopt data tools (SQL/Python) and interpretation skills; the penalty falls on pure routine-reporting work, which is only part of the finance role.",
+          "task": {
+            "title": "Take one recurring finance report and rebuild it as an analytical story: pull the data yourself (SQL/Python or BI), state the trend, and write the so-what for a business stakeholder",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "moneyfarm-mcp-finance-2026-11-27",
+          "headline": "Moneyfarm launches MCP: bringing clients' investments into the AI assistants they already use",
+          "so_what": "European digital wealth manager Moneyfarm launched an MCP service (Nov 27) letting clients connect their account to Claude, ChatGPT and Grok at no extra cost to query portfolio composition and performance, transactions, costs, risk profile and watchlists, compare ETFs, and prepare orders — with no investment recommendations, no execution without explicit client authorisation, and built-in trade limits. Moneyfarm's own research found 69% of people are uncomfortable with AI making investment decisions without asking them.",
+          "source_url": "https://ifamagazine.com/moneyfarm-launches-mcp-bringing-clients-investments-into-the-ai-assistants-they-already-use/",
+          "impact": 1,
+          "date": "2026-11-27",
+          "reason": "A live example of AI layered onto finance client work as a query/preparation channel while regulated advice and authorisation stay human — finance staff who can work with such AI channels gain reach.",
+          "task": {
+            "title": "Map which of your client-facing finance questions an AI assistant could now answer from live data, and which must stay human-authorised; draft the boundary list",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        }
+      ]
+    },
+    {
+      "slug": "financial-data-analyst",
+      "items": [
+        {
+          "id": "expensify-insights-financial-data-analyst-2026-11-24",
+          "headline": "Expensify Launches AI Analytics Tool",
+          "so_what": "Expensify launched Insights (Nov 24), an AI analytics tool that interprets expense data to find spending trends, savings opportunities and problems — analysing spend by category, merchant and time period, flagging major changes and likely overspending, spotting process bottlenecks and frequent policy violations. Its chief product officer said: 'Now, a five-person startup can get the same answers that a Fortune 500 company pays a team of data analysts to find.' Insights is available to all Expensify members.",
+          "source_url": "https://www.businesstravelnews.com/Payment-Expense/expensify-adds-ai-data-analytics-tool",
+          "impact": -2,
+          "date": "2026-11-24",
+          "reason": "The vendor explicitly positions the tool as replacing work a team of data analysts is paid to do — automated trend/bottleneck analysis of financial data is a core analyst task.",
+          "task": {
+            "title": "Benchmark yourself against the tool: run one expense dataset through an AI analytics tool and through your own analysis, and document what judgement calls the tool missed",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        },
+        {
+          "id": "ai-reshaping-finance-hiring-financial-data-analyst-2026-11-28",
+          "headline": "AI Is Reshaping Finance Hiring As Companies Rethink Talent And Succession",
+          "so_what": "CFO-forum panellists (reported Nov 28) said dashboards and data outputs can increasingly be generated through technology, so the scarce, valued skill is interpreting information, identifying trends and communicating insights to stakeholders ('analytical storytelling'). They specifically highlighted SQL and Python proficiency so finance professionals can access and analyse data independently rather than waiting on others. Hiring weight has shifted from technical accounting execution toward digital proficiency and strategic decision-making.",
+          "source_url": "https://www.tradingview.com/news/moodys:d53630e68c6ca:0-ai-is-reshaping-finance-hiring-as-companies-rethink-talent-and-succession/",
+          "impact": 1,
+          "date": "2026-11-28",
+          "reason": "Demand is moving toward analysts who combine independent data access (SQL/Python) with interpretation — a tool-adoption premium, even as raw dashboard production is automated.",
+          "task": {
+            "title": "Produce one self-serve analysis end-to-end: query the data yourself, chart it, and write a three-sentence insight a CFO could act on",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "fitness-trainer-and-gym-owner",
+      "items": [
+        {
+          "id": "lesley-logan-sidekick-fitness-2026-11-24",
+          "headline": "Lesley Logan's AI Business Sidekick Opens to All Pilates Teachers",
+          "so_what": "Profitable Pilates launched Sidekick on Nov 24, 2026, opening its Lesley On-Demand AI business sidekick — previously restricted to its Agency mastermind since fall 2024 — to any Pilates teacher or small studio owner, at $49/month or $490/year with a 14-day free trial. Trained on 10M+ words of Lesley Logan's coaching content, it handles rate-increase notices, studio policy changes, schedule adjustments, social captions and staff feedback, and can learn the user's own writing voice from past emails.",
+          "source_url": "https://www.globalbusinesswatch.com/article/958585784-lesley-logan-s-ai-business-sidekick-opens-to-all-pilates-teachers",
+          "impact": 1,
+          "date": "2026-11-24",
+          "reason": "A domain-specific AI tool that automates the non-teaching admin/marketing work of trainers and studio owners and rewards adopters; it does not touch the teaching itself, so positive but modest.",
+          "task": {
+            "title": "Trial an AI business sidekick for one week of studio admin (rate emails, policy notes, captions) and keep the drafts that sound like you",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        },
+        {
+          "id": "crunch-fitness-tcpa-class-action-fitness-2026-11-27",
+          "headline": "Crunch Fitness faces class action seeking up to $1,500 per robocall",
+          "so_what": "Four Crunch Fitness companies were sued on Nov 27, 2026 over a prerecorded-voice call selling discounted memberships, with the complaint seeking $500 per TCPA violation, or $1,500 if wilful/knowing, for a proposed class 'estimated to number in at least the tens of thousands'. The case targets the brand rather than the local operator, arguing franchise rules force every franchisee to run advertising through brand-approved tools, templates and vendors. The allegations are untested and the defendants have not responded in the document.",
+          "source_url": "https://ppc.land/crunch-fitness-faces-class-action-seeking-up-to-1-500-per-robocall/",
+          "impact": -1,
+          "date": "2026-11-27",
+          "reason": "Concrete new legal/financial risk on a core gym-owner activity — outbound membership marketing calls — at $500-$1,500 per call, with brand-level responsibility argued from marketing control.",
+          "task": {
+            "title": "Audit your membership marketing calls/texts: confirm prior express written consent is on file for every number dialled and keep the records",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "graphic-designer",
+      "items": [
+        {
+          "id": "canva-mcp-ga-graphic-designer-2026-11-24",
+          "headline": "Building the design layer of the internet: opening Canva to every agent and developer",
+          "so_what": "Canva's newsroom (Nov 24, 2026): the Canva MCP server is now generally available with no waitlist, alongside new REST APIs, an expanded CLI and service accounts. An agent can now generate an editable design, a standalone image or video, remove a background, turn a flat image into an editable layered design, resize creative and export the result, and retrieve existing designs/templates to personalise content. Nearly 500,000 people signed up for Canva through MCP since October and MCP usage nearly doubled in October (Canva's figures). Design production becomes something software can call, not only something a designer does by hand in the app.",
+          "source_url": "https://www.canva.com/newsroom/news/canva-mcp-update/",
+          "impact": -2,
+          "date": "2026-11-24",
+          "reason": "Automation of a core graphic-design task: agents can now generate editable designs through Canva's own official interface.",
+          "task": {
+            "title": "Test Canva via MCP/agent: produce one client design through an agent, then document what you still had to fix by hand (brand, layout, typography)",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        }
+      ]
+    },
+    {
+      "slug": "hvac-technician",
+      "items": []
+    },
+    {
+      "slug": "investment-banking",
+      "items": []
+    },
+    {
+      "slug": "lawyer",
+      "items": [
+        {
+          "id": "keystone-origin-lawyer-2026-11-26",
+          "headline": "Leading law firm launches its own source of funds AI tool",
+          "so_what": "Listed firm Keystone Law launched Origin (Legal Futures, Nov 26), its own AI source-of-funds tool, after finding no market product that asked contextual questions about where money originated. Origin guides clients through a secure enquiry, requests supporting evidence, identifies gaps/inconsistencies and keeps asking until it can build a coherent picture, then produces a documented report for the lawyer — everything still subject to lawyer review. It was introduced in conveyancing in September and rolled out firm-wide.",
+          "source_url": "https://www.legalfutures.co.uk/latest-news/leading-law-firm-launches-its-own-source-of-funds-ai-tool",
+          "impact": 1,
+          "date": "2026-11-26",
+          "reason": "A specific new AI tool rewarding adopting lawyers: automates AML source-of-funds legwork while keeping lawyer judgement/review central.",
+          "task": {
+            "title": "Map your source-of-funds / AML intake questions into a standard checklist an AI agent could run before your review",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        },
+        {
+          "id": "legora-skadden-lawyer-2026-11-25",
+          "headline": "Legora announces firmwide rollout at Skadden",
+          "so_what": "Legora's agentic operating system for legal professionals was rolled out globally at Skadden (release dated Nov 25, 2026), giving approximately 1,700 lawyers across all practice groups access, with legal-engineering support to build firm-specific assets, skills libraries and workflows drawing on the firm's own knowledge. Legora supports research, review and drafting across complex matters and joins Skadden's existing AI suite.",
+          "source_url": "https://legora.com/newsroom/legora-announces-firmwide-rollout-at-skadden",
+          "impact": -1,
+          "date": "2026-11-25",
+          "reason": "Firmwide agentic automation of core lawyer tasks — research, review and drafting — at 1,700-lawyer scale pressures non-adopting lawyers.",
+          "task": {
+            "title": "Build one reusable research/review/drafting workflow or skills-library entry for a matter type you handle repeatedly",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "nurse",
+      "items": [
+        {
+          "id": "nhs-snooping-training-nurse-2026-11-24",
+          "headline": "NHS leaders announce additional training in bid to stop snooping",
+          "so_what": "NHS England is adding new unlawful-access content to its mandatory national data-security training (used by ~150,000 staff a month), warning nurses and other staff they face disciplinary action including dismissal for accessing patient records without a clear authorised reason (Nursing Times, Nov 24). Staff will also be trained to report suspected snooping, and guidance already expects immediate suspension at the point of suspicion. It follows cases including 15 staff sacked at Nottingham University Hospitals for accessing Nottingham attack victims' records.",
+          "source_url": "https://www.nursingtimes.net/?p=369058",
+          "impact": -1,
+          "date": "2026-11-24",
+          "reason": "New compliance exposure around a daily nursing task — record access — with suspension/dismissal risk; no automation, but a real practice risk.",
+          "task": {
+            "title": "Complete the updated NHS data-security module and audit your own recent patient-record accesses for a clear authorised reason",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "pediatric-dentist",
+      "items": [
+        {
+          "id": "integrated-dental-medical-pediatric-dentist-2026-11-25",
+          "headline": "One body, two systems: Integrating dental and medical care dramatically improves dental follow-up",
+          "so_what": "A Journal of Dental Research study of 1,600+ pediatric visits in Salt Lake City (reported Nov 25) found children at a fully integrated medical-dental clinic (shared records, same roof) had 30%-60% greater odds of continuing dental care / returning within two years than at a separated clinic, and had significantly better dental health despite lower socioeconomic status. The authors say effective integration needs a unified electronic health record so dentists and pediatricians share the child's needs; same-day scheduling from a pediatric visit is the mechanism described.",
+          "source_url": "https://medicalxpress.com/news/2026-11-body-dental-medical.html",
+          "impact": 1,
+          "date": "2026-11-25",
+          "reason": "New demand / continuity for pediatric dentists: an integrated model demonstrably brings children back for preventive dental care.",
+          "task": {
+            "title": "Set up a same-day referral and shared-record pathway with a local pediatric practice for children flagged with mouth pain",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "penetration-tester",
+      "items": [
+        {
+          "id": "lorikeet-talon-v3-penetration-tester-2026-11-30",
+          "headline": "Lorikeet Security Releases Talon v3, Pairing Automated AI Penetration Testing With Human Sign-Off on Every Finding",
+          "so_what": "Lorikeet Security released Talon v3 on Nov 30, 2026: its Lory AI engine runs 120+ attack playbooks against web apps/APIs, source code, iOS/Android apps, AWS/Azure/GCP accounts, internal networks including Active Directory, and AI features such as LLM agents and RAG systems, on schedules and at three depths, including PR-level code checks via CI/CD. The human boundary is explicit: every automated finding must be reviewed and countersigned by a Lorikeet penetration tester before it reaches the customer, and testers verify fixes within 24-48 hours.",
+          "source_url": "https://www.einpresswire.com/article/959758487/lorikeet-security-releases-talon-v3-pairing-automated-ai-penetration-testing-with-human-sign-off-on-every-finding",
+          "impact": -2,
+          "date": "2026-11-30",
+          "reason": "Automation of the pentester's core task (running attack playbooks across cloud, network, mobile and AI targets) — mitigated from a larger negative only by mandatory human sign-off on every finding.",
+          "task": {
+            "title": "Reposition your pentest offer around verification: human sign-off, reproduction steps and fix re-testing, not raw scan volume",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        },
+        {
+          "id": "bacs-ai-agent-attacks-penetration-tester-2026-11-30",
+          "headline": "Switzerland confirms AI agent attacks that speed up familiar hacking methods",
+          "so_what": "For penetration testers, the BACS disclosure (notice Nov 24, reported Nov 30) is dual-use news: BACS defines agentic offensive frameworks as agents that independently search for vulnerabilities, choose attack tools, assess results and plan next steps, and notes the same kind of tool is used legitimately for penetration testing. Attackers used them to compromise systems in four of five confirmed Swiss cases via weak passwords and known flaws, far faster than humans; Unit 42 data in the same article shows median inter-command time falling from 23.9s (human) to 1.4s (agent).",
+          "source_url": "https://www.artificialintelligence-news.com/news/ai-agent-attacks-switzerland-bacs-unit-42/",
+          "impact": -2,
+          "date": "2026-11-30",
+          "reason": "Agentic frameworks automate reconnaissance, exploitation and lateral movement — the pentester's core workflow — on both attacker and legitimate sides.",
+          "task": {
+            "title": "Add an agentic-framework run to your next authorised test: measure time-to-compromise vs your manual run on the same weak-password/known-flaw targets",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "pharmacist",
+      "items": [
+        {
+          "id": "ncpa-cms-pbm-pharmacist-2026-11-24",
+          "headline": "NCPA Comments Urge CMS to Rein In PBM Abuses, Protect Pharmacy Access in Medicare Part D",
+          "so_what": "The National Community Pharmacists Association urged CMS (Nov 24), in comments on 'reasonable and relevant' Medicare Part D contracting standards, to require payment at least at acquisition + dispensing cost, ban below-cost reimbursement and retroactive reductions, and disclose reimbursement methods fully. NCPA says PBM/Part D practices are driving pharmacy closures and pharmacy deserts; 1,500+ comments were also submitted by pharmacists, owners, technicians and students via its portal. This is advocacy on a pending rule, not a final rule.",
+          "source_url": "https://ncpa.org/newsroom/news-releases/2026/11/24/ncpa-comments-urge-cms-rein-pbm-abuses-protect-pharmacy-access",
+          "impact": 1,
+          "date": "2026-11-24",
+          "reason": "Potential positive for independent pharmacists if CMS adopts at-cost payment and transparency — not yet enacted, so only +1.",
+          "task": {
+            "title": "Review your Part D contracts for below-cost reimbursement and retroactive-reduction clauses ahead of the CMS standards",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "pianist",
+      "items": []
+    },
+    {
+      "slug": "private-equity",
+      "items": [
+        {
+          "id": "termgrid-mcp-private-equity-2026-11-27",
+          "headline": "Termgrid opens its private credit deal, portfolio and lender data to Claude, ChatGPT, Copilot, Model ML and Rogo through a read-only MCP connector",
+          "so_what": "Termgrid, a debt-financing platform for private equity sponsors, lenders and advisors, introduced read-only MCP connectivity (Nov 27, 2026) so users can query its Deal Execution, Portfolio Management and Relationship Management data from Claude, ChatGPT, Microsoft Copilot, Model ML and Rogo. Deal teams can ask about lender engagement and transaction progress; portfolio teams about allocations, upcoming maturities and covenant information. Access uses each user's Termgrid sign-in and existing permissions (vendor announcement).",
+          "source_url": "https://aiforinvestors.ai/news/l151/",
+          "impact": 1,
+          "date": "2026-11-27",
+          "reason": "A profession-specific tool that speeds up deal/covenant data retrieval for sponsor teams without removing human judgement — adopters gain speed on a daily PE task.",
+          "task": {
+            "title": "List the five deal/portfolio questions you re-pull manually every week (maturities, covenants, lender engagement) and test whether an AI-assistant query returns the same figures",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        }
+      ]
+    },
+    {
+      "slug": "product-manager",
+      "items": [
+        {
+          "id": "radar-2026-11-26-product-manager-1fu47am",
+          "headline": "SAP — рассматривает сокращение не менее 10 000 позиций (~9% штата) в AI-реструктуризации",
+          "so_what": "Bloomberg reported Nov 26, 2026 (via MarketWatch/Morningstar, Nov 27) that SAP is discussing cutting at least 10,000 jobs — about 9-10% of its 110,000+ workforce — in a restructuring to transition the business amid the AI boom, with product development, engineering and sales in focus. The total is not finalised and could change after negotiations with employee representatives. SAP said it continuously reviews its organisation and that no decisions have been made regarding further measures — a plan under consideration, not confirmed layoffs.",
+          "source_url": "https://www.morningstar.com/news/marketwatch/20261127104/sap-reportedly-to-cut-10000-jobs-it-marks-the-latest-in-a-brutal-year-for-tech-layoffs",
+          "impact": -1,
+          "date": "2026-11-26",
+          "reason": "Risk grows for product roles at large software firms: product development is named in focus of a reported AI restructuring — but the plan is unconfirmed, so impact is -1, not lower.",
+          "task": {
+            "title": "Map which parts of your product workflow (specs, status, roadmap updates) an AI-first org would automate first, and move your visible value to decisions and customer evidence",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "quantity-surveyor",
+      "items": []
+    },
+    {
+      "slug": "radiographer",
+      "items": [
+        {
+          "id": "subtle-medical-rsna-radiographer-2026-11-25",
+          "headline": "Subtle Medical Advances Vision for Multi-Modality Enterprise AI Solution Across MRI, PET and CT at RSNA 2026",
+          "so_what": "Subtle Medical presented its SubtleHD portfolio of three FDA-cleared solutions at RSNA 2026 (release Nov 25): MR (sequences up to 80% faster), PET (up to 75% faster scans) and CT — the newest addition, AI enhancement reducing noise and improving low-contrast detectability — all without new hardware, deployed on 1,500+ scanners. For radiographers who acquire the scans, this changes protocols and throughput on existing fleets rather than replacing acquisition.",
+          "source_url": "https://www.morningstar.com/news/pr-newswire/20261125sf06629/subtle-medical-advances-vision-for-multi-modality-enterprise-ai-solution-across-mri-pet-and-ct-at-rsna-2026",
+          "impact": 1,
+          "date": "2026-11-25",
+          "reason": "A tool that rewards adopting radiographers: faster scans and more exams per day on existing scanners, acquisition stays human-run.",
+          "task": {
+            "title": "Learn the SubtleHD MR/PET/CT accelerated protocols used on your scanners and when image quality changes",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        },
+        {
+          "id": "deephealth-rsna-radiographer-2026-11-29",
+          "headline": "DeepHealth Showcases One Intelligent Experience at RSNA",
+          "so_what": "DeepHealth's RSNA 2026 release (Nov 29) spotlights newly FDA-cleared AI including a Foundation Model Chest X-Ray solution detecting/reporting common critical acute-care findings, and Reporting Pro, which combines AI detection, measurements, history and dictation into editable draft reports for sign-off. The platform spans X-ray, mammography, CT, MR and ultrasound across 50M+ imaging studies a year. Detection and draft reporting are core imaging-workflow tasks now partly automated, with a human signing off.",
+          "source_url": "https://www.globenewswire.com/news-release/2026/11/29/3411571/0/en/deephealth-showcases-one-intelligent-experience-at-rsna-2026.html",
+          "impact": -2,
+          "date": "2026-11-29",
+          "reason": "Automation of core detection and report-drafting tasks in the imaging workflow — negative pressure, partly offset by human sign-off.",
+          "task": {
+            "title": "Practise verifying AI-drafted imaging reports and AI-flagged chest X-ray findings against the source images before sign-off",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "realtor",
+      "items": [
+        {
+          "id": "nar-brokerage-ai-policy-realtor-2026-11-30",
+          "headline": "Does Your Brokerage Have an AI Policy?",
+          "so_what": "In its Nov 30, 2026 weekly issue, NAR reports that at NAR NXT experts warned everyday AI use can expose brokerages to confidentiality breaches, fair housing violations and licensing risks. Panelists urged brokers to set clear policies on which AI tools agents may use, what information they may share, and when human oversight is required, and to review AI-generated listing descriptions for accuracy and fair-housing problems. NAR offers a customizable AI policy template for brokerages.",
+          "source_url": "https://links.nar.realtor/s/vb/-Lp-HkNPsiKQeXEX7bS6Cfp4TblWcWRqiF4YaOD2zhkZB5_lOWHBZsLxAGKjuosPHngoKJPU4N5D5yfe33mAwsXBstNCpS1IjlBUXksnn7rYAHU0pSKIF1ViuVZVKw61B0_kcVMwN5s/74V6ok2OKByOUozzRJWc-HHu45v9pzRm/26",
+          "impact": -1,
+          "date": "2026-11-30",
+          "reason": "No core task is automated, but ungoverned AI use now carries explicit licensing/fair-housing risk for agents — a compliance burden, not a demand gain.",
+          "task": {
+            "title": "Adopt a written brokerage AI policy: approved tools, banned client data, and human review of every AI listing description",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "nar-pending-home-sales-realtor-2026-11-30",
+          "headline": "Pending Home Sales Slow, But Buyers Find Opportunity",
+          "so_what": "Same Nov 30, 2026 NAR issue: NAR's Pending Home Sales Index fell 4.7% in October and is down 16.7% year over year, with annual existing-home sales likely to fall to their lowest level since the mid-1990s and 20.5% of active listings taking price reductions in October. NAR frames the offset for agents as buyer negotiating power: sellers are more willing to accept below-ask offers, closing-cost help and other concessions.",
+          "source_url": "https://links.nar.realtor/s/vb/-Lp-HkNPsiKQeXEX7bS6Cfp4TblWcWRqiF4YaOD2zhkZB5_lOWHBZsLxAGKjuosPHngoKJPU4N5D5yfe33mAwsXBstNCpS1IjlBUXksnn7rYAHU0pSKIF1ViuVZVKw61B0_kcVMwN5s/74V6ok2OKByOUozzRJWc-HHu45v9pzRm/26",
+          "impact": -2,
+          "date": "2026-11-30",
+          "reason": "Direct demand contraction for realtors: contract signings down double digits year over year and sales heading to a ~30-year low.",
+          "task": {
+            "title": "Rework buyer pitches around concessions: list 5 local listings with price cuts and draft a below-ask + closing-cost offer angle for each",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "recovery-associate",
+      "items": []
+    },
+    {
+      "slug": "registered-dietitian",
+      "items": []
+    },
+    {
+      "slug": "registered-nurse",
+      "items": [
+        {
+          "id": "nhs-snooping-training-registered-nurse-2026-11-24",
+          "headline": "NHS leaders announce additional training in bid to stop snooping",
+          "so_what": "NHS England is adding new unlawful-access content to its mandatory national data-security training (used by ~150,000 staff a month), warning nurses and other staff they face disciplinary action including dismissal for accessing patient records without a clear authorised reason (Nursing Times, Nov 24). Staff will also be trained to report suspected snooping, and guidance already expects immediate suspension at the point of suspicion.",
+          "source_url": "https://www.nursingtimes.net/?p=369058",
+          "impact": -1,
+          "date": "2026-11-24",
+          "reason": "Registered nurses work in patient records daily; the zero-tolerance training raises suspension/dismissal risk for unjustified access.",
+          "task": {
+            "title": "Complete the updated NHS data-security module and audit your own recent patient-record accesses for a clear authorised reason",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "soc-analyst",
+      "items": [
+        {
+          "id": "gti-evtx-agentic-soc-analyst-2026-11-24",
+          "headline": "November 24th, 2026 — Password-Protected Archives, Agentic EVTX Analysis, Ransomware DLS Profiles, and Detection Highlights",
+          "so_what": "Google Threat Intelligence's Nov 24 changelog: Google TI Agentic now supports native triage/investigation of Windows .evtx files — analysts can inspect log metadata, search high-volume Security/Sysmon/System/PowerShell telemetry, reconstruct chronological attack timelines and auto-pivot extracted hashes, IPs, domains and encoded command lines into GTI context. The same release adds full password-protected archive/encrypted-document scanning with detonation of inner files, ransomware DLS profiles for the 25 most active operations, and YARA rules for 14 newly tracked malware families.",
+          "source_url": "https://gtidocs.virustotal.com/changelog/november24th-2026-password-protected-archives-agentic-evtx-analysis-ransomware-dls-profiles-and-detection-highlights",
+          "impact": 1,
+          "date": "2026-11-24",
+          "reason": "New analyst tool rewarding adopters: agentic EVTX triage and timeline reconstruction automate the slowest manual SOC investigation steps while keeping the analyst in the investigation.",
+          "task": {
+            "title": "Run one real .evtx investigation through Google TI Agentic and compare its timeline/pivots against your manual triage",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        },
+        {
+          "id": "wiz-adr-soc-analyst-2026-11-26",
+          "headline": "Wiz Adds Application Detection and Response to Its Runtime Sensor, With No Extra Agent",
+          "so_what": "For SOC analysts, Wiz ADR (Nov 26) changes the first minutes of triage: alerts arrive with an application call stack, plain-English tags (Request Handler, Dynamic Code Execution, Unsafe Deserialization), a Blue Agent Malicious/Not Malicious classification, and — via Threat to Code — the repo/file/line/owner. The source itself warns to treat the first weeks as calibration: a false Not Malicious verdict is worse than a false Malicious one, and teams should keep a path to reopen auto-closed alerts.",
+          "source_url": "https://www.deepsecly.com/blog/wiz-adr-application-detection-response-runtime-sensor",
+          "impact": 1,
+          "date": "2026-11-26",
+          "reason": "Tool rewarding adopters who calibrate it: richer first-look context cuts time burned on look-alike alerts, the core SOC queue problem.",
+          "task": {
+            "title": "Set a calibration period for AI alert verdicts: sample Blue Agent Malicious/Not Malicious calls weekly and keep a reopen path for auto-closed alerts",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        }
+      ]
+    },
+    {
+      "slug": "software-developer",
+      "items": [
+        {
+          "id": "code-ownership-eroding-software-developer-2026-11-25",
+          "headline": "Code ownership is eroding",
+          "so_what": "LeadDev, published Nov 25, 2026: JetBrains' 2026 State of Developer Ecosystem Report (nearly 29,000 developers) found more than half of coding-agent users now use agents in over 60% of their work tasks, but 58% of regular AI users spend more time reviewing AI-generated code and 42% more time correcting/rewriting it, and 46% say their sense of code ownership has decreased in the past year. LeadDev's AI Impact Report adds that 42% say engineers' ability to debug without AI has worsened vs 10% improved, and 47% of organisations rely on the coding agent to review its own work with only 14% applying consistent review standards.",
+          "source_url": "https://zporigin.leaddev.com/software-quality/code-ownership-is-eroding",
+          "impact": -1,
+          "date": "2026-11-25",
+          "reason": "Code generation is automated but the developer's job shifts to review/rework/ownership of agent output — a real downgrade for juniors and for unaided debugging skill, not a demand gain.",
+          "task": {
+            "title": "Make ownership explicit in your team: every agent-produced change gets a named human who can explain it and answer for it in production, and count review/rework time as AI cost",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "sonographer",
+      "items": [
+        {
+          "id": "deephealth-rsna-sonographer-2026-11-29",
+          "headline": "DeepHealth Showcases One Intelligent Experience at RSNA",
+          "so_what": "The same Nov 29 RSNA release describes DeepHealth's FDA-cleared AI-Powered Breast Ultrasound, which connects automated lesion detection and characterisation directly with reporting. In the multi-reader, multi-case study supporting US clearance, AI assistance cut radiologist interpretation time by 37% and improved breast cancer detection sensitivity by 8%. For sonographers, the automated detection/characterisation/reporting layer standardises work that was previously manual documentation from their acquired images.",
+          "source_url": "https://www.globenewswire.com/news-release/2026/11/29/3411571/0/en/deephealth-showcases-one-intelligent-experience-at-rsna-2026.html",
+          "impact": -1,
+          "date": "2026-11-29",
+          "reason": "Automates lesion characterisation and reporting steps around the sonographer's exam — core-task automation, partly offset by +8% sensitivity.",
+          "task": {
+            "title": "Learn the automated BI-RADS lesion characterisation and reporting workflow for breast ultrasound and how to check its output",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "supply-chain-analyst",
+      "items": [
+        {
+          "id": "ustr-tariff-plan-supply-chain-analyst-2026-11-27",
+          "headline": "Trump's 14-Economy Tariff Plan Briefly Pushed the Nasdaq 100 to the Edge of a Bear Market",
+          "so_what": "The article (Nov 27) details USTR's proposed Section 301 tariffs on 14 economies (proposed Nov 25) for 'structural excess capacity': ceilings of up to 35% for Vietnam (20% with a deal), 25% for India (17% with a deal), 20% for China and Singapore (10% for Singapore with a deal), 18% for Bangladesh/Cambodia/Indonesia/Malaysia/Thailand, and 15% for the EU, Japan, South Korea, Taiwan and Switzerland, net of existing tariffs with product exemptions. Nothing is in force: written comments close January 5, 2027 and hearings start January 25, 2027.",
+          "source_url": "https://memeburn.com/trumps-14-tariff-plan-briefly-pushed-the-nasdaq-100-to-bear-market/",
+          "impact": 2,
+          "date": "2026-11-27",
+          "reason": "A concrete, dated tariff proposal across 14 sourcing economies creates immediate landed-cost, re-sourcing and front-loading analysis work — new demand for supply-chain analysts, with a fixed comment/hearing timeline.",
+          "task": {
+            "title": "Build a tariff scenario sheet for your top lanes: current cost vs proposed ceiling rate vs lower 'with a deal' rate for each affected economy, before the January 5 comment deadline",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "teacher",
+      "items": [
+        {
+          "id": "teacher-ai-use-plateaued-teacher-2026-11-25",
+          "headline": "Why Teacher AI Use Has Plateaued, and What Could Come Next",
+          "so_what": "An EdWeek Research Center nationally representative survey of 590 teachers (Aug-Oct 2026) found 62% use AI tools in their classrooms at least a little this school year — only 1 point above 2025 (61%), after nearly doubling from 34% in 2023 to 61% in 2025. Experts attribute the plateau to saturation among likely adopters plus lack of clear guidance and practice time; only 64% had had even one AI professional-development session by October. LA Unified and NYC also paused / limited student AI use in September while policies are reassessed.",
+          "source_url": "https://www.edweek.org/technology/why-teacher-ai-use-has-plateaued-and-what-could-come-next/2026/11",
+          "impact": 0,
+          "date": "2026-11-25",
+          "reason": "No new automation or demand shift this week — adoption has stabilised at 62%; the gap is guidance/training, not a new threat — impact stays 0.",
+          "task": {
+            "title": "Get your school's concrete AI rules for drafting, student use and reviewing student work, and try one permitted use in your own course",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "telemarketers",
+      "items": [
+        {
+          "id": "fcc-tcpa-opt-out-rule-telemarketers-2026-11-25",
+          "headline": "New FCC TCPA Opt-Out Rule (FCC 26-67) Explained",
+          "so_what": "From Nov 25, 2026 (the rule's effective date; adopted Sep 30, published in the Federal Register Oct 26), FCC order 26-67 lets callers designate one or more of three exclusive ways to revoke consent (automated voice/key-press opt-out on the call, a standardised text keyword, or a designated website/phone number), provided the method is clearly disclosed; callers who designate nothing must still honour opt-outs by any reasonable means. An opt-out from an informational message can now be limited to that category, while an opt-out from a marketing message still ends all marketing from that caller, and the stricter 'revoke-all' rule scheduled for Jan 31, 2027 is replaced before ever applying. Opt-outs must still be honoured within at most ten business days, and AI-generated voices count as artificial voices under the TCPA.",
+          "source_url": "https://www.retellai.com/blog/fcc-26-67-tcpa-opt-out-rule",
+          "impact": 1,
+          "date": "2026-11-25",
+          "reason": "Net easing for compliant telemarketers: the harsher revoke-all regime is scrapped and callers gain a controllable, disclosed opt-out channel — but only operations that update scripts/flows benefit.",
+          "task": {
+            "title": "Update call and text scripts to designate and clearly disclose your opt-out method, and confirm opt-outs are honoured within 10 business days",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "translator",
+      "items": [
+        {
+          "id": "deepl-aure-v2-translator-2026-11-26",
+          "headline": "DeepL introduces Aure v2, its fastest Voice AI translation model",
+          "so_what": "DeepL launched Aure v2 on Nov 26, 2026 at its Unmute Summit in Tokyo; it is live now for DeepL Voice customers across Voice for Online Meetings, Voice for In-Person Conversations and the DeepL API for Voice, in six languages (English, German, French, Spanish, Japanese, Korean). Its new end-to-end speech-to-speech architecture cuts median translation delay by 50% vs the original Aure and, in DeepL's own internal benchmarks, beat six competing systems on quality in every language pair tested. DeepL Voice usage is up 8x+ year over year.",
+          "source_url": "https://www.morningstar.com/news/pr-newswire/20261126ne06458/deepl-introduces-aure-v2-its-fastest-voice-ai-translation-model",
+          "impact": -2,
+          "date": "2026-11-26",
+          "reason": "Simultaneous spoken translation — a core translator/interpreter task — is now done end-to-end by AI at half the previous latency, directly competing for live meeting/conversation work; benchmarks are vendor-reported, which keeps this at -2 not lower.",
+          "task": {
+            "title": "Benchmark Aure v2 on a real past assignment in your language pair and log where it errs, to position yourself on review/QA and high-stakes work it can't certify",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        }
+      ]
+    }
+  ]
+}

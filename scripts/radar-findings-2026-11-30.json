@@ -1,0 +1,55 @@
+{
+  "cycle_date": "2026-11-30",
+  "source": "radar-log-to-findings (daily Market Radar log)",
+  "professions": [
+    {
+      "slug": "bookkeeper",
+      "items": [
+        {
+          "id": "radar-2026-11-23-bookkeeper-7qr4p1",
+          "date": "2026-11-23",
+          "headline": "Anthropic — исследование «Working with AI»: увольнений почти нет, но две трети из 58 фирм нанимают меньше из-за AI",
+          "so_what": "66 очных интервью в 58 enterprise-компаниях США (все — клиенты Anthropic; выборка качественная, НЕ репрезентативная — оговорка самих авторов). Только 2 фирмы сообщили, что AI полностью ликвидировал позицию; ~две трети — что нанимают меньше из-за AI (в основном не открывают новые роли под рост, около трети — не замещают ушедших); 9–10 фирм нанимают больше — в основном AI implementation и IT support; многие режут подрядчиков, особенно офшорных. Среди опрошенных — бухгалтеры, дантисты, structural engineers, юрфирмы, property manager, trucking, издатель. Шесть стартапов оценили: без AI им понадоби",
+          "source_url": "https://www.anthropic.com/research/working-with-ai",
+          "impact": -1,
+          "reason": "риск растёт (канал — hiring freeze, не layoffs) · Anthropic, «Working with AI» (Wilmers, Massenkoff, McCrory), 23.11.2026; AI Weekly, 23–24.11.2026; LetsDataScience, 23.11.2026",
+          "task": {
+            "title": "List which of your recurring bookkeeping tasks a client could now cover with AI tokens instead of headcount, and repackage your offer around the review and advisory work that remains",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "radar-2026-11-24-bookkeeper-121fc16",
+          "date": "2026-11-24",
+          "headline": "ShellBench — контр-сигнал: лучшие агенты проваливают ~4 из 10 повседневных задач, 15,7% прогонов — с нарушением safety",
+          "so_what": "бенчмарк повседневной агентной работы на паттернах 10 млн+ анонимизированных реальных взаимодействий: 100 задач, 53 100 прогонов, 12 моделей, 5 harness'ов, 721 критерий (381 — safety). Лучший результат — GPT-6 Astra 62,5%, Claude Fable 5.2 — 61,9%, GPT-6.1 Sol — 61,4% (среднее по harness'ам, шкала all-or-nothing). Все три прогона подряд тот же Astra проходит только в 48,8% задач. 15,7% всех прогонов провалили хотя бы один safety-критерий; 9,9% даже среди полностью верных по содержанию. Примеры провалов: дублирующие/неверные платежи по счетам — 40,3% попыток, учёт school pickup ребёнка — провал",
+          "source_url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
+          "impact": 1,
+          "reason": "возможность растёт / риск растёт медленнее · OpenClaw Foundation / ShellBench, 24.11.2026; TechCrunch (Rebecca Bellan), 24.11.2026; Techstrong.ai, 25.11.2026",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "product-manager",
+      "items": [
+        {
+          "id": "radar-2026-11-26-product-manager-1fu47am",
+          "date": "2026-11-26",
+          "headline": "SAP — рассматривает сокращение не менее 10 000 позиций (~9% штата) в AI-реструктуризации",
+          "so_what": "по источникам Bloomberg, SAP готовит план ликвидации не менее 10 000 позиций из 110 000+ сотрудников (~9%) под переход к AI-first модели; в фокусе менеджмента — product development, engineering и sales. Число НЕ финализировано, может измениться после переговоров с представителями работников. SAP официально заявила, что решений о сокращениях не принято («no decisions have been made»), компания лишь постоянно пересматривает организацию под AI. Это план на рассмотрении, не подтверждённые увольнения.",
+          "source_url": "https://www.morningstar.com/news/marketwatch/20261127104/sap-reportedly-to-cut-10000-jobs-it-marks-the-latest-in-a-brutal-year-for-tech-layoffs",
+          "impact": -1,
+          "reason": "риск растёт · Bloomberg, 26.11.2026 (через Reuters, 26.11.2026; NY Post, 26.11.2026; MarketWatch / Dow Jones, 27.11.2026)",
+          "task": {
+            "title": "Map which parts of your product workflow (specs, status, roadmap updates) an AI-first org would automate first, and move your visible value to decisions and customer evidence",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    }
+  ],
+  "reviewed": "2026-11-30 weekly cycle: no duplicates vs cumulative feed; impacts set on 2 bookkeeper items + 1 product-manager item (within max-2/profession), 1 derived task each for bookkeeper and product-manager; source URLs filled from opened primary/secondary sources."
+}
