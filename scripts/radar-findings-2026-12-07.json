@@ -1,0 +1,56 @@
+{
+  "cycle_date": "2026-12-07",
+  "source": "radar-log-to-findings (daily Market Radar log)",
+  "professions": [
+    {
+      "slug": "bookkeeper",
+      "items": [
+        {
+          "id": "radar-2026-12-07-bookkeeper-1tadogt",
+          "headline": "Caseware — Verity AI Studio и Checklist Response Agent: фирмы сами собирают аудиторских агентов, чеклисты заполняет агент",
+          "so_what": "Caseware launched Verity AI Studio at Digital CPA on Dec 7: any firm employee can turn the firm's own methodology into reusable governed agents, and the ready-made Checklist Response Agent fills engagement checklists from supporting documents — free text, dates, numbers, multiple choice — with every answer cited to its source for a human to accept, edit or reject. Bookkeeping-adjacent checklist and evidence routine moves to the agent; review and professional judgement stay with the person.",
+          "source_url": "https://thewesterlysun.marketminute.com/article/gnwcq-2026-12-7-caseware-verity-ai-studio-launches-enabling-firms-agentic-co-development-on-the-governed-assurance-grade-caseware-ai-platform",
+          "impact": -1,
+          "date": "2026-12-07",
+          "reason": "риск растёт / возможность для внедренцев · Caseware, GlobeNewswire, 07.12.2026 — a ready-made agent now drafts engagement checklists from evidence, a person reviews every cited answer",
+          "task": {
+            "title": "Build one firm checklist skill in Caseware Verity AI Studio and review the Checklist Response Agent's cited answers before accepting any",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        },
+        {
+          "id": "radar-2026-12-04-bookkeeper-1epv605",
+          "headline": "Anthropic — Claude Personal Finance открыт всем платным пользователям в США",
+          "so_what": "Personal Finance in Claude completed its beta rollout on Dec 3 to 100% of US Pro, Max and Ultra users: users link bank, card, loan and investment accounts through Plaid (read-only) and ask plain-language questions about balances and up to 24 months of spending. Basic personal money Q&A that clients once brought to a bookkeeper is now answered by a consumer AI over the client's own linked data.",
+          "source_url": "https://www.advanceintelligence.ai/story/2026-12-03-14",
+          "impact": 0,
+          "date": "2026-12-04",
+          "reason": "риск растёт / возможность для внедренцев · Anthropic via Advance Intelligence, 03.12.2026; The Daily Fledgling / The Neuron, 04.12.2026 — kept at impact 0 in review: consumer personal-finance, adjacent to but not core bookkeeping work",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "product-manager",
+      "items": [
+        {
+          "id": "radar-2026-12-03-product-manager-1qxnjzt",
+          "headline": "Challenger за ноябрь — планы сокращений +71% к октябрю, AI снова вторая причина: 20 992 мест (28%)",
+          "so_what": "Challenger's Nov 2026 report (released Dec 3): US employers announced 75,321 job cuts in November, up 71% on October and the highest November since 2022; AI was cited for 20,992 of them (28%, up from 1,265 in October) and 142,393 year-to-date. Technology announced 6,949 cuts in November and leads all industries year-to-date with 178,450. These are announced plans, not completed layoffs — but product and tech roles sit inside the sector carrying the year's largest cut total, and AI reorganisation is now the stated reason in more than a quarter of November plans.",
+          "source_url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+          "impact": -1,
+          "date": "2026-12-03",
+          "reason": "риск растёт точечно · Challenger, Gray & Christmas, «Challenger Report: November 2026 Job Cut Plans Rise 71%», 03.12.2026 — tech leads year-to-date cuts and AI is the #2 stated reason",
+          "task": {
+            "title": "Map which parts of your product workflow an AI-first reorganisation would cut first, and move your visible value to decisions backed by customer evidence",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    }
+  ],
+  "reviewed": "2026-12-07 weekly cycle: converter produced 6 signals across bookkeeper/product-manager/graphic-designer. Kept 3: Caseware Verity (bookkeeper, impact -1, kind tool, 1 derived task, source URL filled from the opened GlobeNewswire release), Claude Personal Finance (bookkeeper, impact 0, no task, source URL filled from opened coverage of the Dec 3 rollout), Challenger November (product-manager, impact -1, 1 derived task, source URL filled from the opened Challenger report). Dropped 3: AWS Quick Docs/Sheets/Slides (bookkeeper — generic office-file agents, event 2026-11-30 outside the Dec 1-7 research window), Qwen4-35B and Anything shutdown (graphic-designer — mapped via web-design, not graphic-design core work; graphic-designer got its own researched Canva Craft item instead). No duplicates vs cumulative feed. Impacts set on at most 1 item per profession from radar, within the max-2 rule."
+}

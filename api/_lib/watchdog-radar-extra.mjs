@@ -1736,5 +1736,715 @@ export const RADAR_EXTRA_ITEMS = [
     "impact": -2,
     "date": "2026-11-26",
     "kind": "tool"
+  },
+  {
+    "id": "bookkeeper-ai-account-ai-bookkeeping-2026-12-07",
+    "match": [
+      "bookkeeper",
+      "bookkeeping",
+      "accountant",
+      "accounting"
+    ],
+    "headline": "From screens to conversations: AI Account fully launches AI bookkeeping",
+    "so_what": "AI Account has fully launched AI bookkeeping that prepares a full period's entries from invoices, receipts and bank statements, reconciles bank PDFs and runs P&L, balance sheet and ledger reports, leaving the bookkeeper only to review and approve. Manual data entry, a core bookkeeping task, is explicitly removed from the workflow.",
+    "source_url": "https://europeanbusinessmagazine.com/from-screens-to-conversations-ai-account-fully-launches-ai-bookkeeping/",
+    "impact": -2,
+    "date": "2026-12-07",
+    "kind": "tool"
+  },
+  {
+    "id": "radar-2026-12-07-bookkeeper-1tadogt",
+    "match": [
+      "bookkeeper",
+      "bookkeeping",
+      "accountant",
+      "accounting"
+    ],
+    "headline": "Caseware — Verity AI Studio и Checklist Response Agent: фирмы сами собирают аудиторских агентов, чеклисты заполняет агент",
+    "so_what": "Caseware launched Verity AI Studio at Digital CPA on Dec 7: any firm employee can turn the firm's own methodology into reusable governed agents, and the ready-made Checklist Response Agent fills engagement checklists from supporting documents — free text, dates, numbers, multiple choice — with every answer cited to its source for a human to accept, edit or reject. Bookkeeping-adjacent checklist and evidence routine moves to the agent; review and professional judgement stay with the person.",
+    "source_url": "https://thewesterlysun.marketminute.com/article/gnwcq-2026-12-7-caseware-verity-ai-studio-launches-enabling-firms-agentic-co-development-on-the-governed-assurance-grade-caseware-ai-platform",
+    "impact": -1,
+    "date": "2026-12-07",
+    "kind": "tool"
+  },
+  {
+    "id": "radar-2026-12-04-bookkeeper-1epv605",
+    "match": [
+      "bookkeeper",
+      "bookkeeping",
+      "accountant",
+      "accounting"
+    ],
+    "headline": "Anthropic — Claude Personal Finance открыт всем платным пользователям в США",
+    "so_what": "Personal Finance in Claude completed its beta rollout on Dec 3 to 100% of US Pro, Max and Ultra users: users link bank, card, loan and investment accounts through Plaid (read-only) and ask plain-language questions about balances and up to 24 months of spending. Basic personal money Q&A that clients once brought to a bookkeeper is now answered by a consumer AI over the client's own linked data.",
+    "source_url": "https://www.advanceintelligence.ai/story/2026-12-03-14",
+    "impact": 0,
+    "date": "2026-12-04"
+  },
+  {
+    "id": "accountant-mycpe-one-assureone-2026-12-01",
+    "match": [
+      "accountant"
+    ],
+    "headline": "MYCPE ONE Acquires AI Platform AssureOne",
+    "so_what": "MYCPE ONE announced on 1 December 2026 that it acquired AssureOne, an AI platform spanning practice management, tax automation, audit automation and accounting automation for firms that lose about five hours a week moving data between 10 apps. Accountants increasingly need to operate a consolidated AI platform rather than disconnected tools.",
+    "source_url": "https://cpas.news/articles/mycpe-one-buys-assureone-to-fuse-ai-software-with-accounting-talent",
+    "impact": -1,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "acca-agentic-shift-human-judgement-2026-12-02",
+    "match": [
+      "acca"
+    ],
+    "headline": "Human judgement must lead as AI agents move into finance, says ACCA",
+    "so_what": "ACCA's report The agentic shift, published 2 December 2026, finds AI agents are moving from answering questions to acting inside finance systems but are not yet consistent, so authorisation, segregation of duties, evidence and review must apply to agents as to people. ACCA members' value shifts toward owning agent controls, limits and judgement.",
+    "source_url": "https://www.accaglobal.com/gb/en/news/2026/December/human-judgement-must-lead-as-ai-agents-move-into-finance--says-a.html",
+    "impact": -1,
+    "date": "2026-12-02"
+  },
+  {
+    "id": "finance-efinancialcareers-ai-day-a-week-2026-12-03",
+    "match": [
+      "finance"
+    ],
+    "headline": "AI Saves Finance Professionals One Full Day Per Week as Productivity Surges",
+    "so_what": "eFinancialCareers research published 3 December 2026 found 28% of financial services professionals save at least one full day a week using AI and 75% report higher productivity, while only 3% trust AI outputs completely. Finance professionals who adopt AI with verification gain a large time advantage over those who do not.",
+    "source_url": "https://ffnews.com/news/ai-is-saving-3-in-10-fs-professionals-a-day-a-week-new-research-finds-8cadf904",
+    "impact": -1,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "finance-analyst-alphasense-deutsche-bank-2026-12-07",
+    "match": [
+      "finance analyst"
+    ],
+    "headline": "AlphaSense Announces Enterprise Agreement with Deutsche Bank to Deliver AI-Powered Market Intelligence",
+    "so_what": "On 7 December 2026 AlphaSense announced Deutsche Bank will expand use of its AI agents and SuperAnalyst across research workflows drawing on financial data, private company research and expert interviews. Analyst research, company and sector analysis are increasingly being done with agentic tools that deliver cited, decision-ready intelligence.",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416257/0/en/alphasense-announces-enterprise-agreement-with-deutsche-bank-to-deliver-ai-powered-market-intelligence.html",
+    "impact": -2,
+    "date": "2026-12-07"
+  },
+  {
+    "id": "financial-data-analyst-goldensource-fund360-2026-12-03",
+    "match": [
+      "financial data analyst"
+    ],
+    "headline": "GoldenSource Launches Fund360 for AI-Driven Portfolio Intelligence Across Public and Private Markets",
+    "so_what": "GoldenSource launched Fund360 on 3 December 2026 to consolidate portfolio positions from custodians, administrators and internal systems into one governed view, with AI agents in OMNI onboarding, mapping and quality-checking new data feeds in minutes subject to user approval. Feed onboarding and data quality checks, core financial data work, are being automated with humans approving decisions.",
+    "source_url": "https://www.citybiz.co/article/941807/goldensource-launches-fund360-for-ai-driven-portfolio-intelligence-across-public-and-private-markets/",
+    "impact": -1,
+    "date": "2026-12-03",
+    "kind": "tool"
+  },
+  {
+    "id": "actuary-soa-mit-ai-risks-profession-2026-12-01",
+    "match": [
+      "actuary"
+    ],
+    "headline": "Society of Actuaries Research Institute and MIT FutureTech Release New Research on AI and the Future of the Actuarial Profession",
+    "so_what": "The SOA Research Institute and MIT FutureTech released 'AI Risks in the Actuarial Profession' on 1 December 2026, warning of governance gaps and that automating entry-level work could limit the foundational experience future actuaries need to oversee AI. It stresses actuarial fundamentals, coding literacy, communication and accountability as core skills.",
+    "source_url": "https://www.soa.org/resources/announcements/press-releases/2026/2026-soa-research-instit-mit-ai/",
+    "impact": -1,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "asset-management-t-rowe-price-private-opportunities-2026-12-03",
+    "match": [
+      "asset management"
+    ],
+    "headline": "T. Rowe Price raises $880M for late-stage startups",
+    "so_what": "T. Rowe Price said on 3 December 2026 it closed its Private Opportunities Fund at about $880 million, its first dedicated vehicle for late-stage private investments, holding names such as Anthropic, Databricks and Revolut two to four years from IPO or sale. A major traditional asset manager is expanding into private assets, creating work in private-market selection, valuation and monitoring.",
+    "source_url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+    "impact": 1,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "private-equity-t-rowe-price-private-opportunities-2026-12-03",
+    "match": [
+      "private equity"
+    ],
+    "headline": "T. Rowe Price raises $880M for late-stage startups",
+    "so_what": "T. Rowe Price closed its Private Opportunities Fund at about $880 million on 3 December 2026, its first dedicated late-stage private investment vehicle, led by a private equity head and focused on concentrated positions in companies two to four years from an IPO or sale. Fresh capital is available for late-stage private deals despite a selective fundraising market.",
+    "source_url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+    "impact": 1,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "investment-banking-alphasense-deutsche-bank-2026-12-07",
+    "match": [
+      "investment banking"
+    ],
+    "headline": "AlphaSense Announces Enterprise Agreement with Deutsche Bank to Deliver AI-Powered Market Intelligence",
+    "so_what": "On 7 December 2026 AlphaSense announced an enterprise agreement rolling its AI platform and agents across Deutsche Bank's Investment Bank and Corporate Bank, to help front-office teams uncover opportunities and automate key workflows. Deutsche Bank's investment banking COO said it lets teams turn information into insight faster and spend more time on decisions and client advice.",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416257/0/en/alphasense-announces-enterprise-agreement-with-deutsche-bank-to-deliver-ai-powered-market-intelligence.html",
+    "impact": -1,
+    "date": "2026-12-07"
+  },
+  {
+    "id": "realtor-maestro-ai-platform-2026-12-03",
+    "match": [
+      "realtor",
+      "real estate agent",
+      "real estate"
+    ],
+    "headline": "Nearly 4,000 BHHS Fox & Roach agents got access Dec. 1 to Maestro, an all-in-one AI-enabled platform",
+    "so_what": "Brokerages are consolidating client management, marketing, contracts and financial analysis into one AI platform, and REMAX agents are getting the similar Leo Pro system. Agents who learn the brokerage platform will save hours switching tools, but they also lose autonomy over their own tech stack.",
+    "source_url": "https://pathandpay.com/articles/real-estate-s-new-playbook-ai-platforms-team-moves-free-training",
+    "impact": 1,
+    "date": "2026-12-03",
+    "kind": "tool"
+  },
+  {
+    "id": "graphic-designer-canva-craft-reference-images-2026-12-03",
+    "match": [
+      "graphic designer",
+      "designer",
+      "design"
+    ],
+    "headline": "Canva Craft can now use up to 12 reference images to guide AI-generated designs",
+    "so_what": "Canva announced Dec. 3 that Craft, available in Dream Lab and via its public API, plans a composition, tracks parts of product photos, sketches and palettes, and returns editable layers. That automates first-draft layout work, while designers who direct references and fix layers keep control of the result.",
+    "source_url": "https://www.aib.vote/en/news/canva-craft-image-references-12-images",
+    "impact": -1,
+    "date": "2026-12-03",
+    "kind": "tool"
+  },
+  {
+    "id": "product-manager-ai-skills-job-ads-2026-12-02",
+    "match": [
+      "product manager"
+    ],
+    "headline": "Product Manager Jobs Report, December 2026: 32.5% of ads with text ask for AI skills",
+    "so_what": "LinkedInRank counted 5,581 open product manager roles on Dec. 1, published Dec. 2, and found 58% of ads mention AI and only 7.8% are entry level. PMs without demonstrable AI and API skills are screened out of nearly a third of roles.",
+    "source_url": "https://linkedinrank.com/research/product-manager-jobs-report-december-2026",
+    "impact": -1,
+    "date": "2026-12-02"
+  },
+  {
+    "id": "radar-2026-12-03-product-manager-1qxnjzt",
+    "match": [
+      "product manager"
+    ],
+    "headline": "Challenger за ноябрь — планы сокращений +71% к октябрю, AI снова вторая причина: 20 992 мест (28%)",
+    "so_what": "Challenger's Nov 2026 report (released Dec 3): US employers announced 75,321 job cuts in November, up 71% on October and the highest November since 2022; AI was cited for 20,992 of them (28%, up from 1,265 in October) and 142,393 year-to-date. Technology announced 6,949 cuts in November and leads all industries year-to-date with 178,450. These are announced plans, not completed layoffs — but product and tech roles sit inside the sector carrying the year's largest cut total, and AI reorganisation is now the stated reason in more than a quarter of November plans.",
+    "source_url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+    "impact": -1,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "digital-marketer-klaviyo-composer-bfcm-2026-12-01",
+    "match": [
+      "digital marketer"
+    ],
+    "headline": "Klaviyo reported Dec. 1 its Composer AI marketing agent drove over $50 million in attributed BFCM revenue",
+    "so_what": "More than 131,000 brands, about 40% of Klaviyo's active brands, used Composer over Black Friday Cyber Monday, and Composer-built campaigns earned 17% more revenue per recipient than hand-built ones among brands that sent both. Campaign production is shifting from hand-building sends to reviewing agent drafts, with a holdout needed to verify vendor attribution.",
+    "source_url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-2-2026/",
+    "impact": -2,
+    "date": "2026-12-01",
+    "kind": "tool"
+  },
+  {
+    "id": "brand-strategist-canva-cut-through-consistency-2026-12-01",
+    "match": [
+      "brand strategist"
+    ],
+    "headline": "Canva Study: Consumers Are Walking Away From Brands That Feel Too Manufactured",
+    "so_what": "Canva's Cut Through report, released Dec. 1 with The Harris Poll (2,827 people), found 85% trust a brand more when its image is clear and consistent, 26% have stopped buying or spent less because of how a brand looks, and 79% of creative leaders say brand governance has not kept pace with content volume. That creates direct demand for strategists who can build governance, guidelines and templates.",
+    "source_url": "https://www.businesswire.com/news/home/20261201505688/en/Canva-Study-Consumers-Are-Walking-Away-From-Brands-That-Feel-Too-Manufactured",
+    "impact": 2,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "software-developer-amazon-ergo-2026-12-01",
+    "match": [
+      "software developer"
+    ],
+    "headline": "Amazon introduced Ergo on Dec. 1 at AWS re:Invent, releasing the open-weight model through Amazon Bedrock and as downloadable weights",
+    "so_what": "Ergo is built for software development and AI agents, with a 1.1 trillion-parameter model and a roughly 1 million-token context window. A cheaper, downloadable coding model lowers the cost of automating coding work and puts pressure on developers who do not use agent tools.",
+    "source_url": "https://www.techrepublic.com/article/news-amazon-ergo-bedrock-self-hosting/",
+    "impact": -2,
+    "date": "2026-12-01",
+    "kind": "tool"
+  },
+  {
+    "id": "computer-science-claude-science-2026-12-04",
+    "match": [
+      "computer science"
+    ],
+    "headline": "Claude Science, an AI workbench for scientists",
+    "so_what": "Anthropic launched Claude Science as a beta workbench bringing data sources, specialist agents, code and compute into one reproducible environment. Computer-science research work increasingly involves orchestrating agents and auditing their code and outputs rather than doing every analysis step manually.",
+    "source_url": "https://www.welcome.ai/content/claude-science-an-ai-workbench-for-scientists",
+    "impact": -1,
+    "date": "2026-12-04",
+    "kind": "tool"
+  },
+  {
+    "id": "computer-scientist-anthropic-logic-bugs-2026-12-02",
+    "match": [
+      "computer scientist"
+    ],
+    "headline": "Anthropic Researchers Find Logic Bugs in Caliptra, macOS, Rust and Linux eBPF Using Plain AI Code Review",
+    "so_what": "Anthropic's Frontier Red Team post released December 2 showed plain agentic code review found 11 of 21 historical logic bugs blind, and informal correctness proofs found 8 of 21 blind and 21 of 21 informed. For computer scientists, proof- and review-based methods are becoming a practical research tool, not just theory.",
+    "source_url": "https://pbxscience.com/anthropic-researchers-find-logic-bugs-in-caliptra-macos-rust-and-linux-ebpf-using-plain-ai-code-review/",
+    "impact": 1,
+    "date": "2026-12-02"
+  },
+  {
+    "id": "ai-engineer-amazon-ergo-2026-12-01",
+    "match": [
+      "ai engineer"
+    ],
+    "headline": "Amazon introduced Ergo on Dec. 1 at AWS re:Invent, releasing the open-weight model through Amazon Bedrock and as downloadable weights",
+    "so_what": "Ergo gives AI engineers a downloadable 1.1 trillion-parameter model for coding and long-running agents, available on Bedrock at $1 per million input tokens and $3 per million output tokens, or self-hosted. That creates a new low-cost option to evaluate for agent workloads, with real infrastructure trade-offs for self-hosting.",
+    "source_url": "https://www.techrepublic.com/article/news-amazon-ergo-bedrock-self-hosting/",
+    "impact": 2,
+    "date": "2026-12-01",
+    "kind": "tool"
+  },
+  {
+    "id": "ai-security-aws-iam-agent-identity-2026-12-04",
+    "match": [
+      "ai security"
+    ],
+    "headline": "AI Agent Identity on AWS: IAM Now Gives Every Agent Its Own ID",
+    "so_what": "AWS's IAM preview, detailed in its Security Blog on 4 December, gives each AI agent and workload its own verifiable SPIFFE-based identity with short-lived credentials, recorded in CloudTrail. AI security work now includes per-agent identity and replacing shared roles and long-lived API keys.",
+    "source_url": "https://tecniforge.com/aws-ai-agent-identity/",
+    "impact": 2,
+    "date": "2026-12-04",
+    "kind": "tool"
+  },
+  {
+    "id": "cybersecurity-openai-anthropic-cryptography-2026-12-05",
+    "match": [
+      "cybersecurity"
+    ],
+    "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+    "so_what": "On December 5, OpenAI and Anthropic said researchers at both companies separately found weaknesses in some cryptography that protects the internet, said they are not an immediate threat, and backed speeding up the move to post-quantum cryptography. Cybersecurity teams face an accelerated post-quantum migration timeline even though no affected algorithm was named.",
+    "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "impact": -2,
+    "date": "2026-12-05"
+  },
+  {
+    "id": "cyber-security-cloudflare-post-quantum-2026-12-03",
+    "match": [
+      "cyber security"
+    ],
+    "headline": "Cloudflare will be fully post-quantum in 2027",
+    "so_what": "Cloudflare said on December 3 it is accelerating its plan to be fully post-quantum from 2029 to 2027, moving every system that depends on RSA or elliptic-curve cryptography, citing AI-accelerated research and the government joint statement. Security teams using Cloudflare and similar vendors now have a 2027 deadline shape for certificates, TLS, SSH and tokens.",
+    "source_url": "https://blog.cloudflare.com/project-quantum-leap",
+    "impact": -1,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "cloud-security-aws-iam-agent-identity-2026-12-04",
+    "match": [
+      "cloud security"
+    ],
+    "headline": "AI Agent Identity on AWS: IAM Now Gives Every Agent Its Own ID",
+    "so_what": "The AWS IAM preview for agents and workloads works on Amazon EKS, Bedrock AgentCore Runtime and AgentCore Gateway, issuing SPIFFE identities that IAM policies can target and CloudTrail can record. Cloud security teams can now pilot per-workload identity instead of relying only on shared IAM roles.",
+    "source_url": "https://tecniforge.com/aws-ai-agent-identity/",
+    "impact": 1,
+    "date": "2026-12-04",
+    "kind": "tool"
+  },
+  {
+    "id": "cloud-security-engineer-azure-apim-kev-2026-12-05",
+    "match": [
+      "cloud security engineer"
+    ],
+    "headline": "U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog",
+    "so_what": "CISA added CVE-2026-139934, a CVSS 9.8 incorrect-authorization flaw in Azure API Management Classic, to KEV, with federal agencies ordered to fix by December 7, 2026. The flaw allowed unauthenticated administrative operations including secrets management, and Microsoft warned previously exposed credentials must be rotated even though the platform was mitigated on November 19.",
+    "source_url": "https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+    "impact": -2,
+    "date": "2026-12-05"
+  },
+  {
+    "id": "data-engineer-jobs-fell-2026-12-01",
+    "match": [
+      "data engineer"
+    ],
+    "headline": "Data Engineer Jobs Fell 3.6% in a Month, and None of the Titles Say Junior",
+    "so_what": "Hiring Tempo counted 446 data engineer jobs at 218 companies on December 1, with comparable-company ads down 3.6% from November 1, and not one of the 446 titles saying junior, entry level or new grad; over half named senior, staff, principal, manager or director levels. Entry routes are narrowing while senior and analytics-engineer roles dominate open demand.",
+    "source_url": "https://www.hiringtempo.com/articles/data-engineer-jobs",
+    "impact": -1,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "soc-analyst-fbi-ai-automated-attacks-psa-2026-12-05",
+    "match": [
+      "soc analyst"
+    ],
+    "headline": "FBI Updates Indicators for AI-Driven Automated Attacks on US Targets",
+    "so_what": "The FBI's December 5 PSA says agentic tools such as ARTEX automate intrusions from reconnaissance through data exfiltration and run significantly faster than human activity. It recommends configuring containment such as revoking credentials and isolating systems to run automatically, because response plans built around manual triage may be too slow.",
+    "source_url": "https://letsdatascience.com/news/fbi-updates-indicators-for-ai-driven-automated-attacks-on-us-6df1d01a",
+    "impact": -2,
+    "date": "2026-12-05"
+  },
+  {
+    "id": "penetration-tester-artex-prompt-injection-flaw-2026-12-03",
+    "match": [
+      "penetration tester"
+    ],
+    "headline": "When the AI security tester becomes the security vulnerability",
+    "so_what": "A flaw in the ARTEX automated penetration-testing framework, disclosed December 1 and reported December 3, let a deliberately prepared website make an AI agent execute commands on the machine conducting the test, despite prompt-injection defences. Version 0.7.1 patches it with disposable, isolated execution environments per assignment.",
+    "source_url": "https://newswire.nz/a/M6sy71YoGBuNxm7iO1A6vfEto5k/a_security_testing_ai_was_sent_to_probe_a_website_the_website_gave_it_orders_instead_researchers_say_a_deliberately_prepared_page_got_an_artex_agent_running_gpt_4_1_to_execute_commands_on_the_machine_conducting_the_test_with_prompt_injection_defences_switched_on.html",
+    "impact": -1,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "penetration-tester-yandex-ai-pentester-launch-2026-12-04",
+    "match": [
+      "penetration tester"
+    ],
+    "headline": "Yandex releases an AI pentester for continuous infrastructure testing",
+    "so_what": "Yandex Security launched Yandex AI Pentester on December 4, an on-premises system for recurring tests of web applications, APIs and AI features, checking for flaws such as SQL injection and prompt manipulation. It automates continuous testing work that penetration testers have traditionally run manually, though no independent performance results were published.",
+    "source_url": "https://technoyasno.com/en/read/yandex-ai-pentester-on-premises-2026-12-04/",
+    "impact": -1,
+    "date": "2026-12-04",
+    "kind": "tool"
+  },
+  {
+    "id": "pentester-yandex-ai-pentester-launch-2026-12-04",
+    "match": [
+      "pentester"
+    ],
+    "headline": "Yandex releases an AI pentester for continuous infrastructure testing",
+    "so_what": "Yandex Security launched Yandex AI Pentester on December 4, an on-premises system for recurring penetration tests of web applications, APIs and model-powered features, including prompt-manipulation attacks. For pentesters it shifts value toward supervising, validating and extending automated continuous testing rather than running every check by hand.",
+    "source_url": "https://technoyasno.com/en/read/yandex-ai-pentester-on-premises-2026-12-04/",
+    "impact": -1,
+    "date": "2026-12-04",
+    "kind": "tool"
+  },
+  {
+    "id": "pentester-artex-prompt-injection-flaw-2026-12-03",
+    "match": [
+      "pentester"
+    ],
+    "headline": "When the AI security tester becomes the security vulnerability",
+    "so_what": "Endor Labs disclosed on December 1 that a prepared website could make an ARTEX AI pentest agent execute commands on the tester's own machine and potentially expose another client's credentials. The patched 0.7.1 release adds disposable, isolated execution environments for individual assignments.",
+    "source_url": "https://newswire.nz/a/M6sy71YoGBuNxm7iO1A6vfEto5k/a_security_testing_ai_was_sent_to_probe_a_website_the_website_gave_it_orders_instead_researchers_say_a_deliberately_prepared_page_got_an_artex_agent_running_gpt_4_1_to_execute_commands_on_the_machine_conducting_the_test_with_prompt_injection_defences_switched_on.html",
+    "impact": -1,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "registered-nurse-pbs-prescribing-opens-2026-12-01",
+    "match": [
+      "registered nurse"
+    ],
+    "headline": "PBS prescribing opens to eligible designated registered nurses",
+    "so_what": "From December 1, endorsed registered nurses who meet the requirements can prescribe selected medicines marked RN on Australia's PBS, subject to a prescriber number, prescribing agreement, scope and jurisdictional rules. It is a concrete scope expansion that rewards RNs who get endorsed and set up to prescribe.",
+    "source_url": "https://rnclarity.com/newsletter/2026-12/",
+    "impact": 1,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "nurse-fda-class-i-butterflybvm-recall-2026-12-03",
+    "match": [
+      "nurse"
+    ],
+    "headline": "FDA confirms Class I recall for affected ButterflyBVM resuscitators",
+    "so_what": "The FDA's December 3 update confirms the Class I classification for affected ButterflyBVM resuscitators, with some lots for removal and others subject to updated pre-use instructions. Nurses on shift need to check crash carts and kits, confirm a replacement is in place before removing affected units, and run the pre-use test on units subject to correction.",
+    "source_url": "https://rnclarity.com/newsletter/2026-12/",
+    "impact": -1,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "doctor-ama-electronic-prior-authorization-resources-2026-12-04",
+    "match": [
+      "doctor"
+    ],
+    "headline": "New AMA resources help physicians prepare for electronic prior authorization",
+    "so_what": "From January 1, 2027, federally regulated health plans including Medicare Advantage and Medicaid must offer electronic prior authorization technology integrated with practice EHR workflows. The AMA launched educational resources on December 4 to help physicians and practices prepare and capture the workflow efficiencies.",
+    "source_url": "https://www.ama-assn.org/health-care-advocacy/advocacy-update/top-stories-advocacy-update-december-2026",
+    "impact": 1,
+    "date": "2026-12-04"
+  },
+  {
+    "id": "doctor-senators-medicare-payment-reform-2026-12-04",
+    "match": [
+      "doctor"
+    ],
+    "headline": "Senators press for Medicare payment reform",
+    "so_what": "Senators Boozman and Welch, with 41 other senators, asked Senate leadership to address impending Medicare physician payment cuts scheduled to take effect January 1, 2027. The cuts are not yet averted, so physician income from Medicare remains under direct pressure.",
+    "source_url": "https://www.ama-assn.org/health-care-advocacy/advocacy-update/top-stories-advocacy-update-december-2026",
+    "impact": -1,
+    "date": "2026-12-04"
+  },
+  {
+    "id": "pharmacist-ashp-pharmacy-forecast-ai-roles-2026-12-07",
+    "match": [
+      "pharmacist"
+    ],
+    "headline": "Pharmacy Forecast Points to AI-Driven Shifts in Pharmacists' Roles & Training Needs",
+    "so_what": "The 2027 ASHP Pharmacy Forecast, released December 7, says AI is streamlining routine pharmacy activities such as prescription renewals, verification and adherence support. It says pharmacists will need a greater role overseeing health-system AI tools and high-risk drug decisions, and that 85% of respondents acknowledged the need to prepare the workforce for AI.",
+    "source_url": "https://www.morningstar.com/news/pr-newswire/20261207ph13236/pharmacy-forecast-points-to-ai-driven-shifts-in-pharmacists-roles-training-needs",
+    "impact": -1,
+    "date": "2026-12-07"
+  },
+  {
+    "id": "pediatric-dentist-lowell-hrsa-grant-special-care-2026-12-03",
+    "match": [
+      "pediatric dentist"
+    ],
+    "headline": "Lowell Community Health Center Secures Federal Grant for Pediatric Dental Care Expansion",
+    "so_what": "Lowell Community Health Center secured a $2 million, two-year HRSA grant, reported December 3, to expand dental care for children with neurodevelopmental disorders such as autism, in collaboration with Tufts University School of Dental Medicine. Three operatories will become sensory-friendly and dental residents will provide care three days a week, expanding demand for pediatric dentists skilled in special-care dentistry.",
+    "source_url": "https://lowellsource.com/article/lowell-community-health-center-secures-federal-grant-for-pediatric-dental-care-e-hbaar",
+    "impact": 2,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "radiographer-deephealth-thyroid-ai-reporting-2026-12-03",
+    "match": [
+      "radiographer"
+    ],
+    "headline": "New Study in the Journal of the American College of Radiology Validates Real-World Impact of DeepHealth's Automated Analysis and Reporting in Thyroid Ultrasound",
+    "so_what": "A study of 164,529 thyroid ultrasound reports across 238 U.S. facilities, announced December 3, found DeepHealth's AI raised complete nodule descriptions from 64% to 96% and that radiologists accepted all AI-generated descriptors unchanged for over 90% of nodules. Automated draft reporting is taking over routine imaging documentation, shifting radiographer and radiologist work toward review.",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3415261/0/en/new-study-in-the-journal-of-the-american-college-of-radiology-validates-real-world-impact-of-deephealth-s-automated-analysis-and-reporting-in-thyroid-ultrasound.html",
+    "impact": -1,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "radiographer-google-medgemma-2-2026-12-04",
+    "match": [
+      "radiographer"
+    ],
+    "headline": "Google unveils MedGemma 2 to power AI agents in healthcare",
+    "so_what": "Google released MedGemma 2 on December 4, an open health AI model post-trained on medical data including diagnostic images, with the 26B version designed to support advanced reasoning, summarization, imaging and tool use. It gives imaging teams a free model to build clinical workflow tools on, but also advances AI handling of diagnostic-image tasks.",
+    "source_url": "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/",
+    "impact": -1,
+    "date": "2026-12-04",
+    "kind": "tool"
+  },
+  {
+    "id": "sonographer-deephealth-thyroid-ultrasound-ai-2026-12-03",
+    "match": [
+      "sonographer"
+    ],
+    "headline": "New Study in the Journal of the American College of Radiology Validates Real-World Impact of DeepHealth's Automated Analysis and Reporting in Thyroid Ultrasound",
+    "so_what": "DeepHealth's FDA-cleared Thyroid Solution automates nodule detection, characterisation and report generation and delivers a sonographer worksheet and a draft report, per the December 3 announcement. Across 164,529 reports it raised complete nodule descriptions to 96%, automating documentation sonographers have traditionally produced manually.",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3415261/0/en/new-study-in-the-journal-of-the-american-college-of-radiology-validates-real-world-impact-of-deephealth-s-automated-analysis-and-reporting-in-thyroid-ultrasound.html",
+    "impact": -1,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "sonographer-united-imaging-uai-x1-robot-ultrasound-2026-12-02",
+    "match": [
+      "sonographer"
+    ],
+    "headline": "United Imaging's uAI X-1 Robot Performs Live Ultrasound at RSNA 2026",
+    "so_what": "On December 2 at RSNA 2026, a robot guided by United Imaging's uAI X-1 engine performed a live ultrasound exam, using visual, tactile and pressure feedback to adjust probe positioning in real time under human guidance. No commercial launch date, pricing or regulatory clearance was announced, so it is a demonstration, not a deployable replacement yet.",
+    "source_url": "https://theroboticsmedia.com/article/united-imaging-uai-x1-robot-ultrasound-rsna-2026",
+    "impact": -1,
+    "date": "2026-12-02"
+  },
+  {
+    "id": "registered-dietitian-michigan-dietitian-licensure-compact-bill-2026-12-04",
+    "match": [
+      "registered dietitian"
+    ],
+    "headline": "Michigan bill lets dietitians work across state lines on one license",
+    "so_what": "House Bill 6490, introduced December 2, 2026, would bring Michigan into the Dietitian Licensure Compact, giving qualified dietitians a single portable privilege instead of a separate license per state. Privileges are not yet being issued and implementation is expected to take 12 to 24 months, so this is a future mobility gain, not an immediate change.",
+    "source_url": "https://www.hcamag.com/us/specialization/employment-law/michigan-bill-lets-dietitians-work-across-state-lines-on-one-license/599957",
+    "impact": 1,
+    "date": "2026-12-04"
+  },
+  {
+    "id": "radiation-therapist-supply-pipeline-no-shortage-shown-2026-12-06",
+    "match": [
+      "radiation therapist"
+    ],
+    "headline": "Radiation therapist supply pipeline release: no shortage shown, graduates down 16%",
+    "so_what": "The December 6, 2026 Scarcity release counts 687 radiation therapy graduates in 2024-25, down 16% from 814 in 2013-14, while first-time ARRT exam candidates rose to 958 in 2025. HRSA projects supply at 102% of need in 2038 and BLS projects about 700 openings a year, so the evidence does not show a shortage despite the smaller graduating cohort.",
+    "source_url": "https://scarcity.co/professions/radiation-therapists/",
+    "impact": 0,
+    "date": "2026-12-06"
+  },
+  {
+    "id": "mri-technologist-fda-clears-siemens-magnetom-free-xl-interventional-2026-12-03",
+    "match": [
+      "mri technologist"
+    ],
+    "headline": "FDA Clears Siemens Healthineers' Magnetom Free.XL MRI System for Interventional Radiology Procedures",
+    "so_what": "On December 3, 2026 Siemens Healthineers announced FDA clearance of the 0.55-T Magnetom Free.XL, its first MRI system designed specifically for interventional radiology, with real-time needle guidance, AI-powered Deep Resolve reconstruction and no quench pipe or helium refills. It is the foundation of an interventional MRI suite being developed with Cook Medical, opening MRI work in interventional, operating and ICU-adjacent settings.",
+    "source_url": "https://evtoday.com/news/fda-clears-siemens-healthineers-magnetom-freexl-mri-system-for-interventional-radiology-procedures",
+    "impact": 1,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "audiologist-specsavers-invests-3-8m-hearing-care-200-jobs-2026-12-02",
+    "match": [
+      "audiologist"
+    ],
+    "headline": "Specsavers to invest £3.8m in hearing care and create nearly 200 UK jobs",
+    "so_what": "On December 2, 2026 Specsavers said it will invest £3.8m in UK hearing care, recruit nearly 200 staff and build more than 300 additional audiology businesses by 2030, adding about 5,600 clinical hours a year. Its head of audiology careers described a shrinking audiology workforce at a time when demand for hearing care has never been greater.",
+    "source_url": "https://www.retailgazette.co.uk/blog/2026/12/specsavers-to-invest-3-8m-in-hearing-care-and-create-nearly-200-uk-jobs/",
+    "impact": 1,
+    "date": "2026-12-02"
+  },
+  {
+    "id": "nuclear-medicine-technologist-cardiac-pet-protocol-guidance-update-2026-12-03",
+    "match": [
+      "nuclear medicine technologist"
+    ],
+    "headline": "Nuclear medicine experts update cardiac PET protocol guidance for 1st time in a decade",
+    "so_what": "ASNC and SNMMI released updated cardiac PET radiotracer and protocol guidance on December 3, 2026, the first major revision since 2016, covering rubidium-82, nitrogen-13 ammonia and new sections on oxygen-15 water and fluorine-18 flurpiridaz. Labs are encouraged to review radiotracer dosing and delivery, stress timing, myocardial blood flow quantification and patient preparation against the new standard.",
+    "source_url": "https://radiologybusiness.com/topics/medical-imaging/nuclear-medicine/pet-ct/nuclear-medicine-experts-update-cardiac-pet-protocol-guidance-1st-time-decade",
+    "impact": 0,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "nuclear-medicine-technologist-supply-pipeline-shortage-watch-2026-12-06",
+    "match": [
+      "nuclear medicine technologist"
+    ],
+    "headline": "Nuclear medicine technologist supply pipeline: HRSA projects supply at 74% of need by 2038",
+    "so_what": "The December 6, 2026 Scarcity release counts 674 nuclear medicine technology graduates in 2024-25, down 11% from 2013-14, with NMTCB first-time takers down from 923 in 2012 to 553 in 2025. HRSA projects supply at only 74% of need in 2038 (79-80% on Scarcity's count) and BLS projects 800 openings a year, more than either count of new technologists.",
+    "source_url": "https://scarcity.co/professions/nuclear-medicine-technologists/",
+    "impact": 2,
+    "date": "2026-12-06"
+  },
+  {
+    "id": "speech-language-pathologist-sdsu-1-25m-grant-spark-literacy-2026-12-01",
+    "match": [
+      "speech language pathologist"
+    ],
+    "headline": "SDSU secures grant to prepare speech language pathologists to support young learners",
+    "so_what": "A $1.25 million five-year U.S. Department of Education grant announced December 1, 2026 will fund full tuition, stipends and specialised transitional-kindergarten literacy training for 15 SDSU speech-language pathology graduate students under the SPARK Literacy project. It signals funded demand for SLPs who can deliver classroom-based emergent literacy services alongside teachers, a specialisation the two new elective courses will open to all SDSU SLP master's students.",
+    "source_url": "https://www.sdsu.edu/news/2026/12/sdsu-secures-grant-to-prepare-speech-language-pathologists-to-support-young-learners",
+    "impact": 1,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "teacher-baltimore-city-grade-band-ai-restrictions-first-reading-2026-12-04",
+    "match": [
+      "teacher"
+    ],
+    "headline": "Baltimore City Public Schools propose grade-band AI restrictions in first policy reading",
+    "so_what": "Proposed revisions presented December 1, 2026 would ban standalone generative AI for elementary and middle school students, allow high school use only with explicit teacher permission, and default every assignment to Level 1 (No AI Use) on a five-level scale unless the teacher designates otherwise. Teachers would also have to require AI transparency statements for permitted use and may not use AI to level texts or create assessments without review.",
+    "source_url": "https://www.formativespaces.com/newsroom/baltimore-city-ai-grade-band-restrictions-first-reading",
+    "impact": -1,
+    "date": "2026-12-04"
+  },
+  {
+    "id": "lawyer-judge-bans-ai-during-live-courtroom-argument-2026-12-02",
+    "match": [
+      "lawyer"
+    ],
+    "headline": "A lawyer used a chatbot to answer nearly every question from a federal judge. She banned it, but not him",
+    "so_what": "US District Judge Nancy Rosenstengel updated her courtroom procedures to state that under no circumstances shall an attorney use AI when presenting an argument before the court or during trial, after a lawyer answered nearly all her hearing questions from a phone chatbot and continued after being told to stop. Written filings remain allowed with the signer responsible for accuracy, and the rule binds only her courtroom, so lawyers must check each judge's own procedures.",
+    "source_url": "https://www.567business.com/news/judge-rosenstengel-bans-ai-live-argument-lawyer-applewhite-chatbot-us-steel-no-sanction-december-1-2026",
+    "impact": -1,
+    "date": "2026-12-02"
+  },
+  {
+    "id": "electrician-nvidia-ibew-data-center-certifications-2026-12-01",
+    "match": [
+      "electrician"
+    ],
+    "headline": "NVIDIA launches data center certifications for electricians, pilots training with IBEW Local 26",
+    "so_what": "NVIDIA launched two data-center credentials covering electrical and cooling systems and rack installation, piloting training with IBEW Local 26 for about 6,000 journey-level electricians and 2,400 apprentices in year one. Liquid-cooled, high-density AI data centers are changing what electrical work looks like on site, so certified data-center skills become a direct route into growing work.",
+    "source_url": "https://manufacturingdispatch.com/news/nvidia-ibew-data-center-electrician-training-certifications/",
+    "impact": 2,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "electrical-engineer-poweramerica-wide-bandgap-awards-2026-12-03",
+    "match": [
+      "electrical engineer"
+    ],
+    "headline": "PowerAmerica Awards $20.8 Million for 24 Projects Including High-Voltage Solid-State Power Converters",
+    "so_what": "The U.S. Department of Energy announced $20.8 million on December 3 for 24 PowerAmerica projects developing silicon carbide and gallium nitride power electronics for industry, transport, grids and data centers. Projects include a 34.5 kV solid-state transformer and 6.5 kV SiC MOSFETs, signalling funded demand for wide-bandgap design and validation skills.",
+    "source_url": "https://bitcoinversus.tech/2026/12/05/poweramerica-20-8-million-wide-bandgap-solid-state-transformers-december-2026/",
+    "impact": 1,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "hvac-technician-trane-controls-apprenticeship-2026-12-01",
+    "match": [
+      "hvac technician"
+    ],
+    "headline": "Trane launches Controls Technician Apprenticeship Program for AI-enabled buildings",
+    "so_what": "On December 1 Trane Technologies launched a U.S. Department of Labor-registered Controls Technician Apprenticeship Program, an industry-first for controls technicians. It trains for advanced building automation and AI-enabled connected services, with coursework in digital controls, networking protocols and digital diagnostics — the skill mix HVAC work is shifting toward.",
+    "source_url": "https://www.trane.com/commercial/north-america/us/en/about-us/newsroom/press-releases/controls-technician-apprenticeship.html",
+    "impact": 1,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "hvac-technician-nvidia-data-center-cooling-certification-2026-12-01",
+    "match": [
+      "hvac technician"
+    ],
+    "headline": "NVIDIA launches data center certifications for electricians, pilots training with IBEW Local 26",
+    "so_what": "NVIDIA's new AI Power and Cooling Associate credential, announced December 1, is explicitly aimed at HVAC technicians as well as electricians and data center technicians. It covers data center cooling systems for liquid-cooled, high-density AI facilities, a fast-growing niche for HVAC skills.",
+    "source_url": "https://manufacturingdispatch.com/news/nvidia-ibew-data-center-electrician-training-certifications/",
+    "impact": 2,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "quantity-surveyor-false-quotations-charges-2026-12-02",
+    "match": [
+      "quantity surveyor"
+    ],
+    "headline": "Two quantity surveyors to be charged over creating false quotations for State Courts Towers",
+    "so_what": "Two quantity surveyors are to be charged over creating false quotations for the State Courts Towers project, and one will face four additional charges of using a forged document. It is a direct compliance warning for QS work: quotation records and document trails are being scrutinised by prosecutors.",
+    "source_url": "https://stompthecity.com/story/two-quantity-surveyors-to-be-charged-over-creating-false-quotations-for-state-courts-towers/r146312239",
+    "impact": -1,
+    "date": "2026-12-02"
+  },
+  {
+    "id": "architect-ai-automate-documentation-book-2026-12-01",
+    "match": [
+      "architect"
+    ],
+    "headline": "AEC Expert Warns AI Will Automate Up to 70% of Documentation Work by 2030 and Maps the Firm Response",
+    "so_what": "A new book published December 1 by PSMJ founder Frank A. Stasiowski argues AI will absorb 60-70% of technical documentation work — construction documents, specifications, code compliance and consultant coordination — which currently accounts for 40-60% of a typical architecture firm's fees. Firms still billing hourly for that work are, in his words, already losing.",
+    "source_url": "https://architecttoday.com/news/aec-expert-warns-ai-will-automate-up-to-70-of-documentation-work-by-2030-and-maps-the-firm/",
+    "impact": -2,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "supply-chain-analyst-fedex-network-2-california-closures-2026-12-04",
+    "match": [
+      "supply chain analyst"
+    ],
+    "headline": "FedEx to cut nearly 700 Southern California jobs, close locations",
+    "so_what": "FedEx will cut 693 jobs and close facilities across Los Angeles County and the Central Coast in early 2027 under Network 2.0, its plan to merge Express and Ground into one network, with about 475 more station closures planned by end-2027 for $2 billion in savings. Network redesign on this scale rewrites lanes, routes and capacity assumptions that supply-chain analysts model.",
+    "source_url": "https://www.edinburgpost.com/fedex-to-cut-nearly-700-southern-california-jobs-close-locations/",
+    "impact": -1,
+    "date": "2026-12-04"
+  },
+  {
+    "id": "fitness-trainer-24-hour-fitness-nasm-interviews-2026-12-03",
+    "match": [
+      "fitness trainer and gym owner"
+    ],
+    "headline": "24 Hour Fitness Taps NASM for Guaranteed Personal Training Interviews",
+    "so_what": "NASM became 24 Hour Fitness's preferred certification provider, and qualified NASM-certified trainers applying for entry-level personal training jobs through the chain's careers site will receive a guaranteed interview. The deal also adds discounted NASM-CPT pricing for members and a certification pathway for group exercise instructors, shortening the path from certification to a training job.",
+    "source_url": "https://www.fmconsulting.net/the-gym-business-briefing-thursday-december-3-2026/",
+    "impact": 1,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "recovery-associate-union-mission-charleston-facility-2026-12-03",
+    "match": [
+      "recovery associate"
+    ],
+    "headline": "Union Mission Opens 24-Bed Recovery Facility in Charleston",
+    "so_what": "Union Mission opened a 24-bed, fully ADA-compliant recovery facility in Charleston, West Virginia on December 3, expanding residential recovery services for men with mobility challenges. New accessible capacity means recovery staff increasingly need skills in accessible, mobility-aware care.",
+    "source_url": "https://wisevoter.com/world/us/wv/charleston/2026/12/04/union-mission-opens-recovery-facility-charleston",
+    "impact": 1,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "bureaucrat-govai-local-government-agents-2026-12-03",
+    "match": [
+      "bureaucrat"
+    ],
+    "headline": "GovAI Launches AI Agents for Local Government Tasks",
+    "so_what": "GovAI launched three autonomous AI agents on December 3 that draft staff reports, process public records requests and fix document accessibility for local governments, completing full drafts for staff review rather than assisting step by step. With over 200 local government customers, routine clerical drafting — core bureaucrat work — is being handed to agents, leaving review and oversight as the human role.",
+    "source_url": "https://wisevoter.com/world/2026/12/04/govai-launches-ai-agents-local-government",
+    "impact": -2,
+    "date": "2026-12-03",
+    "kind": "tool"
   }
 ];
