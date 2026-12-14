@@ -1,0 +1,115 @@
+{
+  "cycle_date": "2026-12-14",
+  "source": "radar-log-to-findings (daily Market Radar log)",
+  "professions": [
+    {
+      "slug": "bookkeeper",
+      "items": [
+        {
+          "id": "radar-2026-12-07-bookkeeper-172g02t",
+          "date": "2026-12-07",
+          "headline": "Digits — первые ledger-harnessed агенты для SMB-бухгалтерии внутри Agentic General Ledger",
+          "so_what": "агенты «digits» живут внутри самого леджера (системы учёта), а не чатом поверх него: сами начинают сверку при поступлении выписки, проводят payroll, готовят accruals, ведут month-end close, cleanups и клиентские проекты; бухгалтер фирмы одобряет и подписывает. Контекст — семантический граф (транзакции ↔ вендоры, клиенты, документы, прошлые решения фирмы); каждое действие агента пишется в тот же аудит-лог, периоды-«замки» соблюдаются. Доступ — всем Digits Certified Firm partners с 07.12.2026. Цифры компании (не независимый аудит): в партнёрском тестировании за 2 месяца бухгалтеры проверили 1 20",
+          "source_url": "",
+          "impact": -1,
+          "reason": "риск растёт / возможность для внедренцев · Digits, GlobeNewswire, 07.12.2026; CPA Practice Advisor, 07.12.2026; Digits (страница фактов для AI-агентов, «Meet your digits», 07.12.2026)",
+          "task": {
+            "title": "Take one month-end close task — reconciliation, accruals or payroll — and run it through a ledger agent, then review every entry before sign-off",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "radar-2026-12-07-bookkeeper-1qxs8yz",
+          "date": "2026-12-07",
+          "headline": "DataSnipper — Alwin расширен до 130+ готовых агентов на весь цикл аудита и advisory",
+          "so_what": "Alwin теперь поставляется с 130+ предсобранными агентами под конкретные процедуры: revenue cut-off testing, accounts payable matching, payroll, SOX controls; агенты встроены в Financial Statement Suite (первичные проверки и поиск исключений в общей review-среде), платформа выходит в advisory (due diligence, разбор контрактов). Пользователи уже опубликовали 10 000+ собственных агентов; в октябре 2026 агенты сгенерировали 2,4 млн «Snips» (находка → ссылка на первоисточник); за 2026 — 758 000+ запусков FSS (цифры компании). Интеграции с Inflo и Caseware: агенты забирают данные и возвращают готовы",
+          "source_url": "",
+          "impact": 0,
+          "reason": "риск растёт / возможность для внедренцев · FF News (DataSnipper), 07.12.2026",
+          "task": null
+        },
+        {
+          "id": "radar-2026-12-08-bookkeeper-7eckou",
+          "date": "2026-12-08",
+          "headline": "Anthropic + Intuit — Claude получил запись в главную книгу QuickBooks: первый AI-партнёр с доступом к general ledger",
+          "so_what": "два плагина: QuickBooks in Claude для малого бизнеса (все планы Claude в США) и Intuit Accountant Suite (бета) для фирм. Новое против прежних коннекторов: read + write доступ к general ledger — категоризация транзакций, работа с backlog bank feed, matching платежей к инвойсам и счетам, сверка с банковскими выписками, напоминания по просроченным инвойсам, проверка cash на payroll. Каждое изменение — только после одобрения пользователя, с traceable ID к разговору. По Anthropic/Intuit: с октябрьской беты — 85 000+ бизнесов, 80% repeat users, 120 000+ reconciliations (цифры компаний, не аудит). Эт",
+          "source_url": "",
+          "impact": -1,
+          "reason": "риск растёт / возможность для внедренцев · Anthropic / Intuit, анонс 08.12.2026 (пересказ ZDNET через Complete AI Training, 09.12.2026; AI Explorers Hub, 09.12.2026; The World of AI, обновл. 09.12.2026)",
+          "task": null
+        },
+        {
+          "id": "radar-2026-12-10-bookkeeper-t9nkkj",
+          "date": "2026-12-10",
+          "headline": "Xero — живые финансовые данные малого бизнеса теперь в Muse, ChatGPT for Accounting и Claude for Small Business",
+          "so_what": "с 10.12 живые данные Xero доступны в Muse from Meta (вопросы обычными словами: что просрочено, сколько заработали за месяц, сколько cash on hand; проактивные уведомления о сдвигах cash и несверенных транзакциях). Плагин Xero в ChatGPT / ChatGPT for Accounting — live: month-end close reviews, client portfolio review, подготовка квартальных встреч. Claude for Small Business — воркфлоу: business pulse, overdue invoice chasing, cash flow snapshot, AP preparation, month-end preparation, recurring reports. По Xero, review и финальное суждение остаются за бухгалтером и владельцем. Это отдельный вендо",
+          "source_url": "",
+          "impact": 0,
+          "reason": "риск растёт / возможность для внедренцев · Xero, «Wherever You Work», обновл. 10.12.2026 (пересказ Capital Accountancy, 10.12.2026; сводка Helix by JG Pulse, 10.12.2026)",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "graphic-designer",
+      "items": [
+        {
+          "id": "radar-2026-12-08-graphic-designer-drx7x0",
+          "date": "2026-12-08",
+          "headline": "Google — Nano Banana 3: слои, прозрачный фон и редактируемый SVG — прямой заход в профессиональный монтаж изображений",
+          "so_what": "модель выделяет и изолирует любой объект (тап/промпт) и редактирует только его; раскладывает плоское изображение на слои (фон, объекты, текст) с дорисовкой скрытого; прозрачные PNG; экспорт layered SVG с живым редактируемым текстом через API/Flow; реколор по hex, смена шрифта текста без перерисовки сцены; native 1K/2K, upscale до 8K; цена 1K — около $0,034, как у прошлого поколения. Каналы: Gemini app, Search, Google Pics, API.",
+          "source_url": "",
+          "impact": -1,
+          "reason": "риск растёт · Google Blog, «Introducing Nano Banana 3», 08.12.2026; TechCrunch, 08.12.2026 («takes aim at the professional image editing market»); TechRepublic, 08.12.2026",
+          "task": {
+            "title": "Split one finished design into layers with Nano Banana 3 and check what still needs manual cleanup",
+            "points": 3,
+            "checklist_id": null
+          },
+          "kind": "tool"
+        },
+        {
+          "id": "radar-2026-12-09-graphic-designer-1otqga",
+          "date": "2026-12-09",
+          "headline": "Spotify — минус ~400 человек (5% штата) сегодня, ещё ~250 ролей под вопросом на 2027",
+          "so_what": "~400 увольнений (~5%) в рамках реорганизации «simplifying how we work»; затронуты все части компании — Global Units, Experience, Platform, Personalization, Markets, Subscriptions, Advertising. Дополнительно предложены изменения, которые могут затронуть ещё ~250 ролей в 2027 (subject to works council consultation). Офис в Нидерландах закрывается, engineering footprint в Германии сокращается, хабы — Stockholm, London, São Paulo, New York, Singapore, Los Angeles. Уходящим — зарплата до конца 2026 + severance в среднем 7 месяцев. AI как причину компания прямо НЕ называет; контекст по Reuters — инд",
+          "source_url": "",
+          "impact": 0,
+          "reason": "риск растёт · Reuters, 09.12.2026 (07:18 GMT); мемо co-CEO в Spotify Newsroom, 09.12.2026 (пересказ Music Business Worldwide и TechCrunch, 09.12.2026)",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "product-manager",
+      "items": [
+        {
+          "id": "radar-2026-12-09-product-manager-1otqga",
+          "date": "2026-12-09",
+          "headline": "Spotify — минус ~400 человек (5% штата) сегодня, ещё ~250 ролей под вопросом на 2027",
+          "so_what": "~400 увольнений (~5%) в рамках реорганизации «simplifying how we work»; затронуты все части компании — Global Units, Experience, Platform, Personalization, Markets, Subscriptions, Advertising. Дополнительно предложены изменения, которые могут затронуть ещё ~250 ролей в 2027 (subject to works council consultation). Офис в Нидерландах закрывается, engineering footprint в Германии сокращается, хабы — Stockholm, London, São Paulo, New York, Singapore, Los Angeles. Уходящим — зарплата до конца 2026 + severance в среднем 7 месяцев. AI как причину компания прямо НЕ называет; контекст по Reuters — инд",
+          "source_url": "",
+          "impact": 0,
+          "reason": "риск растёт · Reuters, 09.12.2026 (07:18 GMT); мемо co-CEO в Spotify Newsroom, 09.12.2026 (пересказ Music Business Worldwide и TechCrunch, 09.12.2026)",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "realtor",
+      "items": [
+        {
+          "id": "radar-2026-12-09-realtor-1i2uhd5",
+          "date": "2026-12-09",
+          "headline": "ФРС — ставка повышена до 4,00–4,25% при падающих payrolls; BLS CPI за ноябрь подтвердил липкую инфляцию",
+          "so_what": "FOMC единогласно (12–0) поднял ставку на 25 б.п. до 4,00–4,25% — второе повышение 2026 года; dot plot: медиана на конец 2027 — 4,6%, то есть ещё два повышения. Это при ноябрьских payrolls −6 000 (BLS, 04.12). CPI за ноябрь: −0,1% м/м (бензин −8,6%), +3,7% г/г; core +0,2% м/м, +2,9% г/г — инфляция заметно выше цели 2%. Initial jobless claims за неделю до 05.12: 193 000, +12 000 с 181 000 неделей раньше (минимум с 1969) — отскок, но уровень по-прежнему низкий.",
+          "source_url": "",
+          "impact": -1,
+          "reason": "риск растёт для rate-sensitive профессий · FOMC / Federal Reserve, 09.12.2026 (пересказ Chase, 09.12.2026; KPMG, 09.12.2026); BLS, CPI November 2026, 10.12.2026 (пересказ WSJ live coverage, 10.12.2026; RatesQuant, 10.12.2026); DOL Weekly Claims, 10.12.2026 (RTTNews, 10.12.2026)",
+          "task": null
+        }
+      ]
+    }
+  ]
+}

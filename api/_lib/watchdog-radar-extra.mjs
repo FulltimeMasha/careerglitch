@@ -2446,5 +2446,758 @@ export const RADAR_EXTRA_ITEMS = [
     "impact": -2,
     "date": "2026-12-03",
     "kind": "tool"
+  },
+  {
+    "id": "accountant-sec-ai-financial-reporting-2026-12-10",
+    "match": [
+      "accountant"
+    ],
+    "headline": "SEC Chief Accountant Addresses AI Use in Financial Reporting and Internal Controls",
+    "so_what": "Cooley's December 10 analysis of SEC Chief Accountant Kurt Hohl's statement says human accountability for financial reports and ICFR is unchanged when AI does the work, and lists practical duties: maintain an inventory of AI systems in financial reporting, assess AI-specific risks including hallucinations and model drift, and be ready for the audit committee's 19 questions. That creates concrete governance and documentation work that only accountants can own.",
+    "source_url": "https://governancebeat.cooley.com/sec-chief-accountant-addresses-ai-use-in-financial-reporting-and-internal-controls/",
+    "impact": 1,
+    "date": "2026-12-10"
+  },
+  {
+    "id": "actuary-databricks-genie-underwriting-actuarial-2026-12-10",
+    "match": [
+      "actuary"
+    ],
+    "headline": "Databricks launches Genie for Financial Services to tie AI agents to a firm's own data",
+    "so_what": "One of Genie's five December 10 Context Engines is Underwriting and Actuarial for insurers, answering questions from the firm's own data and definitions with traceable lineage, and Aon is already an early user with 20+ further Genie agents in its pipeline. Actuarial querying and standard analysis are being agent-assisted; actuaries who set definitions and validate outputs are the ones in demand.",
+    "source_url": "https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/",
+    "impact": -1,
+    "date": "2026-12-10",
+    "kind": "tool"
+  },
+  {
+    "id": "ai-engineer-forward-deployed-shortage-2026-12-11",
+    "match": [
+      "ai engineer"
+    ],
+    "headline": "Forward-deployed engineers are AI's hardest hire to fill, averaging over £100,000 in the UK",
+    "so_what": "TheAIWins' Dec 11 item, citing CNBC, says forward-deployed engineers who make AI agents work inside customer companies are in short supply: Indeed puts average UK pay just over £100,000 ($130,500) and Draup estimates London has 1,600 such workers against demand for 2,300. Deployment skill inside real companies, not model building alone, is the scarce AI-engineering skill.",
+    "source_url": "https://theaiwins.com/tag/software-development/",
+    "impact": 2,
+    "date": "2026-12-11"
+  },
+  {
+    "id": "ai-security-vite-ai-token-implant-2026-12-12",
+    "match": [
+      "ai security"
+    ],
+    "headline": "Attackers exploit critical Vite flaw to steal AI coding tool credentials",
+    "so_what": "Crypto Briefing reports a campaign that began Dec 12, 2026 exploiting Vite flaw CVE-2026-140097 (CVSS 9.1) to plant an implant harvesting tokens for Claude, Codex, Antigravity and Gemini CLI; CISA added the flaw to KEV on Dec 11 with a Dec 14 federal patch deadline. AI agent tokens are now a named target class, not a side effect of credential theft.",
+    "source_url": "https://cryptobriefing.com/attackers-exploit-vite-flaw-ai-coding-tools/",
+    "impact": -2,
+    "date": "2026-12-12"
+  },
+  {
+    "id": "architect-chaos-buys-finch-2026-12-13",
+    "match": [
+      "architect"
+    ],
+    "headline": "Chaos buys Finch, the AI floor-plan tool for early design",
+    "so_what": "Chaos (maker of Enscape) acquired ArchFinch AB, reported December 13. Finch's AI agent Archie turns a client brief and a firm's own plan library into massing and floor-plan options checked in real time against room data, unit mix and pro forma targets, handling door placement and compliance checks. Early-stage layout work — a core architect task — is being automated inside a major platform.",
+    "source_url": "https://architosh.com/2026/12/chaos-buys-finch-enters-aec-agentic-ai-design-tool-market/",
+    "impact": -2,
+    "date": "2026-12-13"
+  },
+  {
+    "id": "auditor-internal-audit-ai-costs-optro-2026-12-10",
+    "match": [
+      "auditor"
+    ],
+    "headline": "Internal Auditors Use More AI, but Few Report Lower Costs",
+    "so_what": "Ledger Lowdown's December 10 write-up of Optro's survey: routine AI use among internal auditors rose to 41% from 25%, 42% report less manual work, but only 12% report lower audit delivery costs, and half expect fewer transactional roles and 21% fewer entry-level jobs. Auditors who cannot show measured value from AI in testing and sampling are exposed, while drafting-only use is already commoditized.",
+    "source_url": "https://ledgerlowdown.com/p/internal-audit-ai-cost-savings-optro",
+    "impact": -1,
+    "date": "2026-12-10"
+  },
+  {
+    "id": "bookkeeper-zeni-ai-accountant-2026-12-09",
+    "match": [
+      "bookkeeper",
+      "bookkeeping",
+      "accountant",
+      "accounting"
+    ],
+    "headline": "Zeni Brings the AI Platform Behind Its 1,000-Client Accounting Practice to Other Firms",
+    "so_what": "Zeni launched Zeni for Accounting Firms on December 9: its AI Accountant connects to QuickBooks Online or NetSuite and runs the month-end close, handling 92.9% of transaction categorization and 93.4% of bank and card reconciliation on its own, handing uncertain items to a person. That is direct automation of the core bookkeeping workload, with the human role shrinking to exception review and final sign-off.",
+    "source_url": "https://www.morningstar.com/news/accesswire/1550628msn/zeni-brings-the-ai-platform-behind-its-1000-client-accounting-practice-to-other-firms",
+    "impact": -2,
+    "date": "2026-12-09",
+    "kind": "tool"
+  },
+  {
+    "id": "radar-2026-12-07-bookkeeper-172g02t",
+    "match": [
+      "bookkeeper",
+      "bookkeeping",
+      "accountant",
+      "accounting"
+    ],
+    "headline": "Digits — первые ledger-harnessed агенты для SMB-бухгалтерии внутри Agentic General Ledger",
+    "so_what": "агенты «digits» живут внутри самого леджера (системы учёта), а не чатом поверх него: сами начинают сверку при поступлении выписки, проводят payroll, готовят accruals, ведут month-end close, cleanups и клиентские проекты; бухгалтер фирмы одобряет и подписывает. Контекст — семантический граф (транзакции ↔ вендоры, клиенты, документы, прошлые решения фирмы); каждое действие агента пишется в тот же аудит-лог, периоды-«замки» соблюдаются. Доступ — всем Digits Certified Firm partners с 07.12.2026. Цифры компании (не независимый аудит): в партнёрском тестировании за 2 месяца бухгалтеры проверили 1 20",
+    "source_url": "",
+    "impact": -1,
+    "date": "2026-12-07"
+  },
+  {
+    "id": "radar-2026-12-07-bookkeeper-1qxs8yz",
+    "match": [
+      "bookkeeper",
+      "bookkeeping",
+      "accountant",
+      "accounting"
+    ],
+    "headline": "DataSnipper — Alwin расширен до 130+ готовых агентов на весь цикл аудита и advisory",
+    "so_what": "Alwin теперь поставляется с 130+ предсобранными агентами под конкретные процедуры: revenue cut-off testing, accounts payable matching, payroll, SOX controls; агенты встроены в Financial Statement Suite (первичные проверки и поиск исключений в общей review-среде), платформа выходит в advisory (due diligence, разбор контрактов). Пользователи уже опубликовали 10 000+ собственных агентов; в октябре 2026 агенты сгенерировали 2,4 млн «Snips» (находка → ссылка на первоисточник); за 2026 — 758 000+ запусков FSS (цифры компании). Интеграции с Inflo и Caseware: агенты забирают данные и возвращают готовы",
+    "source_url": "",
+    "impact": 0,
+    "date": "2026-12-07"
+  },
+  {
+    "id": "radar-2026-12-08-bookkeeper-7eckou",
+    "match": [
+      "bookkeeper",
+      "bookkeeping",
+      "accountant",
+      "accounting"
+    ],
+    "headline": "Anthropic + Intuit — Claude получил запись в главную книгу QuickBooks: первый AI-партнёр с доступом к general ledger",
+    "so_what": "два плагина: QuickBooks in Claude для малого бизнеса (все планы Claude в США) и Intuit Accountant Suite (бета) для фирм. Новое против прежних коннекторов: read + write доступ к general ledger — категоризация транзакций, работа с backlog bank feed, matching платежей к инвойсам и счетам, сверка с банковскими выписками, напоминания по просроченным инвойсам, проверка cash на payroll. Каждое изменение — только после одобрения пользователя, с traceable ID к разговору. По Anthropic/Intuit: с октябрьской беты — 85 000+ бизнесов, 80% repeat users, 120 000+ reconciliations (цифры компаний, не аудит). Эт",
+    "source_url": "",
+    "impact": -1,
+    "date": "2026-12-08"
+  },
+  {
+    "id": "radar-2026-12-10-bookkeeper-t9nkkj",
+    "match": [
+      "bookkeeper",
+      "bookkeeping",
+      "accountant",
+      "accounting"
+    ],
+    "headline": "Xero — живые финансовые данные малого бизнеса теперь в Muse, ChatGPT for Accounting и Claude for Small Business",
+    "so_what": "с 10.12 живые данные Xero доступны в Muse from Meta (вопросы обычными словами: что просрочено, сколько заработали за месяц, сколько cash on hand; проактивные уведомления о сдвигах cash и несверенных транзакциях). Плагин Xero в ChatGPT / ChatGPT for Accounting — live: month-end close reviews, client portfolio review, подготовка квартальных встреч. Claude for Small Business — воркфлоу: business pulse, overdue invoice chasing, cash flow snapshot, AP preparation, month-end preparation, recurring reports. По Xero, review и финальное суждение остаются за бухгалтером и владельцем. Это отдельный вендо",
+    "source_url": "",
+    "impact": 0,
+    "date": "2026-12-10"
+  },
+  {
+    "id": "bureaucrat-germany-automated-decisions-2026-12-10",
+    "match": [
+      "bureaucrat"
+    ],
+    "headline": "Germany plans to allow fully automated official decisions in mass procedures",
+    "so_what": "On December 10 Germany's cabinet approved an Administrative Procedure Act reform letting authorities issue favourable decisions in similar mass procedures fully automatically, including by AI, with no human involvement, and counting a complete application as approved after three months of silence. The government expects about €379 million a year in administration savings — routine casework by officials is directly in scope.",
+    "source_url": "https://ai-today.com/news/9486b582-94ce-4286-90fb-12d49165f667?lang=en",
+    "impact": -3,
+    "date": "2026-12-10"
+  },
+  {
+    "id": "cloud-engineer-eu-dma-aws-azure-gatekeepers-2026-12-08",
+    "match": [
+      "cloud engineer"
+    ],
+    "headline": "EU designates AWS and Azure as the first DMA cloud gatekeepers",
+    "so_what": "CTO.lu's Dec 14 weekly signal reports the European Commission designated Amazon (AWS) and Microsoft (Azure) on Dec 8, finding proprietary features make switching hard, with six months to comply with DMA obligations. Expect interoperability and switching changes from the two largest clouds by mid-2027, which is direct planning work for cloud engineers.",
+    "source_url": "https://cto.lu/signals/2026-12-14-nemesiis-hashicorp-terraform-breach-dma-cloud-gatekeepers/",
+    "impact": 1,
+    "date": "2026-12-08"
+  },
+  {
+    "id": "cloud-security-hcp-terraform-breach-2026-12-09",
+    "match": [
+      "cloud security"
+    ],
+    "headline": "HashiCorp suspended HCP Terraform on Dec 9 after unauthorized access; a subset of customers were impacted",
+    "so_what": "The DEV write-up of bulletin HCSEC-2026-64 says HashiCorp suspended HCP Terraform on Dec 9, 2026 after unauthorized access, and its Dec 11 update said a small subset of customers were impacted and notified, with the service still offline. HCP Terraform holds cloud credentials and state, so a hosted IaC breach is a cloud-keys breach.",
+    "source_url": "https://dev.to/dipak_suryawanshi_d17/hcp-terraform-breach-hcsec-2026-64-what-happened-and-what-terraform-users-should-do-37bd",
+    "impact": -2,
+    "date": "2026-12-09"
+  },
+  {
+    "id": "cloud-security-engineer-hcp-terraform-breach-2026-12-11",
+    "match": [
+      "cloud security engineer"
+    ],
+    "headline": "HashiCorp's Dec 11 update: HCP Terraform still suspended, impacted customers notified",
+    "so_what": "The same HCSEC-2026-64 write-up records HashiCorp's Dec 11, 18:25 UTC update: a small subset of HCP Terraform customers were impacted and notified directly and the service remained suspended with no restoration date, days after hijacked GitHub bot accounts leaked CI secrets. Cloud security engineers now own lock-file pinning, paused automated upgrades and log hunts for the published IOCs.",
+    "source_url": "https://dev.to/dipak_suryawanshi_d17/hcp-terraform-breach-hcsec-2026-64-what-happened-and-what-terraform-users-should-do-37bd",
+    "impact": -1,
+    "date": "2026-12-11"
+  },
+  {
+    "id": "computer-science-washington-data-science-standards-2026-12-11",
+    "match": [
+      "computer science"
+    ],
+    "headline": "Washington revises K-12 math and English standards to add data science and media literacy",
+    "so_what": "Solutions Review's week-of-Dec 11 roundup reports Washington State's first standards update since 2011 adds data science at all grade levels, with more emphasis on data analysis and quantitative reasoning, and schools must use the standards by 2027-28. The pipeline of computer-science-literate students widens, but teaching demand comes before graduate supply.",
+    "source_url": "https://solutionsreview.com/business-intelligence/analytics-and-data-science-news-for-the-week-of-december-11-updates-from-databricks-datacamp-dataiku-more/",
+    "impact": 1,
+    "date": "2026-12-11"
+  },
+  {
+    "id": "content-strategist-musqet-agent-readiness-2026-12-13",
+    "match": [
+      "content strategist"
+    ],
+    "headline": "Musqet launches Musqet Agent Readiness, a free check of how easily AI agents can read a business website",
+    "so_what": "Launched December 13, the tool scores a site across six layers — feeds, structured data and whether prices, stock and delivery details are machine-readable. The same week Optimove named 'Agent-Ready Content Strategist' ($125,000–$150,000) a hot 2027 role, so making content readable to shopping agents is becoming a paid specialty.",
+    "source_url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-14-2026/",
+    "impact": 2,
+    "date": "2026-12-13",
+    "kind": "tool"
+  },
+  {
+    "id": "cyber-security-nemesiis-2026-12-08",
+    "match": [
+      "cyber security"
+    ],
+    "headline": "NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys",
+    "so_what": "SecuritySenses' Sophos listing reports Sophos analysts investigating widespread exploitation of NemesIIS, a CVSS 9.8 flaw in IIS/ASP.NET Framework where one unauthenticated HTTP GET runs code on a server; the initial Sophos advisory was published Dec 8, 2026. Patching alone does not evict an attacker who already took machine keys.",
+    "source_url": "https://securitysenses.com/latest-posts-tag/1746",
+    "impact": -2,
+    "date": "2026-12-08"
+  },
+  {
+    "id": "cybersecurity-fortimanager-exploited-2026-12-10",
+    "match": [
+      "cybersecurity"
+    ],
+    "headline": "FortiManager firewall management console under attack via critical unauthenticated flaw",
+    "so_what": "Cyberiggs' Dec 10 briefing reports CVE-2026-147577, a CVSS 9.6 authentication bypass in FortiManager/FortiAnalyzer, is being exploited; whoever takes the console controls every FortiGate firewall in the organisation, and CISA added it to KEV on Dec 10. Fix is upgrade to 8.0.3 or 7.6.9 and check for /tmp/a_auth_keys.bak.",
+    "source_url": "https://cyberiggs.com/cyber/day/2026-12-10/",
+    "impact": -2,
+    "date": "2026-12-10"
+  },
+  {
+    "id": "data-analyst-dash-agent-analysis-2026-12-11",
+    "match": [
+      "data analyst"
+    ],
+    "headline": "Modern Data Company introduces Dash for recurring agent-run analysis on DataOS",
+    "so_what": "Solutions Review's week-of-Dec 11 roundup reports Dash lets business users define an analysis once — objective, metrics, scope, output — and agents then run it repeatedly on demand or on a schedule, producing summaries, KPI tables, charts and recommended actions. Recurring reporting, a core analyst task, is being productised as an agent feature.",
+    "source_url": "https://solutionsreview.com/business-intelligence/analytics-and-data-science-news-for-the-week-of-december-11-updates-from-databricks-datacamp-dataiku-more/",
+    "impact": -2,
+    "date": "2026-12-11"
+  },
+  {
+    "id": "data-analyst-sql-still-first-2026-12-14",
+    "match": [
+      "data analyst"
+    ],
+    "headline": "December analysis of 1,466 data analyst postings: 71.8% name SQL, 25.4% ask for AI skills",
+    "so_what": "A LinkedIn analysis published Dec 14, 2026 of 1,466 open data analyst positions found SQL in 71.8% of postings with requirements text, ahead of Python (46.8%), Tableau (30.9%) and Power BI (26.7%), while 25.4% explicitly asked for AI skills. AI is entering the job, but employers still hire on fundamentals and on analysts who can catch AI errors.",
+    "source_url": "https://www.linkedin.com/pulse/ai-entering-data-analyst-jobs-guess-what-employers-still-shields-yxfxe",
+    "impact": 1,
+    "date": "2026-12-14"
+  },
+  {
+    "id": "data-engineer-junior-squeeze-2026-12-09",
+    "match": [
+      "data engineer"
+    ],
+    "headline": "Q4 2026 hiring benchmark: junior data engineer openings are just 2.32% of 2,890 roles",
+    "so_what": "Vector87's report, published Dec 9 and tracking 33,138 active requisitions from corporate ATS systems, finds junior/entry roles are only 6.48% overall and just 2.32% for data engineers, with mid-level at 58.82% and senior+ at 38.86%. Entry-level data engineering hiring is nearly closed; experience and agentic-AI skills are what postings reward.",
+    "source_url": "https://vector87.com/reports/q4-2026/",
+    "impact": -2,
+    "date": "2026-12-09"
+  },
+  {
+    "id": "digital-marketer-optimove-hot-jobs-2026-12-13",
+    "match": [
+      "digital marketer"
+    ],
+    "headline": "Optimove & Leadership Capital Group name the 15 hot marketing jobs for 2027 as AI makes content nearly free",
+    "so_what": "The December 13 report says AI is driving the cost of producing campaigns, copy and creative toward zero, and the scarce skill is now judgment: deciding what to send, directing AI agents and proving results. Marketers who only produce content lose value; those who orchestrate agents and prove incrementality gain it.",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/13/3420381/0/en/optimove-leadership-capital-group-name-the-15-hot-marketing-jobs-for-2027-as-ai-makes-content-nearly-free.html",
+    "impact": -1,
+    "date": "2026-12-13"
+  },
+  {
+    "id": "doctor-radar-rare-disease-2026-12-09",
+    "match": [
+      "doctor"
+    ],
+    "headline": "An open model raised doctors' rare-disease accuracy from 28% to 49% in a randomised trial - and more than doubled the share of wrong answers they were confident in",
+    "so_what": "Nature Medicine published on 9 December 2026 a randomised trial of RaDaR, an open 32B model: physicians with it reached 49.4% rare-disease accuracy vs 28.0% with search, but 65.9% of their wrong diagnoses were held with high confidence vs 27.1% without it. Doctors who can use such tools with calibration checks gain; uncritical use is a new risk.",
+    "source_url": "https://www.agiwatch.ai/explainers/can-ai-diagnose-rare-diseases-better-than-a-doctor",
+    "impact": -1,
+    "date": "2026-12-09"
+  },
+  {
+    "id": "doctor-stop-medical-deepfakes-2026-12-10",
+    "match": [
+      "doctor"
+    ],
+    "headline": "Stop Medical Deepfakes Act: US House bill targets AI replicas of real doctors",
+    "so_what": "A bill introduced in the US House on 10 December 2026, H.R. 11337, would bar AI replicas of a real physician's face or voice in health ads or advice without written consent, with FTC enforcement. It is only introduced, not law, but the AMA endorses protecting physicians' identities.",
+    "source_url": "https://uncanny.news/stories/stop-medical-deepfakes-act-house-bill/",
+    "impact": 1,
+    "date": "2026-12-10"
+  },
+  {
+    "id": "electrical-engineer-eu-grids-deal-2026-12-09",
+    "match": [
+      "electrical engineer"
+    ],
+    "headline": "EU agrees new grid rules in European Grids Package provisional deal",
+    "so_what": "Reported 9 December, the European Parliament and Council reached a provisional agreement on the revised TEN-E Regulation, completing negotiations on the European Grids Package, with better planning and cost-sharing for cross-border electricity projects and transmission operators allocating 30% of congestion revenues to bottleneck-reducing cross-border projects by 2032. That expands the pipeline of grid, interconnector and offshore-network design work for electrical engineers.",
+    "source_url": "https://electricalroles.co.uk/blog/uk-europe-electrical-news-ev-charging-dogger-bank-eu-grids-december-2026",
+    "impact": 2,
+    "date": "2026-12-09"
+  },
+  {
+    "id": "electrician-datacentre-premium-142-2026-12-12",
+    "match": [
+      "electrician"
+    ],
+    "headline": "SemiAnalysis puts the datacentre electrician premium at 142%",
+    "so_what": "A SemiAnalysis report out 12 December says datacentre sites already pay electricians 142% over the state median, about $216,000 a year in Ohio on 55-hour weeks, and filling every seat by late 2028 would take a 160% premium. It expects datacentres to want about 160,000 electricians in November 2028, with local shortages such as Virginia needing 14,000 against 7,700 deployable locally.",
+    "source_url": "https://news.sulat.com/2026/12/12/datacentre-electricians/",
+    "impact": 2,
+    "date": "2026-12-12"
+  },
+  {
+    "id": "electrician-washington-2026-nec-2026-12-08",
+    "match": [
+      "electrician"
+    ],
+    "headline": "Washington Switches to the 2026 NEC on December 31",
+    "so_what": "Washington L&I's final rule makes the 2026 NEC replace the 2023 edition statewide on December 31, 2026, with amendments to chapter 296-46B WAC. Electricians working in Washington need to confirm which edition applies to permits pulled before the switch.",
+    "source_url": "https://www.certifyiq.com/blog/electrician/washington-2026-nec-december-31/",
+    "impact": -1,
+    "date": "2026-12-08"
+  },
+  {
+    "id": "finance-zeni-ai-cfo-2026-12-09",
+    "match": [
+      "finance"
+    ],
+    "headline": "Zeni Brings the AI Platform Behind Its 1,000-Client Accounting Practice to Other Firms",
+    "so_what": "Alongside the AI Accountant, Zeni's December 9 launch includes an AI CFO that sends the month-end report and builds forecasts and what-if scenarios against a daily-updated dashboard, answering questions on expenses, payables, receivables and cash. Routine finance reporting and first-pass forecasting are being productized; finance staff value shifts to reviewing scenarios and advising clients.",
+    "source_url": "https://www.morningstar.com/news/accesswire/1550628msn/zeni-brings-the-ai-platform-behind-its-1000-client-accounting-practice-to-other-firms",
+    "impact": -1,
+    "date": "2026-12-09",
+    "kind": "tool"
+  },
+  {
+    "id": "finance-analyst-databricks-genie-treasury-2026-12-10",
+    "match": [
+      "finance analyst"
+    ],
+    "headline": "Databricks launches Genie for Financial Services to tie AI agents to a firm's own data",
+    "so_what": "Databricks launched Genie for Financial Services on December 10 with five read-only Context Engines, including Finance and Treasury covering net interest margin, liquidity, capital headroom and budget-vs-actual differences, using each firm's own metric definitions with full data lineage. Analysts who only pull and format these metrics compete with the agent; those who own the definitions and validate answers gain leverage.",
+    "source_url": "https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/",
+    "impact": -1,
+    "date": "2026-12-10",
+    "kind": "tool"
+  },
+  {
+    "id": "financial-analyst-databricks-genie-investment-research-2026-12-10",
+    "match": [
+      "financial analyst"
+    ],
+    "headline": "Databricks launches Genie for Financial Services to tie AI agents to a firm's own data",
+    "so_what": "The same December 10 Genie launch includes an Investment Research engine for portfolio managers, fed by licensed data from FactSet, LSEG, Moody's, MSCI, Nasdaq and S&P Global Market Intelligence, with benchmark questions to test answers before use. Routine research lookup against these standard datasets is being packaged; analyst value moves to judgment, thesis-building and checking agent answers.",
+    "source_url": "https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/",
+    "impact": -1,
+    "date": "2026-12-10",
+    "kind": "tool"
+  },
+  {
+    "id": "financial-data-analyst-databricks-genie-2026-12-10",
+    "match": [
+      "financial data analyst"
+    ],
+    "headline": "Databricks launches Genie for Financial Services to tie AI agents to a firm's own data",
+    "so_what": "Genie's December 10 launch is built on mapping packaged metric definitions onto a firm's own tables via a Genie Code installation skill, routing low-confidence matches to experts for validation, with metric views then living in Unity Catalog under the firm's control. The scarce skill is exactly this: owning canonical financial definitions, lineage and validation, not hand-writing every query.",
+    "source_url": "https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/",
+    "impact": 1,
+    "date": "2026-12-10",
+    "kind": "tool"
+  },
+  {
+    "id": "firefighter-clinton-township-stations-budget-2026-12-10",
+    "match": [
+      "firefighter"
+    ],
+    "headline": "Clinton Township, MI, Shuts Down Two Stations Due to Budget",
+    "so_what": "Published Dec. 10, Clinton Township took a rescue company and a truck company out of service for 24 hours after its board voted 3-3 and failed to add $350,000 to the fire overtime budget, even though the money is in the overall budget. The union warns companies and possibly stations could close daily, after the department operated five short due to retirements and a decline in qualified applicants before hiring eight firefighters in October.",
+    "source_url": "https://www.firehouse.com/careers-education/news/55424307/clinton-township-mi-shuts-down-two-stations-due-to-budget",
+    "impact": -2,
+    "date": "2026-12-10"
+  },
+  {
+    "id": "fitness-trainer-and-gym-owner-myzone-strength-2026-12-08",
+    "match": [
+      "fitness trainer and gym owner"
+    ],
+    "headline": "Myzone expands beyond cardio with new Strength Tracking launched December 8",
+    "so_what": "After 15+ years of heart-rate cardio tracking, Myzone added strength tracking, badges for two weekly strength workouts and a combined Training Mix view, live globally with no new club hardware. The same briefing notes unlimited membership prices rose only 2.9% against 5.6% inflation while sales grew 8.4% — owners are underpricing their core recurring product.",
+    "source_url": "https://www.fmconsulting.net/the-gym-business-briefing-wednesday-december-9-2026/",
+    "impact": 1,
+    "date": "2026-12-08",
+    "kind": "tool"
+  },
+  {
+    "id": "graphic-designer-midjourney-v9-2026-12-09",
+    "match": [
+      "graphic designer",
+      "designer",
+      "design"
+    ],
+    "headline": "Midjourney V9 is now the default, with a live preview that renders as you type",
+    "so_what": "Midjourney moved everyone to V9 on December 9, adding a thinking mode, an updated edit model, a 4K upscaler and one-direction tiling. Image generation — a core production task for graphic designers — just got faster and higher-resolution by default, so clients will expect more variants in less time.",
+    "source_url": "https://theonly.bemosu.com/",
+    "impact": -2,
+    "date": "2026-12-09",
+    "kind": "tool"
+  },
+  {
+    "id": "radar-2026-12-08-graphic-designer-drx7x0",
+    "match": [
+      "graphic designer",
+      "designer",
+      "design"
+    ],
+    "headline": "Google — Nano Banana 3: слои, прозрачный фон и редактируемый SVG — прямой заход в профессиональный монтаж изображений",
+    "so_what": "модель выделяет и изолирует любой объект (тап/промпт) и редактирует только его; раскладывает плоское изображение на слои (фон, объекты, текст) с дорисовкой скрытого; прозрачные PNG; экспорт layered SVG с живым редактируемым текстом через API/Flow; реколор по hex, смена шрифта текста без перерисовки сцены; native 1K/2K, upscale до 8K; цена 1K — около $0,034, как у прошлого поколения. Каналы: Gemini app, Search, Google Pics, API.",
+    "source_url": "",
+    "impact": -1,
+    "date": "2026-12-08",
+    "kind": "tool"
+  },
+  {
+    "id": "radar-2026-12-09-graphic-designer-1otqga",
+    "match": [
+      "graphic designer",
+      "designer",
+      "design"
+    ],
+    "headline": "Spotify — минус ~400 человек (5% штата) сегодня, ещё ~250 ролей под вопросом на 2027",
+    "so_what": "~400 увольнений (~5%) в рамках реорганизации «simplifying how we work»; затронуты все части компании — Global Units, Experience, Platform, Personalization, Markets, Subscriptions, Advertising. Дополнительно предложены изменения, которые могут затронуть ещё ~250 ролей в 2027 (subject to works council consultation). Офис в Нидерландах закрывается, engineering footprint в Германии сокращается, хабы — Stockholm, London, São Paulo, New York, Singapore, Los Angeles. Уходящим — зарплата до конца 2026 + severance в среднем 7 месяцев. AI как причину компания прямо НЕ называет; контекст по Reuters — инд",
+    "source_url": "",
+    "impact": 0,
+    "date": "2026-12-09"
+  },
+  {
+    "id": "hvac-technician-r410a-vrf-deadline-2026-12-12",
+    "match": [
+      "hvac technician"
+    ],
+    "headline": "R-410A VRF Installation Window Closes Dec. 31: What Contractors Need to Do This Month",
+    "so_what": "New R-410A VRF systems may be installed only before Jan. 1, 2027, and only with components manufactured or imported before Jan. 1, 2026, under EPA's Technology Transitions rule at 40 CFR 84.54(c)(2). Jobs that miss the date or lack component documentation must switch to a lower-GWP system such as R-32, though existing R-410A equipment can still be serviced.",
+    "source_url": "https://servicemag.org/news/r410a-vrf-installation-deadline-dec-31",
+    "impact": -1,
+    "date": "2026-12-12"
+  },
+  {
+    "id": "hvac-technician-epa-608-exam-bank-2026-12-09",
+    "match": [
+      "hvac technician"
+    ],
+    "headline": "EPA 608 exam question bank changes take effect Jan. 1, 2027",
+    "so_what": "RETA-RSES said Dec. 7, reported Dec. 9, that EPA's revised Section 608 question bank drops dated questions and adds A2L and A3 refrigerant content, with exams given exclusively from the new bank from Jan. 1, 2027 and old-bank grading ending Dec. 30. Existing certifications remain valid and do not expire, so the burden falls on new hires, apprentices and techs adding types.",
+    "source_url": "https://hvacbulletin.com/news/epa-608-exam-question-bank-2027/",
+    "impact": -1,
+    "date": "2026-12-09"
+  },
+  {
+    "id": "lawyer-gc-report-ai-problems-2026-12-08",
+    "match": [
+      "lawyer"
+    ],
+    "headline": "Nine in ten general counsel use AI, and more than half have seen it cause problems",
+    "so_what": "FTI Consulting and Relativity's eighth General Counsel Report (December 8, 227 GCs surveyed) finds 91% use AI for at least one legal function, 68% say it improved quality, but 54% have seen negative outcomes and 34% rank undetected hallucinations a top concern. The lawyer's value is shifting from drafting to verified, accountable checking of AI output.",
+    "source_url": "https://insights.flank.ai/briefings/legal-ai-weekly-december-11-2026.html",
+    "impact": -1,
+    "date": "2026-12-08"
+  },
+  {
+    "id": "management-scientist-llm-or-pipeline-2026-12-09",
+    "match": [
+      "management scientist"
+    ],
+    "headline": "Human-in-the-loop LLM pipeline for formulating operations research problems published on arXiv",
+    "so_what": "The December 9 paper shows LLMs can automate part of formulating OR problems, but a plausible, executable model does not guarantee it matches the real problem. Its five-stage hybrid pipeline treats expert time as the quantity to minimise at a set accuracy, handing control to the expert only where domain judgment is decisive — routine model formulation is automatable, problem-framing judgment is not.",
+    "source_url": "https://arxiv.org/abs/2612.14832",
+    "impact": -1,
+    "date": "2026-12-09"
+  },
+  {
+    "id": "mri-technologist-imagingworks-program-2026-12-14",
+    "match": [
+      "mri technologist"
+    ],
+    "headline": "RadNet and JVS SoCal Celebrate Successful Completion of the Second Year of ImagingWorks Medical Imaging Training Program",
+    "so_what": "The Dec. 14 RadNet/JVS announcement notes ImagingWorks expanded to an 18-month MRI Technologist program, now ARMRIT-accredited, with an inaugural cohort of 18 and an East Coast launch planned for 2027. Participants also train in MRI safety, reflecting shortage-driven demand for MRI technologists.",
+    "source_url": "https://www.morningstar.com/news/globe-newswire/9894793/radnet-and-jvs-socal-celebrate-successful-completion-of-the-second-year-of-imagingworks-medical-imaging-training-program",
+    "impact": 2,
+    "date": "2026-12-14"
+  },
+  {
+    "id": "nurse-kaiser-ai-strike-2026-12-11",
+    "match": [
+      "nurse"
+    ],
+    "headline": "Kaiser Permanente nurses give notice they plan to hold two-day strike over unsafe A.I.",
+    "so_what": "The same Kaiser dispute affects nurses generally: 25,000 registered nurses and nurse practitioners at 22 facilities are seeking contract protection against unsafe AI instead of more spending on unproven tools over staffing. The outcome will set expectations for notice, override rights and liability in other systems.",
+    "source_url": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-give-notice-they-plan-to-hold-two-day-strike-over-unsafe-ai",
+    "impact": -1,
+    "date": "2026-12-11"
+  },
+  {
+    "id": "nurse-practitioner-kaiser-ai-strike-2026-12-11",
+    "match": [
+      "nurse practitioner"
+    ],
+    "headline": "Kaiser Permanente nurses give notice they plan to hold two-day strike over unsafe A.I.",
+    "so_what": "CNA represents 25,000 registered nurses and nurse practitioners at the 22 Kaiser facilities in this dispute, so nurse practitioners are directly covered by the demanded AI protections. The fight is over data protection and limiting worker liability when AI is unsafe or untested.",
+    "source_url": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-give-notice-they-plan-to-hold-two-day-strike-over-unsafe-ai",
+    "impact": -1,
+    "date": "2026-12-11"
+  },
+  {
+    "id": "pediatric-dentist-sdf-nih-highlight-2026-12-09",
+    "match": [
+      "pediatric dentist"
+    ],
+    "headline": "Iowa researchers featured in NIH's 2026 research highlights",
+    "so_what": "NIH's 2026 highlights featured a trial in 830 children aged 1 to 6 with severe early childhood decay: silver diamine fluoride stopped decay at more than twice the placebo rate, with over half of treated cavities showing no further decay vs about 20% on placebo. SDF is inexpensive and easy to apply, favouring pediatric dentists who offer this less invasive option.",
+    "source_url": "https://dentistry.uiowa.edu/news/2026/12/iowa-researchers-featured-nihs-2026-research-highlights",
+    "impact": 1,
+    "date": "2026-12-09"
+  },
+  {
+    "id": "penetration-tester-hiring-demand-2026-12-12",
+    "match": [
+      "penetration tester"
+    ],
+    "headline": "Companies are hiring penetration testers and red teamers as attack wave intensifies",
+    "so_what": "CNBC's Dec 12, 2026 report says companies are hiring penetration testers and red teamers to simulate cyberattacks and expose weaknesses before exploitation, and Terra Security reported deals closing in days instead of a year, with about 20% of recent prospects wanting to onboard before end of 2026. Offensive-testing demand is accelerating with the AI attack wave.",
+    "source_url": "https://newsfilter.io/articles/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire-2952fb174df45043b7eb9541a306ad4a",
+    "impact": 2,
+    "date": "2026-12-12"
+  },
+  {
+    "id": "pentester-verdict-llm-agent-2026-12-10",
+    "match": [
+      "pentester"
+    ],
+    "headline": "Sophos demos VERDICT, an LLM-driven autonomous pentesting agent, at Black Hat Europe on Dec 10",
+    "so_what": "SecuritySenses' Sophos listing says Sophos Penetration Testing Team Lead Kojiro Enokida presented VERDICT (Verified Exploitation, Reconnaissance, and Diagnosis Intrusion Confirmation Testing), an LLM-driven pentesting agent for web apps and APIs, in a Black Hat Europe Arsenal session on Dec 10, 2026. A major vendor is productising autonomous execution of the pentester's core recon-and-exploit workflow.",
+    "source_url": "https://securitysenses.com/latest-posts-tag/1746",
+    "impact": -2,
+    "date": "2026-12-10"
+  },
+  {
+    "id": "pharmacist-ncpa-senate-pharmacy-reforms-2026-12-09",
+    "match": [
+      "pharmacist"
+    ],
+    "headline": "NCPA backs Senate funding package with pharmacy reforms",
+    "so_what": "On December 9, 2026 the National Community Pharmacists Association backed a Senate funding package with reforms to Medicaid pharmacy reimbursement, Tricare oversight and Medicare payments for some pharmacist services. If passed, paid pharmacist services and fairer reimbursement support community pharmacy roles.",
+    "source_url": "https://americanpharmacynews.com/stories",
+    "impact": 2,
+    "date": "2026-12-09"
+  },
+  {
+    "id": "plumber-uk-shortage-list-2026-12-11",
+    "match": [
+      "plumber"
+    ],
+    "headline": "UK keeps plumbers on shortage list as 32 occupations lose access",
+    "so_what": "In changes laid before Parliament on Dec. 10 and reported Dec. 11, the Home Office kept plumbers and heating and ventilating installers on the new Temporary Shortage List, eligible for Skilled Worker visas until 31 July 2028, while 32 other occupations lost access. The route now carries no salary or visa fee discounts and minimum salaries rise to almost £42,000.",
+    "source_url": "https://plumbingbrief.com/news/uk-temporary-shortage-list-plumbers/",
+    "impact": 1,
+    "date": "2026-12-11"
+  },
+  {
+    "id": "plumber-ahri-water-heater-shipments-2026-12-11",
+    "match": [
+      "plumber"
+    ],
+    "headline": "AHRI: commercial gas water heater shipments drop 21% in October",
+    "so_what": "AHRI reported Dec. 11 that U.S. commercial gas storage water heater shipments fell 21.0% in October to 5,748 units, commercial electric fell 12.0%, and residential gas and electric storage shipments also fell 3.7% and 0.7%. Softer shipment volumes signal weaker near-term water-heater installation demand for plumbers.",
+    "source_url": "https://plumbingbrief.com/news/ahri-october-2026-water-heater-shipments/",
+    "impact": -1,
+    "date": "2026-12-11"
+  },
+  {
+    "id": "product-designer-ux-postings-down-28-2026-12-11",
+    "match": [
+      "product designer"
+    ],
+    "headline": "UX designer postings down 28% as design hiring cools",
+    "so_what": "The same MobiusEngine Jobs analysis published Dec 11, 2026 reports postings for UX designers down 28% while product manager postings rose 29%, advising designers to lean on portfolios showing business impact, not just screens. Designers who can talk strategy are the ones the shrinking market still rewards.",
+    "source_url": "https://medium.com/@mobiusengine_jobs/ux-designer-jobs-down-28-product-manager-jobs-up-29-3828fdd82d7d",
+    "impact": -2,
+    "date": "2026-12-11"
+  },
+  {
+    "id": "product-manager-postings-up-29-2026-12-11",
+    "match": [
+      "product manager"
+    ],
+    "headline": "Product manager postings up 29% while UX designer postings fall 28%",
+    "so_what": "MobiusEngine Jobs' analysis published Dec 11, 2026 says product manager postings rose 29% while UX designer postings fell 28%, with companies putting more weight on roles that own prioritisation, outcomes and revenue. PM demand is growing even as adjacent design hiring cools. This is separate from the already-covered Spotify layoffs item.",
+    "source_url": "https://medium.com/@mobiusengine_jobs/ux-designer-jobs-down-28-product-manager-jobs-up-29-3828fdd82d7d",
+    "impact": 2,
+    "date": "2026-12-11"
+  },
+  {
+    "id": "radar-2026-12-09-product-manager-1otqga",
+    "match": [
+      "product manager"
+    ],
+    "headline": "Spotify — минус ~400 человек (5% штата) сегодня, ещё ~250 ролей под вопросом на 2027",
+    "so_what": "~400 увольнений (~5%) в рамках реорганизации «simplifying how we work»; затронуты все части компании — Global Units, Experience, Platform, Personalization, Markets, Subscriptions, Advertising. Дополнительно предложены изменения, которые могут затронуть ещё ~250 ролей в 2027 (subject to works council consultation). Офис в Нидерландах закрывается, engineering footprint в Германии сокращается, хабы — Stockholm, London, São Paulo, New York, Singapore, Los Angeles. Уходящим — зарплата до конца 2026 + severance в среднем 7 месяцев. AI как причину компания прямо НЕ называет; контекст по Reuters — инд",
+    "source_url": "",
+    "impact": 0,
+    "date": "2026-12-09"
+  },
+  {
+    "id": "radiographer-imagingworks-shortage-2026-12-14",
+    "match": [
+      "radiographer"
+    ],
+    "headline": "RadNet and JVS SoCal Celebrate Successful Completion of the Second Year of ImagingWorks Medical Imaging Training Program",
+    "so_what": "RadNet and JVS SoCal reported Dec. 14 that ImagingWorks has graduated 240 students, 172 employed by RadNet with nearly 90% 12-month retention, to address imaging shortages. California data cited show fewer radiologic technologists per 100,000 than the rest of the US across X-ray, MRI and nuclear medicine.",
+    "source_url": "https://www.morningstar.com/news/globe-newswire/9894793/radnet-and-jvs-socal-celebrate-successful-completion-of-the-second-year-of-imagingworks-medical-imaging-training-program",
+    "impact": 2,
+    "date": "2026-12-14"
+  },
+  {
+    "id": "realtor-home-sales-fall-2026-12-09",
+    "match": [
+      "realtor",
+      "real estate agent",
+      "real estate"
+    ],
+    "headline": "Home sales fell again. Has the market reached its low point?",
+    "so_what": "NAR data released Dec. 9 puts November existing-home sales at a 3.49 million annualized rate, down 6.2% month over month and 14.7% year over year, the slowest pace since July 2010. Fewer transactions mean fewer commissions to split among agents, even as inventory rose 4.2% year over year to 5.2 months of supply.",
+    "source_url": "https://www.realestatenews.com/2026/12/09/home-sales-fell-again-has-the-market-reached-its-low-point",
+    "impact": -2,
+    "date": "2026-12-09"
+  },
+  {
+    "id": "realtor-chatgpt-for-real-estate-2026-12-10",
+    "match": [
+      "realtor",
+      "real estate agent",
+      "real estate"
+    ],
+    "headline": "ChatGPT for Real Estate launches with popular agent tools",
+    "so_what": "OpenAI launched ChatGPT for Real Estate with a Real Estate Agent plugin pre-loaded with Cloze, BoldTrail, Follow Up Boss, Lofty, Canva and DocuSign. It can write listing descriptions, draft lead follow-ups, track deal deadlines and virtually stage rooms inside ChatGPT, automating routine agent work.",
+    "source_url": "https://www.realestatenews.com/2026/12/10/chatgpt-for-real-estate-launches-with-popular-agent-tools",
+    "impact": -1,
+    "date": "2026-12-10",
+    "kind": "tool"
+  },
+  {
+    "id": "radar-2026-12-09-realtor-1i2uhd5",
+    "match": [
+      "realtor",
+      "real estate agent",
+      "real estate"
+    ],
+    "headline": "ФРС — ставка повышена до 4,00–4,25% при падающих payrolls; BLS CPI за ноябрь подтвердил липкую инфляцию",
+    "so_what": "FOMC единогласно (12–0) поднял ставку на 25 б.п. до 4,00–4,25% — второе повышение 2026 года; dot plot: медиана на конец 2027 — 4,6%, то есть ещё два повышения. Это при ноябрьских payrolls −6 000 (BLS, 04.12). CPI за ноябрь: −0,1% м/м (бензин −8,6%), +3,7% г/г; core +0,2% м/м, +2,9% г/г — инфляция заметно выше цели 2%. Initial jobless claims за неделю до 05.12: 193 000, +12 000 с 181 000 неделей раньше (минимум с 1969) — отскок, но уровень по-прежнему низкий.",
+    "source_url": "",
+    "impact": -1,
+    "date": "2026-12-09"
+  },
+  {
+    "id": "registered-dietitian-chartwells-council-2026-12-10",
+    "match": [
+      "registered dietitian"
+    ],
+    "headline": "Chartwells Higher Education Launches Campus Dietitian Advisory Council to Strengthen Student Nutrition Support",
+    "so_what": "Chartwells announced Dec. 10 a first Campus Dietitian Advisory Council connecting its registered dietitians across more than 320 campuses, with working groups on food allergy and celiac navigation, sports nutrition, disordered eating and wellness education. It formalises and expands RD roles in campus dining.",
+    "source_url": "https://www.morningstar.com/news/pr-newswire/20261210ny16687/chartwells-higher-education-launches-campus-dietitian-advisory-council-to-strengthen-student-nutrition-support",
+    "impact": 1,
+    "date": "2026-12-10"
+  },
+  {
+    "id": "registered-nurse-kaiser-ai-strike-2026-12-11",
+    "match": [
+      "registered nurse"
+    ],
+    "headline": "Kaiser Permanente nurses give notice they plan to hold two-day strike over unsafe A.I.",
+    "so_what": "Registered nurses at 22 Kaiser facilities gave strike notice for Dec. 21-22 over AI, demanding written contract language protecting nurses and patient data and limiting liability from untested tech. CNA says AI risks RN job security, clinical judgment and privacy.",
+    "source_url": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-give-notice-they-plan-to-hold-two-day-strike-over-unsafe-ai",
+    "impact": -1,
+    "date": "2026-12-11"
+  },
+  {
+    "id": "soc-analyst-ir-hiring-surge-2026-12-12",
+    "match": [
+      "soc analyst"
+    ],
+    "headline": "Cyberattack onslaught has security teams racing to hire; Sophos IR team added 12 roles in a week and a half",
+    "so_what": "CNBC, via NewsFilter on Dec 12, 2026, reports Sophos's incident-response lead worked 17 straight days, his 33-person team added 12 roles in the past week and a half with plans to reach 50 in six weeks, and some staff log 40 hours of overtime weekly amid AI-fueled attacks. Detection and response demand is outrunning analyst supply right now.",
+    "source_url": "https://newsfilter.io/articles/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire-2952fb174df45043b7eb9541a306ad4a",
+    "impact": 2,
+    "date": "2026-12-12"
+  },
+  {
+    "id": "software-developer-gpt63-astra-2026-12-11",
+    "match": [
+      "software developer"
+    ],
+    "headline": "OpenAI released GPT-6.3 Astra with a persistent mode for long Codex jobs",
+    "so_what": "EveryDev's Dec 12 digest reports GPT-6.3 Astra keeps a model on one long task in Codex and the Responses API, with OpenAI's own test running up to 24 hours per problem, and warns the model is more likely to continue past what the user asked. Long-running coding agents move more routine coding to machines while raising the review burden on developers.",
+    "source_url": "https://www.everydev.ai/p/news-ai-dev-news-dec-11-2026-gpt63-astra-and-the-rise-of-agent-teammates",
+    "impact": -2,
+    "date": "2026-12-11"
+  },
+  {
+    "id": "sonographer-asi02-single-operator-2026-12-14",
+    "match": [
+      "sonographer"
+    ],
+    "headline": "Agitated Solutions Completes Patient Enrollment in Phase 3 ENHANCE Clinical Trial of Novel Right Heart Contrast Agent",
+    "so_what": "Agitated Solutions announced Dec. 14 that enrollment is complete in the 224-patient ENHANCE trial of ASI-02 for cardiac bubble studies. Current studies need one sonographer to agitate and inject saline while a second captures images; ASI-02 can be given by a single sonographer, cutting the second person's role if approved.",
+    "source_url": "http://business.theeveningleader.com/theeveningleader/article/bizwire-2026-12-14-agitated-solutions-completes-patient-enrollment-in-phase-3-enhance-clinical-trial-of-novel-right-heart-contrast-agent",
+    "impact": -2,
+    "date": "2026-12-14"
+  },
+  {
+    "id": "supply-chain-analyst-record-imports-2026-12-09",
+    "match": [
+      "supply chain analyst"
+    ],
+    "headline": "Record technology imports widen the US trade gap; AI-assisted demand planning spreads",
+    "so_what": "Supply Chain Management Review's December 9 briefing reports October imports rose 5.8% to a record $451.6 billion on AI-infrastructure demand, FMCSA data gaps are obscuring true trucking capacity, and UNFI is expanding AI-assisted demand and procurement planning with suppliers. Analysts face messier source data and more AI planning tools to validate, not just spreadsheets to run.",
+    "source_url": "https://www.scmr.com/article/first-shift-record-imports-and-freight-constraints",
+    "impact": -1,
+    "date": "2026-12-09"
+  },
+  {
+    "id": "teacher-teacher-ai-study-gains-2026-12-11",
+    "match": [
+      "teacher"
+    ],
+    "headline": "First major US study: districts that bought AI tools for teachers saw test scores rise, at about $4 per student",
+    "so_what": "A University of Chicago Booth working paper summarized December 11 found districts purchasing teacher-facing AI (lesson plans, materials, differentiation) saw grades 3–8 achievement improve versus similar non-adopting districts, and teacher turnover fell about 1.6%. The effect came with training and district guidance bundled in, not from a login alone.",
+    "source_url": "https://i10x.ai/news/teacher-facing-ai-school-districts-student-achievement-4-dollars-per-student-study",
+    "impact": 1,
+    "date": "2026-12-11"
+  },
+  {
+    "id": "truck-driver-broker-transparency-proposal-2026-12-13",
+    "match": [
+      "truck driver"
+    ],
+    "headline": "FMCSA broker transparency proposal published in Federal Register on Dec. 10; comments due Feb. 8, 2027",
+    "so_what": "The Dec. 13 week-in-review reports FMCSA's revised supplemental proposal was published Dec. 10 (Docket FMCSA-2023-0257): brokers would keep transaction records electronically, provide them within five business days of a request, and record and disclose the carrier and power unit picking up and delivering a load. It still does not ban contract waivers of transparency rights, which OOIDA supports fixing and the broker group TIA wants withdrawn.",
+    "source_url": "https://silverstatedispatchllc.us/blog/us-trucking-news-week-in-review-dec-13-2026/",
+    "impact": 1,
+    "date": "2026-12-13"
   }
 ];
