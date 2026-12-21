@@ -1,0 +1,1418 @@
+{
+  "cycle_date": "2026-12-21",
+  "professions": [
+    {
+      "slug": "acca",
+      "items": []
+    },
+    {
+      "slug": "accountant",
+      "items": [
+        {
+          "id": "accountant-intapp-celeste-140-use-cases-2026-12-17",
+          "headline": "Intapp Celeste, the expert AI coworker for the business of the firm, now runs more than 140 use cases",
+          "so_what": "On 17 December Intapp said its governed AI coworker Celeste now offers 140+ ready-to-run use cases across accounting, consulting, investment banking, legal, private capital and real assets firms, each turning a firm workflow — intake, conflicts, billing reviews — into a playbook it can run start to finish on the firm's own data. For accountants this moves AI from chat into the firm's operating work, under ethical walls and approval steps. Firms that learn to supervise these playbooks keep the judgement work; firms that ignore them compete against automated intake and billing.",
+          "source_url": "https://markets.financialcontent.com/chroniclejournal/article/bizwire-2026-12-17-intapp-celeste-the-expert-ai-coworker-for-the-business-of-the-firm-now-runs-more-than-140-use-cases",
+          "impact": -1,
+          "date": "2026-12-17",
+          "kind": "tool",
+          "reason": "An AI coworker now runs whole firm workflows (intake, conflicts, billing) that accounting staff used to do by hand.",
+          "task": {
+            "title": "Pick one firm workflow (intake or billing review) and map which steps an AI coworker could run and which need your approval",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "actuary",
+      "items": [
+        {
+          "id": "actuary-swiss-re-cat-losses-below-100bn-2026-12-16",
+          "headline": "Insured Catastrophe Losses to Fall Below $100 Billion in 2026",
+          "so_what": "Swiss Re Institute's preliminary tally, reported 16 December, puts 2026 global insured nat-cat losses at about $90 billion, down from $112 billion in 2025 and below $100 billion for the first time in seven years, driven by an exceptionally quiet Atlantic hurricane season — while severe thunderstorms alone caused at least $53 billion. For pricing and reserving actuaries the signal is peril mix, not relief: convective storm frequency is now the dominant loss driver and Swiss Re warns the long-term rise has not reversed. Models weighted to hurricane years will misprice 2027 renewals.",
+          "source_url": "https://www.insurancejournal.com/news/international/2026/12/16/896123.htm",
+          "impact": 0,
+          "date": "2026-12-16",
+          "reason": "A below-trend cat year driven by thunderstorms, not hurricanes, changes pricing assumptions but does not itself cut or create actuarial jobs.",
+          "task": {
+            "title": "Check your cat pricing assumptions: re-weight severe convective storm vs hurricane in light of the $53bn vs $90bn 2026 split",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "actuary-iaa-aide-committee-2026-12-17",
+          "headline": "IAA Artificial Intelligence Task Force and Data Analytics Virtual Forum Conclude Their Work, Transitioning to the New AIDE Committee",
+          "so_what": "The International Actuarial Association's 17 December news brief says its AI Task Force and Data Analytics Virtual Forum have been formally disbanded and their work continues in a new standing AI, Data and Emerging Technologies (AIDE) Committee. AI and data work is moving from a temporary task force to permanent professional infrastructure for actuaries. The same brief invites proposals for commissioned research on financially sustainable natural catastrophe risk-sharing, with a deadline of 18 January 2027.",
+          "source_url": "https://actuaries.org/news-post/news-brief-december-17-2026/",
+          "impact": 1,
+          "date": "2026-12-17",
+          "reason": "The global actuarial body made AI/data a permanent committee, rewarding actuaries who build those skills.",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "ai-engineer",
+      "items": [
+        {
+          "id": "ai-engineer-gemini-helium-2026-12-18",
+          "headline": "Google launches Gemini Helium, matching Claude Opus 5.5 intelligence at roughly a third of the cost per task",
+          "so_what": "Google DeepMind released Gemini Helium on Friday 18 December 2026 at $1.50 input / $7.50 output per million tokens, tying Claude Opus 5.5 on the Artificial Analysis Intelligence Index v5.1 at about $3.80 per task versus $11.99. The trade-off is a higher hallucination rate (18% at extra-high effort versus 8% for its predecessor), so AI engineers gain a much cheaper default for agentic coding and tool loops but must add stricter grounding and verification checks.",
+          "source_url": "https://genailingo.com/newsletter/ai-news-this-week-december-14-18-2026/",
+          "impact": -2,
+          "date": "2026-12-18",
+          "kind": "tool",
+          "reason": "Frontier-level agentic capability at one-third cost automates more AI engineering build work and pressures rates.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Benchmark Gemini Helium against your current model on one agentic workflow, including hallucination checks"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ai-security",
+      "items": [
+        {
+          "id": "ai-security-gemini-titanium-2026-12-16",
+          "headline": "Google introduces Gemini Titanium, a frontier cyber model gated behind vetted Fairwind Beacon tier",
+          "so_what": "On 16 December 2026 Google introduced Gemini Titanium, a dedicated cybersecurity model available only to approved partners through the new, tightly vetted Fairwind Beacon tier for critical infrastructure operators, allied governments and authorised red-team providers. Five outside researchers given 48 hours with it reported more than 100 zero-days, showing frontier offensive capability is now deliberately access-controlled rather than public.",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "impact": 1,
+          "date": "2026-12-16",
+          "kind": "tool",
+          "reason": "Creates new high-trust AI security work (vetting, governance, authorised testing) for specialists who can qualify for gated access.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Review the Fairwind Beacon eligibility criteria and document whether your organisation could qualify"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "architect",
+      "items": [
+        {
+          "id": "architect-la-palisades-library-2026-12-18",
+          "headline": "LA Selects Architecture Firm to Develop New Design for Palisades Library",
+          "so_what": "Los Angeles announced December 18 a $2 million Board of Public Works contract with Frederick Fisher and Partners to design the replacement Palisades Branch Library (about 12,000 sq ft interior, LEED Gold, expedited like-for-like rebuild after the January 2025 fire destroyed the original and 6,800 other structures), with extensive community engagement.",
+          "source_url": "https://mynewsla.com/government/2026/12/18/la-selects-architecture-firm-to-develop-new-design-for-palisades-library/",
+          "impact": 1,
+          "date": "2026-12-18",
+          "reason": "A funded public design commission in a large fire-rebuild programme is concrete new demand for architects, though it is a single project award.",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "asset-management",
+      "items": [
+        {
+          "id": "asset-management-pgim-partners-group-multi-asset-fund-2026-12-15",
+          "headline": "PGIM and Partners Group launch private markets multi-asset fund",
+          "so_what": "On 15 December PGIM ($1.5 trillion AUM) and Partners Group launched the PGIM Partners Group Private Markets Multi-Asset Fund, an interval fund giving US investors diversified private equity, private credit, real estate and infrastructure exposure through one allocation decision, at least 80% in private markets. Packaged private-markets products like this are the growth channel in asset management and create work in portfolio construction, liquidity management and adviser distribution. Managers and analysts who understand private-market allocation gain; pure public-market-only skill sets narrow.",
+          "source_url": "https://www.sharewise.com/us/news_articles/PGIM_and_Partners_Group_launch_private_markets_multiasset_fund_Partners_Group_eqsen_20261215_1500",
+          "impact": 1,
+          "date": "2026-12-15",
+          "reason": "A major manager launched a new private-markets product, expanding demand for private-market allocation and liquidity skills.",
+          "task": {
+            "title": "Work through how an interval fund handles liquidity: read the fund's repurchase-offer structure and note it in your product notes",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "audiologist",
+      "items": [
+        {
+          "id": "audiologist-purehear2-otc-ai-2026-12-17",
+          "headline": "Flysound Introduces PureHear 2, the World's First OTC AI Hearing Aid With a 6nm Chip and Over 500 Billion Operations per Second",
+          "so_what": "A next-generation over-the-counter AI hearing aid with on-device VocPure 2.0, AI-adaptive listening modes and app-based fitting reaches the consumer market (U.S. sale from March 2027). It strengthens self-fitting for perceived mild-to-moderate loss, the routine segment audiologists also serve, while the release itself states OTC aids are not a substitute for professional evaluation by a licensed audiologist.",
+          "source_url": "https://www.eznewswire.com/newsroom/flysound-purehear-2-otc-ai-hearing-aid",
+          "impact": -2,
+          "date": "2026-12-17",
+          "kind": "tool",
+          "reason": "Specific OTC AI device automates fitting, scene recognition and noise management for mild-to-moderate cases, eroding routine fitting demand; complex and medical cases remain with audiologists, so impact is negative but not maximal.",
+          "task": {
+            "title": "Evaluate PureHear 2 and Auracast fitting implications for your OTC counselling",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "audiologist-asha-lameduck-medicare-2026-12-20",
+          "headline": "Lame-Duck Congress Passes Key ASHA Health Priorities",
+          "so_what": "Congress passed the Health Care Extenders and Improvement Act (H.R. 11321) on December 20. Combined with the December 12 continuing resolution, it increases Medicare payments for outpatient audiology services by 2.365% through December 31, 2027, partially offsetting anticipated 2027 reimbursement cuts, and extends newborn hearing screening funding through March 19, 2027.",
+          "source_url": "https://www.asha.org/news/2026/lame-duck-congress-passes-key-asha-health-priorities/",
+          "impact": 1,
+          "date": "2026-12-20",
+          "reason": "A legislated payment increase through end-2027 partially offsets the 2027 cuts and protects access/demand for audiology services, a modest positive for practice revenue.",
+          "task": {
+            "title": "Check your 2027 Medicare fee schedule against the 2.365% increase through Dec 2027",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "auditor",
+      "items": [
+        {
+          "id": "auditor-isa-uk-240-revised-effective-2026-12-15",
+          "headline": "ISA (UK) 240 — The Auditor's Responsibilities Relating to Fraud in an Audit of Financial Statements (Revised, Updated December 2026), effective for periods commencing on or after 15 December 2026",
+          "so_what": "The FRC's current edition of ISA (UK) 240 (Revised) carries a publication date of 15 December 2026 and is effective for audits of periods commencing on or after that date, with clearer auditor responsibilities on fraud, reinforced professional scepticism and a sharper fraud lens in risk assessment. Every UK auditor's next audit cycle runs under the tougher fraud standard, so fraud-risk procedures and documentation need updating now. It raises the work and the value of auditors who can evidence scepticism, rather than automating them away.",
+          "source_url": "https://www.frc.org.uk/library/standards-codes-policy/audit-assurance-and-ethics/auditing-standards/isa-uk-240/",
+          "impact": 0,
+          "date": "2026-12-15",
+          "reason": "A stricter fraud standard taking effect raises auditors' documentation workload and value; it does not automate or remove audit work.",
+          "task": {
+            "title": "Update your fraud risk assessment template for ISA (UK) 240 (Revised): add the fraud lens and journal-entry completeness checks",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "bookkeeper",
+      "items": [
+        {
+          "id": "bookkeeper-xero-books-health-2026-12-15",
+          "headline": "Introducing Books Health: See which clients need you first",
+          "so_what": "Xero opened Books Health in Partner Hub as a global open beta on 15 December: one practice-wide view of documents waiting for review, Auto Bank Reconciliation status per client, staff assignments, and Requests for missing source documents. It does not do the bookkeeping itself, but it automates the triage and chasing work bookkeepers do before opening a file, so practices that adopt it start month-end from a prioritised queue instead of manual check-ins.",
+          "source_url": "https://blog.xero.com/product-updates/introducing-books-health/",
+          "impact": 1,
+          "date": "2026-12-15",
+          "reason": "New practice tool rewards bookkeepers who adopt it with faster client triage; the underlying books work stays human.",
+          "task": {
+            "title": "Turn on Books Health in Xero Partner Hub and run your client list through it once",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "radar-2026-12-15-bookkeeper-1ql7wcf",
+          "headline": "Goldman Sachs — переоценка AI-тормоза найма: ~5 000 мест в месяц вместо 16 000 в апреле; канцелярские роли — самые заменяемые, но AI там приняли только ~25%",
+          "so_what": "Goldman перестроил методику (LLM оценила ~20 000 задач базы O*NET по ускоряемости AI) и снизил оценку текущего тормоза роста payrolls с ~16 000 (апрель) до ~5 000 в месяц, эффект на безработицу — нейтральный; воздействие идёт через замедление найма, а не увольнения. Самые подверженные замещению отрасли: business support, software publishers, computer systems design, data processing/hosting, accounting and payroll services, insurance carriers, office administrative services. При этом внедрение в administrative support и clerical — только ~25% при самых высоких баллах заменяемости (в augmentable",
+          "source_url": "",
+          "impact": -1,
+          "date": "2026-12-15",
+          "reason": "риск растёт (отложенно) / контр-сигнал по текущей цифре · Goldman Sachs, research note экономиста Abhay Duggirala, 15.12.2026; Fortune, 16.12.2026 (пересказы: CFO Observer, Longbridge, 16.12.2026)",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "brand-strategist",
+      "items": [
+        {
+          "id": "brand-strategist-rocket-llm-content-2026-12-16",
+          "headline": "Why Rocket created a podcast to meet the needs of consumers and LLMs, CMO Jonathan Mildenhall explains (Marketing Dive, Dec 16)",
+          "so_what": "A major consumer brand is now deliberately producing brand content at scale so AI assistants describe it correctly — brand strategy work is expanding from human audiences to how LLMs represent the brand, a new brief brand strategists are being asked to own.",
+          "source_url": "https://www.marketingdive.com/topic/brand-strategy/",
+          "impact": 1,
+          "date": "2026-12-16",
+          "reason": "New demand for strategists who can define how a brand should be represented to AI systems, on top of — not instead of — classic positioning work.",
+          "task": {
+            "title": "Audit how ChatGPT/Gemini currently describe one brand you work on, and write the one-page 'how AI should describe us' brief (facts, proof points, forbidden claims)",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "bureaucrat",
+      "items": []
+    },
+    {
+      "slug": "business-analyst",
+      "items": [
+        {
+          "id": "business-analyst-iiba-2026-review-2026-12-17",
+          "headline": "IIBA's 2026 in Review (Dec 17): Business Analysis Studio, ECBA Accelerator and CBAP Practice Exam launched; Global State of Business Analysis Report released; Standard now in Japanese and Brazilian Portuguese",
+          "so_what": "The profession's own institute spent 2026 shipping practice/simulation and exam-prep tooling rather than announcing displacement — for working BAs the concrete change is new, cheaper ways to practise techniques in realistic scenarios and benchmark against the 2026 global report.",
+          "source_url": "https://www.iiba.org/business-analysis-blogs/2026-in-review-enabling-confidence/",
+          "impact": 1,
+          "date": "2026-12-17",
+          "reason": "New professional tooling and a fresh global benchmark reward BAs who use them; it is an institute year-in-review, not a market shock, so impact is small and positive only.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Run one past project scenario through Business Analysis Studio and compare your technique choices with the experienced-practitioner walkthrough"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cloud-engineer",
+      "items": [
+        {
+          "id": "cloud-engineer-redis-ci-compromise-2026-12-14",
+          "headline": "Redis CI compromise on 14 December puts packages.redis.io signing key within reach of hijacked GitHub accounts",
+          "so_what": "On 14 December 2026 attackers used two Redis engineers' GitHub accounts to push 27 commits adding secret-dumping workflows across nine repositories; a benchmarking repo's build environment held the private key signing the packages.redis.io APT repository, with no branch restrictions or required reviewers. For cloud engineers the lesson is direct: repository write access now equals secret access unless deployment environments enforce branch rules, independent reviewers and key rotation.",
+          "source_url": "https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-16/",
+          "impact": -1,
+          "date": "2026-12-14",
+          "reason": "Shows CI/CD environments cloud engineers run are a primary attack path; weak pipeline governance now causes supply-chain incidents.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Audit CI environments for branch protection, required reviewers and signing-key exposure"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cloud-security",
+      "items": [
+        {
+          "id": "cloud-security-redis-signing-key-2026-12-14",
+          "headline": "Redis CI compromise exposes package signing key through secret-dumping GitHub Actions workflows",
+          "so_what": "The 14 December 2026 Redis compromise hex-encoded the full secrets context into public job logs, defeating GitHub's exact-match secret redaction, so no outbound exfiltration was needed and egress-based detection would miss it. Redis replaced its package signing key, and anyone installing from packages.redis.io needs the new key — a concrete cloud supply-chain rotation event this week.",
+          "source_url": "https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-16/",
+          "impact": -2,
+          "date": "2026-12-14",
+          "reason": "Trusted build/signing infrastructure was turned into the exfiltration channel, undermining a core cloud-security control assumption.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Rotate to the new Redis package signing key and scan CI logs for encoded secret leakage"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cloud-security-engineer",
+      "items": [
+        {
+          "id": "cloud-security-engineer-netscaler-svm-ai-agent-2026-12-15",
+          "headline": "Suspected AI agent exploits NetScaler SDX management-plane flaw within ~54 hours of public PoC",
+          "so_what": "CVE-2026-141110 is a CVSS 9.4 authentication bypass in the NetScaler SDX Service Virtual Machine, disclosed 10 December; a public proof of concept appeared 13 December and on 15 December a suspected AI agent was reported working a decoy SVM for six hours across three IP addresses. Patching only ADC or Gateway instances leaves the SVM exposed, so cloud security engineers must shrink management-plane patch windows to hours once a PoC is public.",
+          "source_url": "https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-16/",
+          "impact": -2,
+          "date": "2026-12-15",
+          "reason": "AI-speed exploitation of cloud management planes compresses remediation windows from weeks to hours.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Upgrade NetScaler SDX SVMs to 14.1-73.64 or 13.1-64.43+ and remove management-plane exposure"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "computer-science",
+      "items": [
+        {
+          "id": "computer-science-anthropic-43000-agents-2026-12-15",
+          "headline": "Anthropic reports 43,000 concurrent AI agents for 5,300 people, making human review the bottleneck",
+          "so_what": "In a report published Tuesday 15 December 2026 covering March–October 2026, Anthropic said about 43,000 Claude agents ran concurrently inside the company, with agent hours up roughly 500x while headcount grew 2.7x. Anthropic estimated it would already take more than 10 workweeks for an engineer to read what their agents wrote in a single week, shifting the scarce skill in computer science work from producing output to verifying it.",
+          "source_url": "https://genailingo.com/newsletter/ai-news-this-week-december-14-18-2026/",
+          "impact": -1,
+          "date": "2026-12-15",
+          "reason": "Verification and comprehension, not code/research output generation, is becoming the limiting factor in CS work.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Build a verification workflow (tests, formal checks, review) for agent-produced work"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "computer-scientist",
+      "items": []
+    },
+    {
+      "slug": "content-strategist",
+      "items": [
+        {
+          "id": "content-strategist-kaput-ai-native-2026-12-16",
+          "headline": "At MAICON 2026 Mike Kaput urges marketers to create what AI cannot: original inputs, anchor research assets and living knowledge systems (published Dec 16)",
+          "so_what": "With 93% of surveyed marketers using AI for content (Ahrefs, up from 87%) and AI Overviews linked to a 42% average drop in organic clicks, generic AI-drafted content is a commodity; the content strategist's paid value moves to sourcing proprietary inputs (interviews, data, lived experience) and running the agentic system around them — SmarterX cut report drafting from 4+ weeks to about one week this way.",
+          "source_url": "https://www.aib.vote/en/news/maicon-2026-ai-native-content-playbook",
+          "impact": -1,
+          "date": "2026-12-16",
+          "reason": "Volume drafting — a core content task — is automated and losing traffic value, but the same shift creates higher-value strategy/system work for those who adapt; net mild negative for the un-adapted role.",
+          "task": {
+            "title": "Pick one anchor asset built from an original input AI lacks (expert interview or your own data) and plan its derivative portfolio before writing any AI-drafted pieces",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cyber-security",
+      "items": [
+        {
+          "id": "cyber-security-cisa-kev-wave-2026-12-17",
+          "headline": "CISA adds PingAM, Barracuda ESG and Drupal flaws to KEV on 17 December, due 20 December",
+          "so_what": "On 17 December 2026 CISA added Ping Identity PingAM (CVE-2026-133146, CVSS 9.5), Barracuda ESG (CVE-2026-151754, CVSS 9.2) and Drupal Core JSON:API (CVE-2026-154269) to the Known Exploited Vulnerabilities catalog with a 20 December federal due date. Together with the 22-flaw batch on 16 December, defenders faced 21+ actively exploited flaws demanding immediate triage in a single week.",
+          "source_url": "https://www.cybernewsai.com/blog/cisa-kev-pingam-barracuda-esg-drupal-ai-tooling",
+          "impact": 2,
+          "date": "2026-12-17",
+          "reason": "Back-to-back KEV waves with 72-hour deadlines increase demand for vulnerability management and patching capacity.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Check PingAM, Barracuda ESG and Drupal installs against the 17 December KEV additions and patch or mitigate"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cybersecurity",
+      "items": [
+        {
+          "id": "cybersecurity-cisco-asa-cve-2026-12-16",
+          "headline": "Cisco ASA/FTD VPN flaw CVE-2026-131524 (CVSS 10.0) exploited since November; CISA sets 19 December deadline",
+          "so_what": "On 16 December 2026 Cisco disclosed a CVSS 10.0 remote code execution flaw in the ASA/FTD VPN web server, confirmed exploited since November, with no workaround — upgrade is the only fix, and the fix had quietly shipped in September hardening releases. CISA added it to the KEV catalog the same day and required federal agencies to patch and perform forensic triage by 19 December, creating an emergency patch-and-investigate workload for security teams.",
+          "source_url": "https://www.deftech.com/post/cisco-asa-ftd-vpn-cve-2026-131524-exploited-patch",
+          "impact": 2,
+          "date": "2026-12-16",
+          "reason": "Maximum-severity exploited perimeter flaw with a 3-day federal deadline sharply increases demand for cybersecurity patching and forensic skills.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Audit any Cisco ASA/FTD devices for SSL VPN / IKEv2 client services and confirm a fixed release"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "data-analyst",
+      "items": [
+        {
+          "id": "data-analyst-bigquery-conversational-analytics-2026-12-17",
+          "headline": "Google Cloud brings BigQuery Conversational Analytics to general availability",
+          "so_what": "Google Cloud brought Conversational Analytics in BigQuery to general availability, a Gemini-powered agent grounded in Knowledge Catalog, BigQuery Graph and verified queries that behaves like an analyst — including calling AI.KEY_DRIVERS, AI.FORECAST and AI.DETECT_ANOMALIES on the user's behalf and running scheduled agentic monitoring workflows. It reaches beyond BigQuery to Databricks Unity, AWS Glue, SAP and Salesforce sources, directly automating core analyst querying and reporting work.",
+          "source_url": "https://www.thecodew.com/2026/12/data-analytics-watch-december-17-2026_0843554575.html",
+          "impact": -3,
+          "date": "2026-12-17",
+          "reason": "A native, governed conversational agent now performs routine analyst Q&A, forecasting and anomaly detection inside the warehouse.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Trial BigQuery Conversational Analytics on one recurring report and define the analyst checks it still needs"
+          }
+        },
+        {
+          "id": "data-analyst-job-market-report-2026-12-21",
+          "headline": "2026 Analytics Engineering Job Market Report: 191 data analyst postings vs 588 ML engineer postings on 21 December",
+          "so_what": "The Analytics Engineering Observatory's report published 21 December 2026 counted 1,654 open data jobs: ML engineer was the largest group with 588 postings and data engineer had 303, while data analyst had only 191, with a listed median of $166,750 versus $224,425 for data engineers. Python (72.3%) and SQL (53.7%) dominate skill demand, signalling analysts are a shrinking share of data hiring relative to engineering roles.",
+          "source_url": "https://www.analyticsengineering.com/market/reports/2026-analytics-engineering-job-market",
+          "impact": -1,
+          "date": "2026-12-21",
+          "reason": "Analyst postings are the smallest major data category and pay well below data engineering in live 21 December data.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Add one engineering-adjacent skill (dbt, Airflow or Databricks) to your analyst portfolio"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "data-engineer",
+      "items": [
+        {
+          "id": "data-engineer-databricks-unity-ontology-2026-12-16",
+          "headline": "Databricks raises $4B at $236B valuation and open-sources Unity Ontology for enterprise AI agents",
+          "so_what": "Databricks announced on 16 December 2026 that it crossed an $8 billion revenue run-rate (up over 70% year over year) alongside $4 billion in strategic funding at a $236 billion valuation. The capital goes to Genie, its autonomous enterprise agent, and Unity Ontology — a governed context layer built on Unity Catalog's access controls, lineage and audit trails, open-sourced as part of Unity Catalog OSS — making governed data modelling and context engineering central data-engineering work.",
+          "source_url": "https://fde.me/news/databricks-raises-4b-at-a-236b-valuation-and-open-sources-un-37ed79",
+          "impact": 1,
+          "date": "2026-12-16",
+          "reason": "Major new investment flows into governed data platforms and ontology/context skills that data engineers own.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Model one business domain in Unity Ontology / Unity Catalog with governed metric definitions"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "digital-marketer",
+      "items": [
+        {
+          "id": "digital-marketer-chatgpt-marketing-2026-12-18",
+          "headline": "OpenAI launches ChatGPT for Marketing: a Marketing plugin that learns your brand in a shared Space and connects to ~48 tools including Canva, HubSpot, Figma and Mailchimp",
+          "so_what": "Research, briefs, email, ads and video can now be run from one chat that already holds the brand guidelines — much of a digital marketer's campaign production and coordination work is packaged by the platform; rollout from Dec 18 to Plus, Pro, Business, Enterprise and Edu, no separate price.",
+          "source_url": "https://marketerfinds.com/news/chatgpt-for-marketing-plugin",
+          "impact": -2,
+          "date": "2026-12-18",
+          "kind": "tool",
+          "reason": "A specific platform launch automating multi-step campaign work across the marketer's existing stack; strategy, offer and measurement judgment remain human, and connectors still need the team's own subscriptions/permissions.",
+          "task": {
+            "title": "Set up a Marketing Space with your real brand guidelines and run one live campaign (research to ad draft) through @Marketing; log where it was wrong before you trust it",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "digital-marketer-google-core-update-2026-12-18",
+          "headline": "Google's December 2026 core update finishes rolling out on December 18, 16 days after its December 2 start; a January 2027 core update was preannounced December 16",
+          "so_what": "Rankings marketers report on have just been reshuffled, and Google's own guidance is to wait at least a full week after completion (Dec 19-25) before comparing against a pre-update week — hasty site changes now would be made on incomplete data, with another update already scheduled for January.",
+          "source_url": "https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/",
+          "impact": -1,
+          "date": "2026-12-18",
+          "reason": "Ranking volatility hits a core channel and forces re-measurement/rework, but it is a recurring platform cycle, not automation of the marketer's job itself.",
+          "task": {
+            "title": "Freeze non-urgent site changes, note Dec 18 completion in your reports, and schedule the before/after Search Console comparison for the first full post-update week",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "doctor",
+      "items": [
+        {
+          "id": "doctor-ai-routine-physicians-2026-12-16",
+          "headline": "The year AI became routine for physicians: 10 things to know",
+          "so_what": "Physicians reporting AI use rose to 81% in 2026 from 38% in 2023 (AMA survey of 1,692), average use cases rose to 2.3, and 66% use AI daily or weekly. But only 20% of primary care physicians had formal AI training, 88% report some concern about skill loss, and 39% say AI proficiency is now a factor in hiring or promotion.",
+          "source_url": "https://www.beckersphysicianleadership.com/digital-health/the-year-ai-became-routine-for-physicians-10-things-to-know/",
+          "impact": 1,
+          "date": "2026-12-16",
+          "reason": "AI proficiency is becoming a career and earnings advantage for physicians who adopt it, rewarding adopters, even as training lags and skill-loss concern is widespread.",
+          "task": {
+            "title": "Close one AI training gap: complete a formal AI-in-clinical-practice module for a tool you already use weekly",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "economist",
+      "items": []
+    },
+    {
+      "slug": "electrical-engineer",
+      "items": [
+        {
+          "id": "electrical-engineer-doe-si4ix-2026-12-15",
+          "headline": "DOE awards $19.1 million to four AI projects to accelerate grid interconnection reviews",
+          "so_what": "DOE's Office of Electricity announced Dec. 15 that GridCARE ($8M), Tapestry ($5.8M), GridStrong ($2.8M) and NYU ($2.5M) will build 'super intelligence' tools to catch errors in grid interconnection applications and cut the 9–12 month delays before studies begin; over 80% of applications currently need corrections. For electrical engineers this automates the paperwork/model-checking layer of interconnection work, while the underlying connection queue keeps growing.",
+          "source_url": "https://www.energy.gov/oe/articles/super-intelligence-projects-aim-accelerate-grid-connections-and-bring-more-power-0",
+          "impact": -1,
+          "date": "2026-12-15",
+          "reason": "Mildly negative on one core routine task: funded AI tools explicitly target application error-checking and review streamlining that engineers do by hand. Capped at -1 because the tools are meant to speed a growing queue (more projects reaching engineers), not replace engineering judgment, protection or study work.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Learn how the SI4Ix interconnection tools check applications, and position for the study/judgment work they do not do"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "electrician",
+      "items": [
+        {
+          "id": "electrician-pjm-reliability-2026-12-16",
+          "headline": "PJM's operations chief warns of a reliability crossroads as 47 GW of signed generation waits to connect",
+          "so_what": "PJM, the grid operator for 67 million people, said on Dec. 16 that demand is growing faster than generation and transmission are being built, with possible controlled outages as early as summer 2027 in MD/DC/Northern Virginia. The article frames the backlog — substations, switchyards, protection and controls, line rebuilds — as a queue of physical electrical work, i.e. sustained demand for electricians who can build and commission that gear.",
+          "source_url": "https://electricalroles.com/blog/pjm-reliability-warning-bc-ders-nc-electrical-academies-dec-2026",
+          "impact": 2,
+          "date": "2026-12-16",
+          "reason": "Positive, not automation: a grid operator on record saying build-out is years behind demand, with ~400 projects / 47 GW awaiting connection — that is paid field work for electricians, especially substation, relay and controls skills.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Add substation, relay or controls experience to your skill stack — PJM's backlog is concentrated there"
+          }
+        },
+        {
+          "id": "electrician-nc-electrical-academies-2026-12-16",
+          "headline": "North Carolina triples its Careers Electric Summer Academies from 12 to 27 communities for 2027",
+          "so_what": "Announced Dec. 16 by Gov. Josh Stein: the academies grow to 27 communities and 600+ high school students in 2027, with $3M from the Siemens Foundation and $1M from BlackRock Foundation. In the pilot year 94% graduated and ~75% went on to community-college electrical training, an apprenticeship or entry-level work — a bigger, funded pipeline of new electricians entering the trade.",
+          "source_url": "https://electricalroles.com/blog/pjm-reliability-warning-bc-ders-nc-electrical-academies-dec-2026",
+          "impact": 1,
+          "date": "2026-12-16",
+          "reason": "Positive for demand and entry routes: funded expansion of the apprentice pipeline signals employers and the state expect continued electrician shortages; mild long-term competition effect keeps it at +1, not higher.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "If you are entering or hiring: check the 2027 NC electrical academy / apprenticeship intake in your district"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "engineer",
+      "items": [
+        {
+          "id": "engineer-oracle-cuts-fde-hiring-2026-12-18",
+          "headline": "Oracle Cuts Jobs While Hiring AI Engineers to Help Customers Deploy Artificial Intelligence",
+          "so_what": "Reporting December 18 on co-CEO Mike Sicilia's WSJ Leadership Institute comments: Oracle is reducing parts of its workforce (workforce declined nearly 13% in the year ended May 2026) while hiring forward-deployed engineers who work directly with customers to integrate and implement AI, considering retraining existing staff first where possible.",
+          "source_url": "https://infoflick.com/oracle-layoffs-ai-hiring-engineers-customer-deployment/",
+          "impact": -1,
+          "date": "2026-12-18",
+          "reason": "A major employer is cutting general roles while demand grows only for customer-facing AI deployment engineers, a net negative for engineers without those skills, cushioned by retraining and FDE hiring.",
+          "task": {
+            "title": "Build one customer-deployment portfolio piece: integrate an AI feature into a real workflow and document it",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "items": [
+        {
+          "id": "finance-morgan-stanley-claude-finance-agent-2026-12-21",
+          "headline": "Morgan Stanley built a finance agent with Anthropic that processed 18,000 record mismatches across its systems in its first month of use",
+          "so_what": "Finance AI Weekly's 21 December edition (covering 14–20 December) reports Morgan Stanley put a Claude-based finance agent into production work and it cleared 18,000 record mismatches in its first month, with Morgan Stanley Fund Services also working with Claude agents on hedge-fund back-office work. Reconciliation matching — a core, high-volume finance operations task — is now being done by agents at a major bank, not piloted. Finance staff value shifts toward exception handling, controls and owning the agent's output.",
+          "source_url": "https://dailyaibrief.com/newsletters/finance-ai-weekly/2026-12-21-principal-sees-signs-of-ai-in-a-cyberattack-ramp-raises-3-billion-and-more-finance-ai-weekly-98",
+          "impact": -2,
+          "date": "2026-12-21",
+          "reason": "A bank's AI agent automated reconciliation matching, a core finance task, at production scale (18,000 mismatches in month one).",
+          "task": {
+            "title": "List the reconciliation or matching steps in your finance work and mark which an agent could take over first",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "finance-analyst",
+      "items": [
+        {
+          "id": "finance-analyst-solver-ai-agents-monthly-reports-2026-12-21",
+          "headline": "Solver added AI agents that check monthly financial reports, explain changes and flag unusual numbers; a person reviews every finding",
+          "so_what": "Reported in Finance AI Weekly's 21 December edition, Solver's new agents do the first pass of monthly reporting work analysts normally do manually: checking reports, drafting variance explanations and flagging unusual numbers, with a human reviewing every finding. That compresses the routine analysis layer of the analyst role while raising the premium on reviewing, challenging and presenting the story behind the numbers. Analysts who can supervise these agents keep the interpretation work.",
+          "source_url": "https://dailyaibrief.com/newsletters/finance-ai-weekly/2026-12-21-principal-sees-signs-of-ai-in-a-cyberattack-ramp-raises-3-billion-and-more-finance-ai-weekly-98",
+          "impact": -2,
+          "date": "2026-12-21",
+          "kind": "tool",
+          "reason": "AI agents now automate variance checking and first-draft explanations, core monthly-reporting tasks of finance analysts.",
+          "task": {
+            "title": "Take one monthly report you produce and write the review checklist you would apply to an AI agent's findings on it",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "financial-analyst",
+      "items": [
+        {
+          "id": "financial-analyst-jpmorgan-private-bank-ai-assistant-2026-12-21",
+          "headline": "J.P. Morgan Private Bank launched the third generation of its AI assistant for advisers, with more than 25 AI agents in one interface",
+          "so_what": "Finance AI Weekly's 21 December edition reports J.P. Morgan Private Bank's adviser assistant now bundles 25+ AI agents, including a Morning Brief that suggests each day which clients to contact and why. Client-coverage analysis and daily prioritisation — work analysts and advisers did by hand — is being generated by the platform. Analysts who can interrogate and act on agent output, rather than compile it, are the ones this rewards.",
+          "source_url": "https://dailyaibrief.com/newsletters/finance-ai-weekly/2026-12-21-principal-sees-signs-of-ai-in-a-cyberattack-ramp-raises-3-billion-and-more-finance-ai-weekly-98",
+          "impact": -1,
+          "date": "2026-12-21",
+          "reason": "A 25-agent adviser assistant automates client analysis and daily prioritisation, a chunk of analyst support work.",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "financial-data-analyst",
+      "items": [
+        {
+          "id": "financial-data-analyst-nasdaq-axiomsl-ai-agent-2026-12-21",
+          "headline": "Nasdaq added an AI agent to AxiomSL, the regulatory reporting platform it says 90% of global systemically important banks use. It explains data changes, finds reports and traces figures to their source",
+          "so_what": "Reported 21 December, Nasdaq's agent sits inside the regulatory reporting stack most big banks use and does data-lineage work — explaining why a figure changed and tracing it to source — that financial data analysts are normally hired to do manually. Demand shifts from tracing data by hand to validating agent traces and fixing source data quality. Data analysts with lineage and controls skills stay in demand; pure manual tracing shrinks.",
+          "source_url": "https://dailyaibrief.com/newsletters/finance-ai-weekly/2026-12-21-principal-sees-signs-of-ai-in-a-cyberattack-ramp-raises-3-billion-and-more-finance-ai-weekly-98",
+          "impact": -1,
+          "date": "2026-12-21",
+          "kind": "tool",
+          "reason": "An AI agent inside a near-universal reporting platform automates data-change explanation and figure tracing.",
+          "task": {
+            "title": "Practise tracing one reported figure back to its source data and note where an agent trace would need your check",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "firefighter",
+      "items": []
+    },
+    {
+      "slug": "fitness-trainer-and-gym-owner",
+      "items": []
+    },
+    {
+      "slug": "genetic-counsellor",
+      "items": [
+        {
+          "id": "genetic-counsellor-arkansas-bill-2026-12-16",
+          "headline": "Arkansas bill would add counseling to insurance rules for inherited cancer risk tests",
+          "so_what": "Arkansas House Bill 1029, filed Dec 15, would explicitly include counseling in the state's insurance requirement for genetic tests for inherited cancer risk, adding services from a licensed genetic counselor or another appropriately trained provider. Existing law already requires covered plans to cover qualifying tests for people with a personal or family history of cancer. The bill has not yet become law and sets no separate standard for a counseling visit that ends without a test.",
+          "source_url": "https://arkansas.unitedherald.org/en/posts/arkansas-bill-would-add-counseling-to-insurance-rules-for-inherited-cancer-risk-tests-7844166",
+          "impact": 1,
+          "date": "2026-12-16",
+          "reason": "Explicit insurance coverage for genetic counseling would support paid demand for licensed genetic counselors, though the proposal is not yet law.",
+          "task": {
+            "title": "Track HB 1029 and check how counseling is currently billed in your state when a session ends without a test being ordered",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "genetic-counsellor-hong-kong-carrier-screening-2026-12-14",
+          "headline": "Hong Kong carrier screening programme plans to use AI and offer 1,100 couples free tests",
+          "so_what": "CUHK and the Family Planning Association of Hong Kong announced renewed funding on 14 December for the final phase of a carrier screening programme for high-risk couples, planning to use AI to assist chromosome and genetic data analysis and targeting about six weeks for test reports. The programme aims to provide free genetic counselling to 1,250 couples over four years, with free carrier screening for 1,100 high-risk couples.",
+          "source_url": "https://www.aifromzerohk.com/en/news/cuhk-fpahk-ai-assisted-genetic-carrier-screening-final-phase/",
+          "impact": 1,
+          "date": "2026-12-14",
+          "reason": "Funded expansion of counselling places creates demand for genetic counsellors, with AI assisting analysis rather than replacing counselling, which the programme says puts findings in context.",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "graphic-designer",
+      "items": [
+        {
+          "id": "graphic-designer-quiver-arrow-2026-12-15",
+          "headline": "QuiverAI releases Arrow 2.5 and Arrow 2.5 Telos vector models plus QuiverAI Icons workspace for style-matched SVG icon sets",
+          "so_what": "Editable SVG generation, vectorization of PNG/JPEG and whole icon sets from a prompt or a few reference SVGs — core graphic-design production tasks — are now one API/workspace call; Telos topped the Intelligence SVG leaderboard at 1,537 Elo (Dec 15 results).",
+          "source_url": "https://quiver.ai/blog/introducing-arrow-2-5-and-icons",
+          "impact": -2,
+          "date": "2026-12-15",
+          "kind": "tool",
+          "reason": "Direct automation of a core paid task (icons, logos, vector illustration) with editable output clients can use, though Telos is slow (161.2s avg per SVG vs 63s median) and still needs human art direction/QA.",
+          "task": {
+            "title": "Test Arrow 2.5 on one real icon set: generate from your existing SVGs, then hand-check line endings, corners and spacing against the originals",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "graphic-designer-canva-dream-lab-2026-12-15",
+          "headline": "Canva relaunches Dream Lab as one AI studio for image, video and audio with 15+ models, included on the Free plan",
+          "so_what": "Dream Lab, previously image-only, now generates video clips and audio/music/sound effects in the same picker (models from OpenAI, ByteDance, ElevenLabs, Meta, MiniMax, Kuaishou plus Canva's own) and hands off to the Canva editor — free-tier clients can now self-serve work they used to brief to a designer.",
+          "source_url": "https://petapixel.com/2026/12/15/canva-relaunches-dream-lab-for-ai-video-generation/",
+          "impact": -2,
+          "date": "2026-12-15",
+          "kind": "tool",
+          "reason": "Commoditizes concept image/video/audio production at zero marginal cost to the client; designers' remaining paid value shifts to brand consistency, selection and finishing. Note: this is the Canva relaunch itself, not the separately-handled Meta Muse Image 2 item, which is excluded.",
+          "task": {
+            "title": "Rebuild one client deliverable end-to-end in the new Dream Lab and time it against your old workflow; reprice that deliverable around direction and finishing, not generation",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "radar-2026-12-15-graphic-designer-wi3kxm",
+          "headline": "Vanta — минус 16% штата (>315 человек): CEO прямо связывает часть сокращений с тем, что AI теперь делает большую часть работы по созданию ПО",
+          "so_what": "compliance-платформа Vanta (SOC 2 / ISO, оценка $4,15 млрд) режет 16% штата — по данным PitchBook (штат 1 970+) это >315 человек; компания сама абсолютное число не назвала. Сокращения — через неделю после $400 млн ARR. CEO Christina Cacioppo в записке сотрудникам и блоге: удвоение штата дало пересекающиеся команды по GTM, G&A и EPD (engineering, product, design), выручка на сотрудника пошла вниз; отдельно — AI теперь выполняет большую часть работы по созданию ПО, поэтому нужны меньшие, более сфокусированные инженерные команды. Уходящим — от 12 недель базовой оплаты + неделя за год стажа, 6 мес",
+          "source_url": "",
+          "impact": 0,
+          "date": "2026-12-15",
+          "reason": "риск растёт · TechCrunch (Ivan Mehta), 16.12.2026; подтверждения: CIO Monitor, 16.12.2026; US Layoff Radar, 15–16.12.2026",
+          "task": null
+        },
+        {
+          "id": "radar-2026-12-16-graphic-designer-1dulsai",
+          "headline": "Meta — Muse Video 2 и Muse Image 2: видео до 30 секунд с нативным звуком, публичный API $0,08/сек и $0,01/картинка",
+          "so_what": "Muse Video 2 генерирует и редактирует клипы 4–30 сек (720p) с синхронизированным звуком, склеивает мультисценные истории, расширяет клипы; Muse Image 2 — генерация и редактирование изображений. Доступны в приложении Muse и через Meta Model API, раскатка в Instagram, Edits, WhatsApp, Messenger. Цена API: видео $0,08 за секунду входа и выхода, изображение $0,01.",
+          "source_url": "",
+          "impact": -1,
+          "date": "2026-12-16",
+          "reason": "риск растёт / возможность для использующих · Meta Newsroom, 16.12.2026; The Threshold / All About Muse, 16–17.12.2026 (цена API, 1-е место Muse Video 2 на Arena text-to-video в день запуска)",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "hvac-technician",
+      "items": [
+        {
+          "id": "hvac-technician-sinclair-bas-grant-2026-12-16",
+          "headline": "Sinclair College wins $982,796 NSF grant to turn HVAC-R training into a building automation degree",
+          "so_what": "Sinclair Community College (announced Dec. 16) will use a three-year NSF ATE grant to launch an HVAC Building Automation and Control Systems degree in fall 2027, with a BAS-HVAC Living Lab (Niagara 4, BACnet, IoT sensors, VFDs) and credentials including Niagara 4, BACnet Specialist, EPA 608 and CompTIA Security+. The college cites an acute shortage of hybrid technicians who know both mechanical equipment and networked controls, and 11% projected employment growth 2025–2035.",
+          "source_url": "https://www.sinclair.edu/news/article/sinclair-awarded-nearly-1m-u-s-national-science-foundation-grant-to-pioneer-building-automation-hvac-education/",
+          "impact": 2,
+          "date": "2026-12-16",
+          "reason": "Positive for adopters: employers are funding training because controls/automation skills are scarce — technicians who add BAS, IoT and controls programming become the hard-to-replace hybrid the grant is built to produce.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Start a building-automation credential path (Niagara 4 or BACnet) — that is the skill this grant says employers cannot find"
+          }
+        },
+        {
+          "id": "hvac-technician-spc-whitsett-250-jobs-2026-12-18",
+          "headline": "SPC Mechanical expands in Whitsett, NC, creating up to 250 HVAC and mechanical fabrication jobs",
+          "so_what": "SPC Mechanical announced it is expanding its Whitsett prefabrication facility at 3031 Hendren Road, creating up to 250 skilled jobs in HVAC and mechanical fabrication for healthcare, education, life-science and government building systems. Announced the week of Dec. 17–18, 2026 (Greensboro Chamber release; local coverage dated Dec. 18).",
+          "source_url": "https://chamber.greensboro.org/news/Details/spc-mechanical-announces-guilford-county-expansion-creating-250-jobs-375000",
+          "impact": 2,
+          "date": "2026-12-18",
+          "reason": "Positive demand signal: a named employer adding up to 250 skilled HVAC/fabrication roles in one expansion is concrete hiring, not a forecast. Note: the Chamber page as opened carries no visible date stamp; the Dec. 18 date comes from same-week local coverage of this announcement found in search.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "If you are in the Piedmont Triad, watch SPC Mechanical's Whitsett prefab hiring and the GTCC training pipeline feeding it"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "investment-banking",
+      "items": [
+        {
+          "id": "investment-banking-gpt-astra-excel-model-benchmark-2026-12-21",
+          "headline": "In a new banking benchmark from Artificial Analysis, GPT-6.3 Astra had the highest pass rate at building investment banking models in Excel, at 29.3%",
+          "so_what": "Finance AI Weekly's 21 December edition cites a new Artificial Analysis banking benchmark where the best model built investment banking models in Excel correctly only 29.3% of the time, ahead of Claude models and within margin of error at the top. AI is now being scored directly on the junior banker's core craft — Excel modelling — but still fails roughly seven times in ten. The near-term risk is to unchecked model-building time, not yet to bankers who can audit a model; verification skill becomes the differentiator.",
+          "source_url": "https://dailyaibrief.com/newsletters/finance-ai-weekly/2026-12-21-principal-sees-signs-of-ai-in-a-cyberattack-ramp-raises-3-billion-and-more-finance-ai-weekly-98",
+          "impact": -1,
+          "date": "2026-12-21",
+          "reason": "AI is now benchmarked on building IB Excel models — the core junior task — though its 29.3% pass rate still leaves verification work human.",
+          "task": {
+            "title": "Build one standard IB model, then check an AI-generated version of it line by line and log every error you catch",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lawyer",
+      "items": [
+        {
+          "id": "lawyer-states-sue-frontier-ai-2026-12-16",
+          "headline": "States sue OpenAI, Google, Meta to stop high risk AI models",
+          "so_what": "Four state attorneys general (Kentucky, New Hampshire, New Mexico, Rhode Island) sued U.S. and Chinese AI companies on December 16 in the District of Rhode Island, seeking a preliminary injunction to block training/releasing cutting-edge models until safety is established, liability for harms, and whistleblower protections, with no federal AI statute in place. AI regulation is now being litigated in courtrooms, creating new regulatory, tort and compliance work for lawyers.",
+          "source_url": "https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/",
+          "impact": 1,
+          "date": "2026-12-16",
+          "reason": "A novel multi-state frontier-AI lawsuit with injunction, nuisance/negligence theories generates demand for AI litigation and compliance counsel; it does not automate lawyers' core work.",
+          "task": {
+            "title": "Brief yourself on the Rhode Island frontier-AI complaint and its injunction standard for client questions",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lead-generation-agency",
+      "items": [
+        {
+          "id": "lead-generation-agency-salesforce-marketing-cloud-2026-12-16",
+          "headline": "Salesforce expands Marketing Cloud (Dec 16), including Piper for Marketing from Qualified — an AI agent that engages website visitors in real time via chat, voice or video to convert intent into qualified pipeline",
+          "so_what": "A platform-native agent now does the inbound qualification/conversion work lead-gen agencies sell, inside the CRM the client already pays for (Salesforce also cites AI referral traffic up 93% in Cyber Week 2026 and one in five shoppers starting with AI) — agencies compete with the platform bundle, not just each other.",
+          "source_url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+          "impact": -2,
+          "date": "2026-12-16",
+          "kind": "tool",
+          "reason": "Direct platform substitution for a core agency service (real-time visitor engagement and qualification), though setup, offer, data and outbound work remain agency territory.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "For one client/prospect, compare Piper-style in-CRM qualification against your current offer and rewrite your pitch around what the platform agent does not do (offer, data, outbound, booking quality)"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "management-scientist",
+      "items": [
+        {
+          "id": "management-scientist-agent-management-science-2026-12-14",
+          "headline": "Stanford/Northeastern researchers propose Agent Management Science: management-science principles applied to organizing AI agent teams (coverage Dec 14; original ASRI post Dec 1)",
+          "so_what": "Organizing agents with management-science ideas (decoupled exploration, isolated proof teams, an independent judge, backtracking) lifted GPT-6.1 Sol on the 23 hardest ArXivMath problems from 35% (independent agents) to 78% — creating a concrete new application area where management scientists' groupthink, contingency and organizational research is the input, though the authors note no single team structure won and the evidence is one model/one benchmark, not peer-reviewed.",
+          "source_url": "https://medialist.info/en/2026/12/14/ai-agents-need-management-why-decades-of-organisational-research-are-suddenly-relevant-to-artificial-intelligence/",
+          "impact": 1,
+          "date": "2026-12-14",
+          "reason": "New demand direction for the profession's core knowledge applied to agent systems; early, un-peer-reviewed research, so only a small positive.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Map one management-science concept you know (e.g. groupthink or contingency theory) to a multi-agent workflow you can test, with the metric that would prove or kill it"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "mri-technologist",
+      "items": [
+        {
+          "id": "mri-technologist-tufts-ge-alliance-2026-12-18",
+          "headline": "Caregility Avery AI Nurse, Tufts GE HealthCare Alliance and Daegu Brain Devices | Health Tech 18 Dec 2026",
+          "so_what": "On 17 December Tufts Medicine and GE HealthCare announced a 10-year Care Alliance covering CT, MR, ultrasound, X-ray, interventional imaging and diagnostic cardiology across the Tufts system, with initial equipment commissioning focused on radiology, cardiology, neurology and oncology over the first three years and GE digital solutions for reporting and ECG data. No contract value, scanner numbers or uptime targets were disclosed, and standardisation brings vendor lock-in risk.",
+          "source_url": "https://dev.clinkhostels.com/caregility-drive-health-avery-ai-nurse-tufts-ge-healthcare-care-alliance-daegu-brain-devices-health-tech-december-2026/",
+          "impact": 1,
+          "date": "2026-12-18",
+          "reason": "A decade-long, system-wide MR equipment and service programme should expand and standardise MRI capacity that MRI technologists operate, rewarding technologists who can work across standardised platforms.",
+          "task": {
+            "title": "Build cross-platform MR protocol familiarity: list the scanner platforms in your system and any protocol differences a standardisation programme would remove",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "nuclear-medicine-technologist",
+      "items": [
+        {
+          "id": "nuclear-medicine-technologist-telix-zircaix-2026-12-17",
+          "headline": "Telix resubmits Zircaix FDA application for PET imaging of clear cell renal cell carcinoma",
+          "so_what": "Telix announced on 16 December 2026 it resubmitted its FDA Biologics License Application for TLX250-Px (Zircaix), a zirconium-89-labelled antibody PET imaging agent targeting carbonic anhydrase IX for clear cell renal cell carcinoma. FDA acceptance and approval are still pending, with a potential decision in 2027. If approved, it would add a targeted PET option for characterising renal masses.",
+          "source_url": "https://www.nuaxia.com/post/telix-resubmits-zircaix-fda-application-for-pet-imaging-of-clear-cell-renal-cell-carcinoma",
+          "impact": 1,
+          "date": "2026-12-17",
+          "reason": "A new PET radiopharmaceutical moving through FDA review would, if approved, expand PET imaging work performed by nuclear medicine technologists; impact is modest because approval is not yet granted.",
+          "task": {
+            "title": "Familiarise yourself with zirconium-89 PET workflows and CAIX-targeted renal imaging in preparation for a possible 2027 approval",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "nurse",
+      "items": [
+        {
+          "id": "nurse-avery-ai-assistant-2026-12-18",
+          "headline": "Caregility Avery AI Nurse, Tufts GE HealthCare Alliance and Daegu Brain Devices | Health Tech 18 Dec 2026",
+          "so_what": "On 17 December Caregility announced a partnership with Drive Health to bring Avery, an AI nurse assistant, to hospital bedsides through Caregility's smart room platform. Avery would handle admission intake, pre-discharge education, rounding check-ins and documentation help, while licensed clinicians retain clinical judgement. Only demonstrations and pilots are being scheduled, not a completed rollout.",
+          "source_url": "https://dev.clinkhostels.com/caregility-drive-health-avery-ai-nurse-tufts-ge-healthcare-care-alliance-daegu-brain-devices-health-tech-december-2026/",
+          "impact": -1,
+          "date": "2026-12-18",
+          "kind": "tool",
+          "reason": "A specific AI tool is being piloted to delegate routine, scriptable nursing tasks (intake, discharge teach-back, rounding), though a human retains judgement and no live site or time saved is reported.",
+          "task": {
+            "title": "List the routine intake, discharge and rounding tasks in your setting that a voice AI could take, and which parts must stay with a licensed nurse",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "nurse-practitioner",
+      "items": [
+        {
+          "id": "nurse-practitioner-kaiser-ai-strike-2026-12-21",
+          "headline": "25,000 Kaiser Nurses Called a Strike Over AI at the Bedside",
+          "so_what": "About 25,000 registered nurses and nurse practitioners at Kaiser Permanente in California gave notice of a Dec 21-23 strike over AI, not wages. The union wants contract language protecting nurse and patient data, limiting liability for unsafe or untested technology, and written safeguards against unsafe AI. Kaiser says AI does not replace clinical judgement and those principles are already in the contract.",
+          "source_url": "https://nursesavvy.com/blog/kaiser-nurses-two-day-strike-ai-25000-nurses-december-21",
+          "impact": -2,
+          "date": "2026-12-21",
+          "reason": "NPs are explicitly in the striking group and accountability for decision-support alerts stays with the licensed clinician, not the tool, per the article.",
+          "task": {
+            "title": "Audit the decision-support tools you use: what each alert is based on, how it was validated, and what to do when it conflicts with your assessment",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "pediatric-dentist",
+      "items": [
+        {
+          "id": "pediatric-dentist-providence-fund-2026-12-15",
+          "headline": "Millions of dollars from 6/10 Children's Fund supporting urgent dental care for Providence-area children",
+          "so_what": "Rhode Island announced millions from the 6/10 Children's Fund are expanding pediatric dental care in Providence, where almost half of third graders experience tooth decay. Tri-County, receiving $2.5 million over three years, has begun expanding its Johnston clinic and used funding to hire two board-certified pediatric dentists; other grantees are adding dentists, assistants and capacity for 3,000+ patients a year.",
+          "source_url": "https://riag.ri.gov/press-releases/millions-dollars-610-childrens-fund-supporting-urgent-dental-care-providence-area",
+          "impact": 2,
+          "date": "2026-12-15",
+          "reason": "Funded expansion and explicit hiring of board-certified pediatric dentists creates new demand for this profession in an area of documented unmet need.",
+          "task": {
+            "title": "Check funded pediatric dental expansion programmes in your state for new roles and referral partnerships for underserved children",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "penetration-tester",
+      "items": [
+        {
+          "id": "penetration-tester-wiz-titanium-red-agent-2026-12-16",
+          "headline": "Wiz's AI penetration tester with Gemini Titanium finds full cloud bypass in 15 minutes after 370+ agent-hours found nothing",
+          "so_what": "Wiz evaluated Gemini Titanium inside Red Agent, its AI-powered penetration tester, in authorised environments: Titanium chained a previously unknown buried route in a JavaScript file through an internal proxy allowlist bypass to unauthenticated cloud access in 15 minutes in a single run, on a target where 370+ prior agent-hours had found zero critical findings. Wiz is rolling Titanium into production Red Agent workflows, including swarm web-application pentesting.",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "impact": -3,
+          "date": "2026-12-16",
+          "reason": "AI pentesting now chains real attack paths in minutes in production vendor workflows, automating core penetration-tester work.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Run an AI-assisted pentest tool on a lab target and compare its attack chain with your manual findings"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "pentester",
+      "items": [
+        {
+          "id": "pentester-ai-frameworks-kev-2026-12-17",
+          "headline": "CSIRT Italia warns autonomous frameworks ARTEX, CyberStrikeAI and PentAGI are targeting 15 KEV flaws",
+          "so_what": "December 17–18 2026 reporting on CISA's KEV catalog highlighted a CSIRT Italia alert: 15 previously listed KEV vulnerabilities are actively targeted by autonomous offensive toolkits — ARTEX, CyberStrikeAI, DeepSeek Harness - Red Team and PentAGI — executing reconnaissance, prioritisation, exploitation, tunnelling and internal pivoting from an operator-assigned subnet. This compresses the recon-to-privilege-escalation work pentesters are hired to simulate into automated loops.",
+          "source_url": "https://www.cybernewsai.com/blog/cisa-kev-pingam-barracuda-esg-drupal-ai-tooling",
+          "impact": -2,
+          "date": "2026-12-17",
+          "reason": "Autonomous offensive frameworks are operational against real KEV flaws, automating standard pentester recon and exploitation chains.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Study one flagged framework (e.g. PentAGI) in a lab and note where human judgement still beats it"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "perfusionist",
+      "items": [
+        {
+          "id": "perfusionist-integration-health-network-2026-12-18",
+          "headline": "Integration Health Closes 2026 With National Growth Recognition, a Larger Perfusion Network, and Expanded ECMO Education",
+          "so_what": "Integration Health said December 18 its credentialed perfusionist network grew over 30% after acquiring Perfusion Life to more than 1,700 perfusionists serving 100+ facilities, its Perfusion Life app expanded to locum/temporary ECMO assignments, and on-site ECMO training more than doubled with 60 courses in 2026.",
+          "source_url": "https://meddeviceguide.com/press-releases/integration-health-closes-2026-with-national-growth-recognition-a-larger-perfusion-network-and-expanded-ecmo-education-20261218da23816",
+          "impact": 2,
+          "date": "2026-12-18",
+          "reason": "A rapidly expanding national staffing network and ECMO/NRP demand create more employed, locum and temporary assignments for credentialed perfusionists.",
+          "task": {
+            "title": "Check Perfusion Life / Integration Health locum and ECMO assignment listings for your region",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "perfusionist-lipscomb-graduates-2026-12-14",
+          "headline": "Cardiovascular perfusion graduates achieve 100% first-time pass rate on national certification exams",
+          "so_what": "Lipscomb reported December 14 that 100% of its May 2026 cardiovascular perfusion graduates passed both ABCP certification exams on first attempt and all 15 secured employment prior to graduation, in a field with only about 20 U.S. education programs.",
+          "source_url": "https://lipscomb.edu/news/cardiovascular-perfusion-graduates-achieve-100-first-time-pass-rate-national-certification",
+          "impact": 1,
+          "date": "2026-12-14",
+          "reason": "Full pre-graduation employment for a whole cohort signals continued employer demand for newly certified perfusionists; effect is positive but from a single program.",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "personal-assistant",
+      "items": []
+    },
+    {
+      "slug": "pharmacist",
+      "items": [
+        {
+          "id": "pharmacist-hospital-ai-automation-2026-12-14",
+          "headline": "AI in Hospital Pharmacy: Automation and Safety",
+          "so_what": "Hospital pharmacies are deploying AI, automation and robotics to identify drug risks earlier, manage inventory, automate Medication Use Evaluations that took months, help with prior authorisation and medication reconciliation, and pilot AI monitoring of IV compounding. Leaders say routine transactional work will be automated and pharmacists will shift to complex clinical decisions, exception management and overseeing technology.",
+          "source_url": "https://healthtechmagazine.net/article/2026/12/ai-hospital-pharmacy-automation-risk-reduction-perfcon",
+          "impact": -1,
+          "date": "2026-12-14",
+          "reason": "AI is automating core routine pharmacy work (manual review, MUEs, prior auth, verification support), pressuring the traditional task mix while creating oversight and informatics roles.",
+          "task": {
+            "title": "Map one routine pharmacy task you do (MUE, prior auth or reconciliation) for AI automation and define how you would validate and oversee its output",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "pianist",
+      "items": []
+    },
+    {
+      "slug": "plumber",
+      "items": [
+        {
+          "id": "plumber-champions-hoffmann-blue-sky-2026-12-17",
+          "headline": "Champions Group acquires Hoffmann Brothers and Blue Sky Plumbing in a deal reported above $300 million",
+          "so_what": "Reported Dec. 17: Blackstone-backed Champions Group closed its acquisition of HB Solutions Group — Hoffmann Brothers (St. Louis/Nashville, 400+ employees in 2023) and Colorado-based Blue Sky Plumbing, Heating, Cooling & Electric. Joe Hoffmann keeps leading the businesses; Chris Hoffmann joins Champions to work on M&A, AI deployment and marketing. Another large independent plumbing/HVAC shop moves into a private-equity platform, and the platform's stated priorities include AI deployment across its brands.",
+          "source_url": "https://plumbingbrief.com/news/champions-group-acquires-hoffmann-brothers-blue-sky-plumbing/",
+          "impact": -1,
+          "date": "2026-12-17",
+          "reason": "Mildly negative for independent plumbers/shops: consolidation shrinks the pool of independent nine-figure residential plumbing companies and brings platform-level AI/marketing scale that independents compete against. The wrench work itself is not automated, so not lower than -1.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Note what platform shops in your market offer on booking, follow-up and AI dispatch — and match the customer-facing parts in your own shop"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "private-equity",
+      "items": [
+        {
+          "id": "private-equity-advent-mid-market-fund-3-5bn-2026-12-17",
+          "headline": "Advent Raises $3.5 Billion for Its First Dedicated Mid-Market Fund",
+          "so_what": "Advent announced on 17 December it closed its first dedicated mid-market fund at $3.5 billion from 75+ investors, targeting $100–350 million equity cheques in companies worth up to $1.25 billion in North America and Europe, taking its global fund complex past $30 billion. Fresh mid-market dry powder at a top sponsor means more deal sourcing, diligence and portfolio work in that segment in 2027. It is a demand signal for PE professionals, concentrated at established platforms.",
+          "source_url": "https://www.businesswire.com/news/home/20261217243180/en/Advent-Raises-$3.5-Billion-for-Its-First-Dedicated-Mid-Market-Fund",
+          "impact": 1,
+          "date": "2026-12-17",
+          "reason": "A $3.5bn first mid-market close at a major sponsor creates new deal and portfolio work in that segment.",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "product-designer",
+      "items": [
+        {
+          "id": "product-designer-figma-agent-2026-12-15",
+          "headline": "Figma ships nine Figma agent updates in Figma Design, including per-file memory, video attachments, @Figma in comments, model/effort picker and frames-to-prototype",
+          "so_what": "The agent now does more production work inside the design file — building/editing prototypes, applying glass effects, acting on comment feedback and remembering file preferences — so product designers who direct and verify the agent gain speed, while routine canvas production is further automated.",
+          "source_url": "https://forum.figma.com/product-updates-3/9-updates-to-the-figma-agent-61059",
+          "impact": -1,
+          "date": "2026-12-15",
+          "kind": "tool",
+          "reason": "Agent automates part of core prototyping/production work, but the updates are assistive and rolling out gradually, not a full replacement of design judgment.",
+          "task": {
+            "title": "Run one real prototype through the Figma agent: frames-to-prototype, then @Figma on a comment thread, and check the result frame by frame",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "product-designer-ai-hiring-review-2026-12-14",
+          "headline": "Woody 2026 AI Hiring Review: AI mentions in product design job ads jumped from 26.7% in 2025 to 59.7% in 2026 (71.7% of all design/product ads in Q4)",
+          "so_what": "AI fluency is now a hiring requirement, not a bonus, for product designers: the distinct 'AI product designer' role (designing assistants, agents and AI search) is where the senior, best-paid ads sit, with US staff-level ranges around $153k-$253k in the ads cited.",
+          "source_url": "https://automationroles.ai/blog/what-an-ai-product-designer-does-and-pays-2026",
+          "impact": 1,
+          "date": "2026-12-14",
+          "reason": "New demand that rewards adopters: employers are creating and paying for AI product design roles, even though the same data shows no clear pay premium just for listing AI skills.",
+          "task": {
+            "title": "Add one AI-product case to your portfolio: design an assistant/agent flow with approval, trust and recovery states, not just screens",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "product-manager",
+      "items": [
+        {
+          "id": "radar-2026-12-15-product-manager-wi3kxm",
+          "headline": "Vanta — минус 16% штата (>315 человек): CEO прямо связывает часть сокращений с тем, что AI теперь делает большую часть работы по созданию ПО",
+          "so_what": "compliance-платформа Vanta (SOC 2 / ISO, оценка $4,15 млрд) режет 16% штата — по данным PitchBook (штат 1 970+) это >315 человек; компания сама абсолютное число не назвала. Сокращения — через неделю после $400 млн ARR. CEO Christina Cacioppo в записке сотрудникам и блоге: удвоение штата дало пересекающиеся команды по GTM, G&A и EPD (engineering, product, design), выручка на сотрудника пошла вниз; отдельно — AI теперь выполняет большую часть работы по созданию ПО, поэтому нужны меньшие, более сфокусированные инженерные команды. Уходящим — от 12 недель базовой оплаты + неделя за год стажа, 6 мес",
+          "source_url": "",
+          "impact": -1,
+          "date": "2026-12-15",
+          "reason": "риск растёт · TechCrunch (Ivan Mehta), 16.12.2026; подтверждения: CIO Monitor, 16.12.2026; US Layoff Radar, 15–16.12.2026",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "psychologist",
+      "items": [
+        {
+          "id": "psychologist-apa-pulse-ai-2026-12-17",
+          "headline": "Psychologists see patients turn to AI as 46% have no openings: 10 things to know",
+          "so_what": "Becker's December 17 summary of APA's 2026 Licensed Practitioner Pulse Survey (1,083 psychologists) found 46% had no openings for new patients, 63% said a patient's use of AI for mental health came up in treatment, monthly AI use at work rose to 43% (from 11% in 2024, mostly admin/search/writing, only 4% recommended a chatbot), 72% cite lack of AI regulation as top concern and 41% worry AI may make duties obsolete, up from 27% in 2024.",
+          "source_url": "https://www.beckersbehavioralhealth.com/ai-2/psychologists-see-patients-turn-to-ai-as-46-have-no-openings-10-things-to-know/",
+          "impact": -1,
+          "date": "2026-12-17",
+          "reason": "Patients are substituting free AI bots for some therapy while psychologists adopt AI only for admin, creating competitive pressure; unmet demand (46% full) cushions the profession, so net impact is mildly negative.",
+          "task": {
+            "title": "Add a practice policy on discussing patients' AI chatbot use in session and document it",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "quantity-surveyor",
+      "items": []
+    },
+    {
+      "slug": "radiation-therapist",
+      "items": [
+        {
+          "id": "radiation-therapist-sheffield-acp-award-2026-12-17",
+          "headline": "Sheffield radiotherapy team win prestigious national award for exceptional patient care",
+          "so_what": "Sheffield's radiotherapy Advanced Clinical Practitioner team, led by a Principal Therapeutic Radiographer, won the Patient Choice Award for Exceptional Care 2026 at the Society and College of Radiographers Awards. The team established a lower GI late-effects clinic, ACP-led lung cancer clinics including SABR patients, and a six-week head and neck radiotherapy follow-up clinic, and shared a local ACP competency framework nationally.",
+          "source_url": "https://www.sth.nhs.uk/news/2026/12/17/sheffield-radiotherapy-team-win-prestigious-national-award-for-exceptional-patient-care/",
+          "impact": 1,
+          "date": "2026-12-17",
+          "reason": "Therapeutic radiographers are expanding into ACP-led clinics and nationally recognised advanced practice, strengthening the profession's clinical scope.",
+          "task": {
+            "title": "Review Sheffield's ACP competency framework approach and identify one follow-up or late-effects clinic task you could lead in your service",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "radiographer",
+      "items": [
+        {
+          "id": "radiographer-rcr-reporting-statement-2026-12-16",
+          "headline": "RCR issues statement on imaging reporting by radiographers",
+          "so_what": "The UK Royal College of Radiologists issued a position statement that patients are best served when CT and MRI scans are reported by clinical radiologists rather than reporting radiographers, citing member concerns about radiographer reporting of complex imaging for patient safety, diagnostic accuracy and resident training. The Society of Radiographers strongly challenged the statement in related coverage.",
+          "source_url": "https://www.auntminnieeurope.com/clinical-news/ct/news/16581779/rcr-issues-statement-on-imaging-reporting-by-radiographers",
+          "impact": -2,
+          "date": "2026-12-16",
+          "reason": "A national college is formally pushing to pull an established advanced-practice task, CT/MRI reporting, back from radiographers, directly threatening that scope of practice.",
+          "task": {
+            "title": "Document your reporting scope, governance and audit results so your CT/MRI reporting practice is evidenced if it is challenged locally",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "radiographer-tufts-ge-alliance-2026-12-18",
+          "headline": "Caregility Avery AI Nurse, Tufts GE HealthCare Alliance and Daegu Brain Devices | Health Tech 18 Dec 2026",
+          "so_what": "On 17 December Tufts Medicine and GE HealthCare announced a 10-year Care Alliance covering CT, MR, ultrasound, X-ray, interventional imaging and diagnostic cardiology, with initial equipment commissioning in radiology, cardiology, neurology and oncology over the first three years and a standardised equipment and service model. The article notes radiographers train on one console and float to another, so standardisation affects their daily work. No contract value, scanner numbers or waiting-time targets were disclosed.",
+          "source_url": "https://dev.clinkhostels.com/caregility-drive-health-avery-ai-nurse-tufts-ge-healthcare-care-alliance-daegu-brain-devices-health-tech-december-2026/",
+          "impact": 1,
+          "date": "2026-12-18",
+          "reason": "A decade of standardised imaging investment should increase scanner availability and consistency for radiographers, though it also brings single-vendor lock-in.",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "realtor",
+      "items": [
+        {
+          "id": "realtor-pending-sales-record-low-2026-12-17",
+          "headline": "Pending home sales hit a record low in November: NAR index 62.7, down 0.6% month over month and 18.8% year over year (reported Dec 17)",
+          "so_what": "Contract signings — the pipeline that becomes realtors' closed commissions in 1-2 months — fell to the lowest level since the index began in 2001, a third straight record low; Bright MLS's chief economist expects fewer than four million existing-home sales in 2026, the lowest since the mid-1990s, on affordability and ~7.2% November mortgage rates.",
+          "source_url": "https://www.housingwire.com/articles/pending-home-sales-record-low-3/",
+          "impact": -2,
+          "date": "2026-12-17",
+          "reason": "A shrinking transaction pool directly cuts commission opportunities for all agents; NAR notes buyers who do act have more negotiating power, which rewards agents who can work stalled buyers/sellers rather than order-take.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Work your stalled pipeline this week: re-price or re-pitch every listing/buyer paused on affordability with the new 62.7 index and current rate in the conversation"
+          }
+        },
+        {
+          "id": "realtor-photo-disclosure-laws-2026-12-17",
+          "headline": "Disclosure laws for digitally altered listing photos are spreading: California's law requires disclosure plus the unaltered image, Wisconsin's matching law takes effect Jan 1, 2027, and NYC has proposed a rule with fines up to $3,500 (roundup Dec 17)",
+          "so_what": "AI-edited/virtual-staged listing photos are becoming a compliance item, not just a marketing trick: agents will need to disclose edits and keep originals available, with several MLSs already having their own photo rules.",
+          "source_url": "https://www.curatedforagents.com/todays-takes/archive/2026-12-17/",
+          "impact": -1,
+          "date": "2026-12-17",
+          "reason": "Adds legal/compliance risk and process work to a routine marketing task; manageable if the agent adopts disclosure-plus-originals now, before the Jan 1 effective dates.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Switch every active listing to disclose-and-include-original for any digitally altered photo, and check your MLS's own photo rules before the next upload"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "recovery-associate",
+      "items": []
+    },
+    {
+      "slug": "registered-dietitian",
+      "items": [
+        {
+          "id": "registered-dietitian-medically-tailored-meals-2026-12-20",
+          "headline": "Congress Passes Landmark Medically Tailored Meals Legislation, Marking Historic Victory for Food is Medicine Movement",
+          "so_what": "The Senate passed the Health Care Extenders and Improvement Act including the Medically Tailored Home-Delivered Meals pilot, heading to the president's desk. If signed, a six-year Medicare pilot will have hospitals provide medically tailored meals and medical nutrition therapy to people with serious conditions. Meals are designed by Registered Dietitian Nutritionists and patients are assessed by RDNs who create their meal plan.",
+          "source_url": "https://ca.advfn.com/stock-market/stock-news/99936670/congress-passes-landmark-medically-tailored-meals",
+          "impact": 2,
+          "date": "2026-12-20",
+          "reason": "A new Medicare pilot built around RDN-designed meals and RDN assessment creates a new funded demand channel for registered dietitians, pending signature.",
+          "task": {
+            "title": "Prepare to support a medically tailored meals pilot: outline how you would assess eligible patients and design meal plans for diabetes, heart or kidney disease",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "registered-dietitian-parkland-culinary-grant-2026-12-14",
+          "headline": "Parkland Health Receives $3.3 Million Grant for Culinary Medicine Study",
+          "so_what": "Parkland Health announced Dec 14 it was awarded up to $3.3 million from HHS/CMS (initial $1.4 million) for the CAN-DO culinary nutrition and activity programme for Medicare beneficiaries with chronic disease, involving about 4,000 patients. Classes will be led by registered dietitians and community health workers, and leaders describe the work as dietitian-led culinary nutrition interventions that could inform Medicare coverage.",
+          "source_url": "https://dfwfeed.com/parkland-health-receives-3-3-million-grant-for-culinary-medicine-study/",
+          "impact": 2,
+          "date": "2026-12-14",
+          "reason": "A multi-million CMS award explicitly funds dietitian-led intervention and dietitian-led classes, creating funded work and evidence that could expand coverage.",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "registered-nurse",
+      "items": [
+        {
+          "id": "registered-nurse-kaiser-ai-strike-2026-12-19",
+          "headline": "25,000 nurses are about to strike over AI rules that were never written down",
+          "so_what": "About 25,000 registered nurses and nurse practitioners at 22 Kaiser Permanente facilities plan to strike Dec 21-23 over AI protections. The union wants written rules protecting nurse and patient data, limiting nurses' liability for technology, and adding AI safeguards, while tools for scheduling, productivity monitoring, deterioration alerts, chatbots and automated utilisation review are already in use.",
+          "source_url": "https://workflow.tabronmerryhill.com/daily/2026-12-19-kaiser-nurses-ai-protections-strike/",
+          "impact": -2,
+          "date": "2026-12-19",
+          "reason": "AI is already shaping core nursing work and liability sits with the nurse nearest the tool, with no agreed disagreement protocol or data rules in the article.",
+          "task": {
+            "title": "Write your personal AI disagreement protocol: what you do, document and escalate when an alert conflicts with your assessment",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "soc-analyst",
+      "items": [
+        {
+          "id": "soc-analyst-gemini-titanium-secops-2026-12-16",
+          "headline": "Gemini Titanium scores 85.2% on real customer alert benchmarks, 2.3x faster than prior top model",
+          "so_what": "Google's Security Operations team evaluated Gemini Titanium, introduced 16 December 2026, across seven SecOps benchmarks grounded in real customer alerts and simulated incidents, achieving state-of-the-art 85.2% accuracy on real alerts and 79.9% on simulated root-cause analysis, running more than 2.3x faster than the prior top-scoring model. Google is working to bring Titanium into SecOps workflows to triage alerts and resolve multi-step investigations faster, automating a core SOC analyst task.",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "impact": -3,
+          "date": "2026-12-16",
+          "reason": "Frontier model now beats prior tools at alert triage and root-cause analysis, the centre of tier-1/2 SOC work.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Learn AI-assisted alert triage: define which alerts you would still escalate manually and why"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "software-developer",
+      "items": [
+        {
+          "id": "software-developer-go-ai-rule-2026-12-14",
+          "headline": "Go project requires contributors to explain every line of AI-assisted code",
+          "so_what": "On 14 December 2026 the Go team published new expectations for LLM-era contributions: AI tools are allowed, but contributors must self-review and be able to explain every changed line, and must not list AI tools as co-authors. Maintainers may close non-compliant submissions without review and ban repeat offenders, after AI-generated change lists more than doubled while acceptance rates fell.",
+          "source_url": "https://techmadesimple.net/posts/go-says-understand-every-line-of-ai-code-or-face-a-ban",
+          "impact": -1,
+          "date": "2026-12-14",
+          "reason": "Raises the accountability bar for developers using AI coding tools; unreviewed generated code is now explicitly penalised.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Practice explaining every line of an AI-generated diff before submitting it"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "sonographer",
+      "items": [
+        {
+          "id": "sonographer-roanoke-degree-program-2026-12-15",
+          "headline": "Roanoke Higher Education Center teams with Piedmont Virginia and Virginia Western community colleges for sonography degree program",
+          "so_what": "Three institutions announced on Dec 14 (release distributed Dec 15) a partnership bringing Piedmont Virginia's Diagnostic Medical Sonography AAS degree to Roanoke to address a critical regional need for sonographers. Regional postings and positions are higher than the national average for a comparable area, median salary in the region is $88,013, and prospects are expected to stay favourable into the 2030s. The Roanoke cohort launches fall 2027, applications open Feb 1, 2027.",
+          "source_url": "https://www.pvcc.edu/news/2026/12/15/roanoke-higher-education-center-teams-piedmont-virginia-and-virginia-western-community-colleges-sonography-degree-program",
+          "impact": 2,
+          "date": "2026-12-15",
+          "reason": "Institutions are investing in a new training pipeline explicitly because sonographer demand exceeds supply in the region, signalling strong demand for qualified sonographers.",
+          "task": {
+            "title": "Note the new Roanoke cohort timeline and regional clinical partners if you are training, mentoring or hiring sonographers in Virginia",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "speech-language-pathologist",
+      "items": [
+        {
+          "id": "speech-language-pathologist-asha-lameduck-medicare-2026-12-20",
+          "headline": "Lame-Duck Congress Passes Key ASHA Health Priorities",
+          "so_what": "Congress passed the Health Care Extenders and Improvement Act (H.R. 11321) on December 20. Combined provisions increase Medicare payments for outpatient speech-language pathology services by 2.365% through December 31, 2027, partially offsetting anticipated 2027 cuts, and reform Medicare Advantage prior authorization from 2029.",
+          "source_url": "https://www.asha.org/news/2026/lame-duck-congress-passes-key-asha-health-priorities/",
+          "impact": 1,
+          "date": "2026-12-20",
+          "reason": "Payment increase through 2027 partially offsets cuts for SLP outpatient services, a modest positive for revenue and patient access.",
+          "task": {
+            "title": "Verify your 2027 Medicare rates reflect the 2.365% increase through Dec 2027",
+            "points": 3,
+            "checklist_id": null
+          }
+        },
+        {
+          "id": "speech-language-pathologist-asha-medicare-codes-2026-12-16",
+          "headline": "2027 Medicare Part B Final Rule: Coding, Payment, and Policy Analysis",
+          "so_what": "ASHA's December 16 update confirms CMS finalized 10 new SLP treatment CPT codes replacing 92507 from January 1, 2027, plus a new pediatric HCPCS code G0903, while reducing the 2027 conversion factor by 2.31% for most non-APM clinicians and estimating ~5% practice-expense payment reductions for many services. SLPs should anticipate a payment reduction and must relearn billing before January 1.",
+          "source_url": "https://www.asha.org/news/2026/2027-medicare-physician-fee-schedule-final-rule-analysis/",
+          "impact": -2,
+          "date": "2026-12-16",
+          "reason": "Conversion-factor and practice-expense cuts lower payment, and the 92507 replacement adds coding/admin burden and MPPR exposure on five base codes.",
+          "task": {
+            "title": "Map your 92507 sessions to the 10 new SLP treatment CPT codes before Jan 1, 2027",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "supply-chain-analyst",
+      "items": [
+        {
+          "id": "supply-chain-analyst-manhattan-fragmented-ai-2026-12-15",
+          "headline": "Manhattan Associates Finds Fragmented Supply Chains Are Quietly Capping What AI Can Deliver",
+          "so_what": "Manhattan Associates' December 15 report (Vanson Bourne, 1,545 supply chain leaders) found 80% say their operating model makes responding to disruption difficult, only 41% can link supply chain performance to business outcomes, 95% trust agentic AI for operational decisions but only 37% allow it to adjust priorities in real time and only 18% have it fully embedded. Analyst work shifts toward unifying data, linking metrics to outcomes and governing AI agents.",
+          "source_url": "https://www.aetoswire.com/en/news/1512202659793",
+          "impact": -1,
+          "date": "2026-12-15",
+          "reason": "Agentic AI is trusted to take over routine prioritisation/trade-off analysis, a core analyst task, but low embedding and data/governance gaps keep humans in oversight roles for now.",
+          "task": {
+            "title": "Map one fragmented data source in your chain and propose how it would link to a business outcome metric",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    },
+    {
+      "slug": "teacher",
+      "items": []
+    },
+    {
+      "slug": "telemarketers",
+      "items": []
+    },
+    {
+      "slug": "translator",
+      "items": [
+        {
+          "id": "translator-ai-training-listings-2026-12-20",
+          "headline": "AI-training translation work counted Dec 20-21: 76 US-open translation/localization/linguist listings (869 worldwide), median listed start $50/hr in the US subset",
+          "so_what": "The work AI labs are actually paying translators for is judging which machine translation reads naturally, fixing model errors and adapting text by country — i.e. post-editing and model training, not straight human translation; OneForma alone lists 301 such projects, Mercor's median start is $40/hr.",
+          "source_url": "https://humanswanted.io/projects/for/translation",
+          "impact": -1,
+          "date": "2026-12-20",
+          "reason": "Real paid demand exists, but it is demand to train/check the systems replacing routine translation, at platform-set rates; certified/legal and live interpreting work is not what these listings buy.",
+          "task": {
+            "checklist_id": null,
+            "points": 3,
+            "title": "Reposition one service line as MT post-editing / AI-output evaluation with a per-word or hourly rate card, and apply to one of the listed platforms to test real assignment volume"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "truck-driver",
+      "items": []
+    }
+  ]
+}

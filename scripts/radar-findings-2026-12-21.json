@@ -1,0 +1,61 @@
+{
+  "cycle_date": "2026-12-21",
+  "source": "radar-log-to-findings (daily Market Radar log)",
+  "professions": [
+    {
+      "slug": "graphic-designer",
+      "items": [
+        {
+          "id": "radar-2026-12-15-graphic-designer-wi3kxm",
+          "date": "2026-12-15",
+          "headline": "Vanta — минус 16% штата (>315 человек): CEO прямо связывает часть сокращений с тем, что AI теперь делает большую часть работы по созданию ПО",
+          "so_what": "compliance-платформа Vanta (SOC 2 / ISO, оценка $4,15 млрд) режет 16% штата — по данным PitchBook (штат 1 970+) это >315 человек; компания сама абсолютное число не назвала. Сокращения — через неделю после $400 млн ARR. CEO Christina Cacioppo в записке сотрудникам и блоге: удвоение штата дало пересекающиеся команды по GTM, G&A и EPD (engineering, product, design), выручка на сотрудника пошла вниз; отдельно — AI теперь выполняет большую часть работы по созданию ПО, поэтому нужны меньшие, более сфокусированные инженерные команды. Уходящим — от 12 недель базовой оплаты + неделя за год стажа, 6 мес",
+          "source_url": "",
+          "impact": 0,
+          "reason": "риск растёт · TechCrunch (Ivan Mehta), 16.12.2026; подтверждения: CIO Monitor, 16.12.2026; US Layoff Radar, 15–16.12.2026",
+          "task": null
+        },
+        {
+          "id": "radar-2026-12-16-graphic-designer-1dulsai",
+          "date": "2026-12-16",
+          "headline": "Meta — Muse Video 2 и Muse Image 2: видео до 30 секунд с нативным звуком, публичный API $0,08/сек и $0,01/картинка",
+          "so_what": "Muse Video 2 генерирует и редактирует клипы 4–30 сек (720p) с синхронизированным звуком, склеивает мультисценные истории, расширяет клипы; Muse Image 2 — генерация и редактирование изображений. Доступны в приложении Muse и через Meta Model API, раскатка в Instagram, Edits, WhatsApp, Messenger. Цена API: видео $0,08 за секунду входа и выхода, изображение $0,01.",
+          "source_url": "",
+          "impact": 0,
+          "reason": "риск растёт / возможность для использующих · Meta Newsroom, 16.12.2026; The Threshold / All About Muse, 16–17.12.2026 (цена API, 1-е место Muse Video 2 на Arena text-to-video в день запуска)",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "product-manager",
+      "items": [
+        {
+          "id": "radar-2026-12-15-product-manager-wi3kxm",
+          "date": "2026-12-15",
+          "headline": "Vanta — минус 16% штата (>315 человек): CEO прямо связывает часть сокращений с тем, что AI теперь делает большую часть работы по созданию ПО",
+          "so_what": "compliance-платформа Vanta (SOC 2 / ISO, оценка $4,15 млрд) режет 16% штата — по данным PitchBook (штат 1 970+) это >315 человек; компания сама абсолютное число не назвала. Сокращения — через неделю после $400 млн ARR. CEO Christina Cacioppo в записке сотрудникам и блоге: удвоение штата дало пересекающиеся команды по GTM, G&A и EPD (engineering, product, design), выручка на сотрудника пошла вниз; отдельно — AI теперь выполняет большую часть работы по созданию ПО, поэтому нужны меньшие, более сфокусированные инженерные команды. Уходящим — от 12 недель базовой оплаты + неделя за год стажа, 6 мес",
+          "source_url": "",
+          "impact": 0,
+          "reason": "риск растёт · TechCrunch (Ivan Mehta), 16.12.2026; подтверждения: CIO Monitor, 16.12.2026; US Layoff Radar, 15–16.12.2026",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "bookkeeper",
+      "items": [
+        {
+          "id": "radar-2026-12-15-bookkeeper-1ql7wcf",
+          "date": "2026-12-15",
+          "headline": "Goldman Sachs — переоценка AI-тормоза найма: ~5 000 мест в месяц вместо 16 000 в апреле; канцелярские роли — самые заменяемые, но AI там приняли только ~25%",
+          "so_what": "Goldman перестроил методику (LLM оценила ~20 000 задач базы O*NET по ускоряемости AI) и снизил оценку текущего тормоза роста payrolls с ~16 000 (апрель) до ~5 000 в месяц, эффект на безработицу — нейтральный; воздействие идёт через замедление найма, а не увольнения. Самые подверженные замещению отрасли: business support, software publishers, computer systems design, data processing/hosting, accounting and payroll services, insurance carriers, office administrative services. При этом внедрение в administrative support и clerical — только ~25% при самых высоких баллах заменяемости (в augmentable",
+          "source_url": "",
+          "impact": 0,
+          "reason": "риск растёт (отложенно) / контр-сигнал по текущей цифре · Goldman Sachs, research note экономиста Abhay Duggirala, 15.12.2026; Fortune, 16.12.2026 (пересказы: CFO Observer, Longbridge, 16.12.2026)",
+          "task": null
+        }
+      ]
+    }
+  ]
+}
