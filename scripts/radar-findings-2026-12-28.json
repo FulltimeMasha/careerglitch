@@ -1,0 +1,70 @@
+{
+  "cycle_date": "2026-12-28",
+  "source": "radar-log-to-findings (daily Market Radar log)",
+  "professions": [
+    {
+      "slug": "graphic-designer",
+      "items": [
+        {
+          "id": "radar-2026-12-24-graphic-designer-1rowksb",
+          "date": "2026-12-24",
+          "headline": "Tencent — открытые веса Hy4.1 Flash: computer use 74,9% на OSWorld 2.1 при API-цене $0,07 / $0,281 за 1M токенов",
+          "so_what": "220 млрд параметров суммарно (~12 млрд активных на токен), контекст 1M, веса BF16 (~440 GB) и INT4 (~215 GB), serving-рецепты — 8 GPU; лицензия Tencent Hy License (MaaS выше $50 млн выручки / 100 млн MAU — отдельное разрешение). OSWorld 2.1 (управление десктопом) — 74,9%, +6,8 п.п. к Hy4 Flash — цифра Tencent в собственном WorkBuddy harness, независимого воспроизведения нет; независимое подтверждение роста — Arena.ai (24.12): Agent Arena Index 1 106, #7 среди открытых моделей, +49 баллов к Hy4 Flash. Фокус обучения — офисные документы, таблицы, слайды, фронтенд и computer use (web-навигация, ф",
+          "source_url": "",
+          "impact": 0,
+          "reason": "риск растёт / возможность для внедренцев · Tencent Hunyuan (веса на Hugging Face / ModelScope / AtomGit, 24.12.2026); Neural Brew, 24.12.2026; Finlume, 25.12.2026; Meerkat Updates, 24.12.2026",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "bookkeeper",
+      "items": [
+        {
+          "id": "radar-2026-12-24-bookkeeper-18prxt7",
+          "date": "2026-12-24",
+          "headline": "Белый дом — президентский меморандум против офшоринга white-collar jobs: оценка за 45 дней, procurement-обзор за 90 дней, пример — Kroger",
+          "so_what": "свежее — НЕ план Kroger (он из октября, в логе с 21.11; заморозка PERM DOL — сигнал сводки 10.12), а эскалация на президентский уровень. Меморандум сам ничего не запрещает: (1) председатель CEA с Commerce и Labor за 45 дней (~07.02.2027) даёт оценку масштаба, причин и потерь занятости/зарплат от офшоринга white-collar jobs, с разбивкой по отраслям и профессиям; (2) за 90 дней (~24.03.2027) — обзор, можно ли полномочиями по Federal Property and Administrative Services Act 1949 сдерживать/запрещать офшоринг у федеральных подрядчиков и субподрядчиков, с рекомендациями вплоть до Executive Order. Т",
+          "source_url": "",
+          "impact": 0,
+          "reason": "неопределённость растёт сейчас / возможность растёт потенциально (если procurement-рычаг применят — US-based роли у подрядчиков получат защиту; пока это только изучение, запрета нет) · The White House, Presidential Memorandum «Protecting American Workers from the Corporate Offshoring of White-Collar Jobs», 24.12.2026; Fact Sheet, White House, 24.12.2026; подтверждение: Newsweek через AOL, 24.12.2026; TSN, 24.12.2026",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "realtor",
+      "items": [
+        {
+          "id": "radar-2026-12-24-realtor-18prxt7",
+          "date": "2026-12-24",
+          "headline": "Белый дом — президентский меморандум против офшоринга white-collar jobs: оценка за 45 дней, procurement-обзор за 90 дней, пример — Kroger",
+          "so_what": "свежее — НЕ план Kroger (он из октября, в логе с 21.11; заморозка PERM DOL — сигнал сводки 10.12), а эскалация на президентский уровень. Меморандум сам ничего не запрещает: (1) председатель CEA с Commerce и Labor за 45 дней (~07.02.2027) даёт оценку масштаба, причин и потерь занятости/зарплат от офшоринга white-collar jobs, с разбивкой по отраслям и профессиям; (2) за 90 дней (~24.03.2027) — обзор, можно ли полномочиями по Federal Property and Administrative Services Act 1949 сдерживать/запрещать офшоринг у федеральных подрядчиков и субподрядчиков, с рекомендациями вплоть до Executive Order. Т",
+          "source_url": "",
+          "impact": 0,
+          "reason": "неопределённость растёт сейчас / возможность растёт потенциально (если procurement-рычаг применят — US-based роли у подрядчиков получат защиту; пока это только изучение, запрета нет) · The White House, Presidential Memorandum «Protecting American Workers from the Corporate Offshoring of White-Collar Jobs», 24.12.2026; Fact Sheet, White House, 24.12.2026; подтверждение: Newsweek через AOL, 24.12.2026; TSN, 24.12.2026",
+          "task": null
+        }
+      ]
+    },
+    {
+      "slug": "product-manager",
+      "items": [
+        {
+          "id": "radar-2026-12-26-product-manager-g77ok5",
+          "date": "2026-12-26",
+          "headline": "Hiring Tempo (срез на 26.12) — открытые вакансии −4,9% за 3 месяца у tech-панели, remote — только 10,5%, на 1 product-вакансию ~14 engineering",
+          "so_what": "фиксированная панель 422 компаний (читаются ежедневно с 20.09.2026, перекос в tech): ~35 100 открытых вакансий в первую неделю → ~33 400 на неделе по 26.12, −4,9%; ~220 компаний сократили список, ~170 — нарастили (медленный широкий спад, не один работодатель). Широкая панель 960 компаний с 01.12: −0,9% за 4 недели — картина спокойнее. Внутри панели: hardware/robotics компании +24% открытых вакансий (~4 600 → ~5 700; Lucid Motors, Pure Storage, Skydio), AI-компании почти flat (~5 500 → ~5 400), Anthropic ~620 → ~730, Cloudflare ~375 → ~535, Cognition ~100 → ~185. Срез 26.12 по 4 907 компаниям: ",
+          "source_url": "",
+          "impact": -1,
+          "reason": "риск растёт для product/remote-ожиданий / возможность для hardware · Hiring Tempo, «The State of Hiring: Seven Things 310,000 Open Jobs Show», 26.12.2026 (данные со страниц карьеры самих компаний)",
+          "task": {
+            "title": "Shift your application list toward hardware/robotics and AI-infrastructure companies that are still hiring, and expect fewer remote PM roles",
+            "points": 3,
+            "checklist_id": null
+          }
+        }
+      ]
+    }
+  ]
+}

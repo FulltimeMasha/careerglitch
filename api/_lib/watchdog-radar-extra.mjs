@@ -4087,5 +4087,697 @@ export const RADAR_EXTRA_ITEMS = [
     "source_url": "https://humanswanted.io/projects/for/translation",
     "impact": -1,
     "date": "2026-12-20"
+  },
+  {
+    "id": "acca-human-judgment-ai-agents-finance-2026-12-22",
+    "match": [
+      "acca"
+    ],
+    "headline": "Human judgment must lead as AI agents enter finance, ACCA report says",
+    "so_what": "ACCA's new report 'The agentic shift' says AI agents are moving from answering questions to executing actions inside finance systems, with reliability and internal controls now the main limits; ACCA stresses a named person must answer for agent output and recommends starting with frequent, easily reversed tasks. Half of surveyed African finance professionals already use AI regularly, and concern about its impact rose to 50%.",
+    "source_url": "https://vantisq.com/technology/latest/human-judgment-must-lead-as-ai-agents-move-into-finance-acca-warns",
+    "impact": -1,
+    "date": "2026-12-22"
+  },
+  {
+    "id": "actuary-week-in-review-longevity-ai-governance-2026-12-25",
+    "match": [
+      "actuary"
+    ],
+    "headline": "Actuarial Week in Review: December 21 to December 25, 2026",
+    "so_what": "Over $40 billion of longevity exposure changed hands in one week (SCOR/Japan Post, PartnerRe, Shell pension swaps), while CAS and SOA formally planted flags on AI governance for actuarial work. Longevity and pension de-risking work is expanding, but reinsurers absorbing it need more sophisticated mortality-improvement and basis-risk modelling, including recalibration for Japanese populations.",
+    "source_url": "https://actuary.info/insights/week-in-review-2026-12-21",
+    "impact": 1,
+    "date": "2026-12-25"
+  },
+  {
+    "id": "ai-engineer-pymilvus-credential-stealer-2026-12-22",
+    "match": [
+      "ai engineer"
+    ],
+    "headline": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+    "so_what": "PyMilvus 3.0.6, live for about 30 minutes on Dec 22, shipped a credential stealer aimed at cloud credentials and AI developer tools including Claude Code and Gemini CLI; a bug in the stealer prevented exfiltration. AI engineers' own toolchains are now a target.",
+    "source_url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "impact": -1,
+    "date": "2026-12-22"
+  },
+  {
+    "id": "ai-security-ivanti-storm-3429-2026-12-22",
+    "match": [
+      "ai security"
+    ],
+    "headline": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "so_what": "Microsoft says an AI-assisted campaign (Storm-3429, using AI-driven tooling including ARTEX and an agentic offensive framework) used stolen Ivanti application credentials to access Microsoft Graph, search mailboxes and establish persistence since Dec 19; Ivanti's Dec 22 update says all shared ITSM credentials should be considered compromised.",
+    "source_url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "impact": 1,
+    "date": "2026-12-22"
+  },
+  {
+    "id": "architect-riba-house-of-year-2026-12-24",
+    "match": [
+      "architect"
+    ],
+    "headline": "Home built from rammed earth named RIBA House of the Year 2026",
+    "so_what": "e-architect, in its 24 December 2026 entry, reports Rammed Earth House by Tuckey Design Studio — a contemporary country house built from earth sourced on the site itself — has been announced the winner of RIBA House of the Year 2026. The top UK house prize going to a no-cement, site-earth design signals client and jury appetite for low-carbon natural materials.",
+    "source_url": "https://www.e-architect.com/england/english-architecture-news",
+    "impact": 1,
+    "date": "2026-12-24"
+  },
+  {
+    "id": "asset-management-etf-flows-103-new-funds-2026-12-28",
+    "match": [
+      "asset management"
+    ],
+    "headline": "Asset Gathering Brief — December 28, 2026 — 103 new funds crowded December’s shelf",
+    "so_what": "US ETFs took in a net $46.2B in the week to December 24 while $81.70B left mutual funds in a single week, and 103 new ETFs and conversions launched in December alone, including State Street funds on December 23. Asset managers face accelerating wrapper migration to ETFs and peak shelf congestion, with money concentrating in broad core and equal-weight products while thematic trades bleed.",
+    "source_url": "https://leadlagmedia.com/issuer-brief-2026-12-28/",
+    "impact": -1,
+    "date": "2026-12-28"
+  },
+  {
+    "id": "auditor-hub-group-ey-declines-reappointment-2026-12-27",
+    "match": [
+      "auditor"
+    ],
+    "headline": "Hub Group auditor EY declines reappointment; Nasdaq deadline Jan. 29",
+    "so_what": "EY told Hub Group on December 17 it will not stand for reappointment, citing governance concerns and an ongoing restatement investigation; BDO was approved on December 22, and Hub Group expects to conclude its internal controls were not effective for 2023-2025. Auditors are visibly willing to walk away from troubled clients, which raises the risk bar for accepting restatement work.",
+    "source_url": "https://haulerdaily.com/2026/12/hub-group-stock-sinks-20-as-auditor-ey-exits-amid-accounting-turmoil/",
+    "impact": -1,
+    "date": "2026-12-27"
+  },
+  {
+    "id": "bookkeeper-furever-data-interpretation-2026-12-22",
+    "match": [
+      "bookkeeper",
+      "bookkeeping",
+      "accountant",
+      "accounting"
+    ],
+    "headline": "Furever Bookkeeping Pivots Advisory Role to 'Data Interpretation' as Business Owners Struggle with AI Overload",
+    "so_what": "Furever Bookkeeping (Bethesda, MD) announced December 22 it is pivoting its Virtual CFO division from financial reporting to 'Strategic Data Interpretation': AI now builds dashboards and reports in seconds, but owners cannot tell whether they rest on clean books, so the firm sells human validation of AI forecasts, anomaly-spotting and go/no-go decision support. For bookkeepers, report generation is commoditised; the paid layer is clean data plus interpretation.",
+    "source_url": "https://www.einpresswire.com/article-print/962602776/furever-bookkeeping-pivots-advisory-role-to-data-interpretation-as-business-owners-struggle-with-ai-overload",
+    "impact": -1,
+    "date": "2026-12-22"
+  },
+  {
+    "id": "radar-2026-12-24-bookkeeper-18prxt7",
+    "match": [
+      "bookkeeper",
+      "bookkeeping",
+      "accountant",
+      "accounting"
+    ],
+    "headline": "Белый дом — президентский меморандум против офшоринга white-collar jobs: оценка за 45 дней, procurement-обзор за 90 дней, пример — Kroger",
+    "so_what": "свежее — НЕ план Kroger (он из октября, в логе с 21.11; заморозка PERM DOL — сигнал сводки 10.12), а эскалация на президентский уровень. Меморандум сам ничего не запрещает: (1) председатель CEA с Commerce и Labor за 45 дней (~07.02.2027) даёт оценку масштаба, причин и потерь занятости/зарплат от офшоринга white-collar jobs, с разбивкой по отраслям и профессиям; (2) за 90 дней (~24.03.2027) — обзор, можно ли полномочиями по Federal Property and Administrative Services Act 1949 сдерживать/запрещать офшоринг у федеральных подрядчиков и субподрядчиков, с рекомендациями вплоть до Executive Order. Т",
+    "source_url": "",
+    "impact": 0,
+    "date": "2026-12-24"
+  },
+  {
+    "id": "brand-strategist-strategist-is-back-2026-12-24",
+    "match": [
+      "brand strategist"
+    ],
+    "headline": "Content Got Free. Judgment Didn't. That's Why the Strategist Is Back.",
+    "so_what": "Published December 24, the piece reports Creative Boom's year-end wrap calling 2026 'the year of the strategist', with senior strategy appointments at Stitchy, Thirst, Iris, Brandpie, Tommy, CAVE and House of Communication UK, as clients drowning in AI output pay for judgment instead of volume. Demand is shifting from production to strategists who can kill 139 of 140 options and defend the one left.",
+    "source_url": "https://www.boomhauscreative.com/notes/content-got-free-judgment-didnt-thats-why-the-strategist-is-back",
+    "impact": 2,
+    "date": "2026-12-24"
+  },
+  {
+    "id": "bureaucrat-japan-gennai-agents-2026-12-25",
+    "match": [
+      "bureaucrat"
+    ],
+    "headline": "Japan's civil servants now use AI agents more than chat",
+    "so_what": "Announced by Japan's Digital Agency on December 25: in the week of December 14, the Agent Chat function of Gennai, the government AI platform used by ~180,000 officials, ran ~46,720 times per weekday against 40,505 chat requests — agents that search, analyse data and produce Word, Excel and PowerPoint files now do more government work than chat assistants, across 28 national agencies. The same day, a draft guideline proposed limits on what agents may do alone.",
+    "source_url": "https://aiciety.net/japan-gennai-government-ai-agents-overtake-chat-guideline-agent-rules/",
+    "impact": -2,
+    "date": "2026-12-25"
+  },
+  {
+    "id": "cloud-engineer-zerotier-controller-keys-2026-12-26",
+    "match": [
+      "cloud engineer"
+    ],
+    "headline": "ZeroTier Tells Users to Rebuild Their Private Networks After an Intruder May Have Reached Its Controller Keys",
+    "so_what": "ZeroTier disclosed on Dec 24 that an intruder (Dec 18–22) may have reached hosted controller keys that decide which devices can join customer networks; the only clean fix is recreating every hosted network on new keys and migrating devices one by one, plus resetting MFA.",
+    "source_url": "https://chipcurrent.khafi.net/zerotier-rebuild-private-networks-intruder-controller-keys-breach/",
+    "impact": 1,
+    "date": "2026-12-26"
+  },
+  {
+    "id": "cloud-security-ivanti-storm-3429-2026-12-22",
+    "match": [
+      "cloud security"
+    ],
+    "headline": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "so_what": "Stolen vendor-held integration secrets were used for app-only sign-ins into customers' Entra ID tenants, bypassing user MFA — vendor-held cloud credentials are the weak point, and rotating the original secret alone does not evict the actor, who planted new credentials.",
+    "source_url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "impact": 1,
+    "date": "2026-12-22"
+  },
+  {
+    "id": "cloud-security-engineer-zerotier-controller-keys-2026-12-26",
+    "match": [
+      "cloud security engineer"
+    ],
+    "headline": "ZeroTier Tells Users to Rebuild Their Private Networks After an Intruder May Have Reached Its Controller Keys",
+    "so_what": "A control-plane key compromise that cannot be proven or disproven forces a full trust rebuild — password resets do not help because existing networks stay tied to the old controller keys. A clear case study in control-plane key management for cloud security engineers.",
+    "source_url": "https://chipcurrent.khafi.net/zerotier-rebuild-private-networks-intruder-controller-keys-breach/",
+    "impact": 1,
+    "date": "2026-12-26"
+  },
+  {
+    "id": "cyber-security-papercut-ai-attacks-2026-12-24",
+    "match": [
+      "cyber security"
+    ],
+    "headline": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "so_what": "Same incident as for cybersecurity: AI-generated exploit chains are being used against internet-facing print-management servers before any patch exists, timed for thin holiday staffing.",
+    "source_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "impact": 1,
+    "date": "2026-12-24"
+  },
+  {
+    "id": "cybersecurity-papercut-ai-attacks-2026-12-24",
+    "match": [
+      "cybersecurity"
+    ],
+    "headline": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "so_what": "PaperCut warns of active, targeted exploitation of zero-day chains in internet-facing NG/MF servers via AI-generated multi-step attacks, with fixes only arriving Dec 28 (26.0.8 / 25.0.15) and no backport for v24 or earlier — defenders must isolate servers and hunt for compromise over the holidays.",
+    "source_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "impact": 1,
+    "date": "2026-12-24"
+  },
+  {
+    "id": "data-analyst-analytics-job-market-report-2026-12-28",
+    "match": [
+      "data analyst"
+    ],
+    "headline": "2026 Analytics Engineering Job Market Report",
+    "so_what": "Published Dec 28: of 38,405 tracked open postings, 185 are data analyst roles (11.3% of data jobs) with a median listed pay of $168,550; Python (72.3%) and SQL (53.8%) dominate the skill demands analysts are hired against.",
+    "source_url": "https://www.analyticsengineering.com/market/reports/2026-analytics-engineering-job-market",
+    "impact": 1,
+    "date": "2026-12-28"
+  },
+  {
+    "id": "data-engineer-pymilvus-credential-stealer-2026-12-22",
+    "match": [
+      "data engineer"
+    ],
+    "headline": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+    "so_what": "The compromised package is the official Python SDK for the Milvus vector database, published through its own release pipeline via PyPI Trusted Publishing — pipeline and dependency hygiene for vector-data stacks is directly implicated.",
+    "source_url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "impact": -1,
+    "date": "2026-12-22"
+  },
+  {
+    "id": "digital-marketer-gemini-pause-ads-2026-12-23",
+    "match": [
+      "digital marketer"
+    ],
+    "headline": "Gemini can pause Google Ads campaigns and change budgets",
+    "so_what": "Per the 27 Dec digest (reporting Search Engine Journal, 23 Dec), Google's Gemini assistant can now pause/resume campaigns and adjust daily budgets in eligible Google Ads accounts after user confirmation. Routine campaign management — a core digital-marketer task — is moving into a chat window, and any stale login with edit access can now change budgets.",
+    "source_url": "https://muhammadaliabbasi.com/news/marketing-news-digest-december-27-2026/",
+    "impact": -2,
+    "date": "2026-12-23",
+    "kind": "tool"
+  },
+  {
+    "id": "digital-marketer-ads-look-ai-made-2026-12-27",
+    "match": [
+      "digital marketer"
+    ],
+    "headline": "Small firms make ads with AI, but 74% lose interest if it looks AI-made",
+    "so_what": "The Next Web reported on December 27 (cited in the opened 28 Dec roundup) that in a Canva/Harris Poll survey of 2,827 people, 74% of consumers lose interest in brands that feel overly AI-generated and 79% are drawn to handcrafted, human content. Marketers who ship raw AI creative risk losing the audience the automation was meant to win.",
+    "source_url": "https://percengage.com/blog/this-week-in-ai-marketing-2026-12-28",
+    "impact": 1,
+    "date": "2026-12-27"
+  },
+  {
+    "id": "doctor-ai-scribe-surprise-bills-2026-12-27",
+    "match": [
+      "doctor"
+    ],
+    "headline": "AI scribe notes turn two free checkups into surprise bills, report finds",
+    "so_what": "KFF Health News (Dec 26, reported in this Dec 27 briefing) found two patients billed as sick visits — $700+ and $324 — after AI scribes recorded side remarks at no-cost annual wellness visits, including a prenatal test that never happened. Scribes capture everything and can 'extend' visits with diagnoses never given, and the signed note is what the billing pipeline reads.",
+    "source_url": "https://physicianintheloop.org/posts/2026-12-27/#item-3",
+    "impact": -1,
+    "date": "2026-12-27"
+  },
+  {
+    "id": "economist-levanon-ai-reshaping-office-jobs-2026-12-24",
+    "match": [
+      "economist"
+    ],
+    "headline": "Gad Levanon says AI is already reshaping office jobs",
+    "so_what": "Labor economist Gad Levanon argues the economics profession was slow to recognise AI's job impact and still understates it, criticising reliance on a single 2023 AI-exposure score that does not distinguish AI that helps workers from AI that replaces them. Finance, insurance, information and professional services employment sits 1.5 million below its 2005-2019 trend, which he attributes largely to AI and expectations of it.",
+    "source_url": "https://cronkite.online/economy/economist-gad-levanon-says-ai-is-already-cutting-office-jobs/",
+    "impact": -1,
+    "date": "2026-12-24"
+  },
+  {
+    "id": "electrician-ai-bots-as-built-2026-12-26",
+    "match": [
+      "electrician"
+    ],
+    "headline": "Draft utility as built drawings with AI bots that check work",
+    "so_what": "A Connecticut electrician reported on Dec 23 that AI bots drafted a utility as-built one-line drawing and checked wire sizes, code rules and permit details against job notes, turning a days-long drafting job into a same-day PDF after he confirmed two field details. The licensed electrician still had to approve it before it went to the utility.",
+    "source_url": "https://aibusinessplays.com/plays/electrician-ai-bots-utility-as-built-drawing-days-to-same-day/",
+    "impact": -1,
+    "date": "2026-12-26"
+  },
+  {
+    "id": "engineer-fusion-test-rig-rotherham-2026-12-28",
+    "match": [
+      "engineer"
+    ],
+    "headline": "A fusion test rig comes to Rotherham",
+    "so_what": "Born to Engineer, in 'Engineering in the News: 28 December 2026', reports the UK Atomic Energy Authority has £5 million for two new rigs at Rotherham: HALO, a 125 kW laser to recreate extreme heat fusion parts must survive, and FORT to develop robots to maintain fusion plants where people cannot safely go. The page lists laser and materials engineer and robotics engineer as the associated jobs.",
+    "source_url": "https://www.borntoengineer.com/tutor-packs/engineering-in-the-news-2026-12-28",
+    "impact": 1,
+    "date": "2026-12-28"
+  },
+  {
+    "id": "finance-human-judgment-ai-agents-acca-2026-12-22",
+    "match": [
+      "finance"
+    ],
+    "headline": "Human judgment must lead as AI agents enter finance, ACCA report says",
+    "so_what": "The ACCA report says finance teams deploying agentic AI safely must apply existing controls — authorisation, segregation of duties, evidence trails and human review — before automating complex workflows, because in accounting an agent that gets most of a task right is still wrong. Finance roles shift toward controlling and checking agents rather than doing every task by hand.",
+    "source_url": "https://vantisq.com/technology/latest/human-judgment-must-lead-as-ai-agents-move-into-finance-acca-warns",
+    "impact": -1,
+    "date": "2026-12-22"
+  },
+  {
+    "id": "financial-analyst-levanon-ai-junior-hiring-2026-12-24",
+    "match": [
+      "financial analyst"
+    ],
+    "headline": "Gad Levanon says AI is already reshaping office jobs",
+    "so_what": "Levanon's mechanism runs through hiring: if a company expects AI to handle much of the routine work junior analysts would do, it hires fewer of them, so the effect shows up as missing entry-level roles rather than layoffs. Stanford data cited in the piece puts employment of 22-to-25-year-olds in AI-exposed jobs about 19% below comparable peers.",
+    "source_url": "https://cronkite.online/economy/economist-gad-levanon-says-ai-is-already-cutting-office-jobs/",
+    "impact": -2,
+    "date": "2026-12-24"
+  },
+  {
+    "id": "firefighter-skydio-drone-coffeyville-2026-12-27",
+    "match": [
+      "firefighter"
+    ],
+    "headline": "Skydio Drone Showed Kansas Fire While Crews Were Still Driving",
+    "so_what": "DroneXL, dated December 27, 2026, reports a remotely launched Skydio drone showed a working fire in Coffeyville, Kansas on December 22 while crews were still en route, with dispatchers relaying what the footage showed. The department calls the drone-as-first-responder setup an additional tool to assess an incident and plan the response before arriving.",
+    "source_url": "https://dronexl.co/2026/12/27/coffeyville-kansas-skydio-x10-drone-fire-video/",
+    "impact": 1,
+    "date": "2026-12-27"
+  },
+  {
+    "id": "firefighter-ibis2-drone-tests-2026-12-28",
+    "match": [
+      "firefighter"
+    ],
+    "headline": "Sendai and Kumamoto will test a small drone for collapsed buildings",
+    "so_what": "The article reports Liberaware said on December 25 that its compact IBIS2 indoor drone was selected for tests by the fire departments of Sendai and Kumamoto under a Fire and Disaster Management Agency program, to collect information inside collapsed or hard-to-enter buildings. The evaluation is scheduled to run until November 2027, with results to be shared with fire departments nationwide if useful.",
+    "source_url": "https://repravda.com/en/issues/2026-12-28/articles/liberaware-ibis2-sendai-kumamoto-fdma-trials/",
+    "impact": 1,
+    "date": "2026-12-28"
+  },
+  {
+    "id": "fp-a-analyst-sap-pigment-autonomous-planning-2026-12-26",
+    "match": [
+      "fp a analyst"
+    ],
+    "headline": "Data Analytics Watch: December 26, 2026 — SAP-Pigment Deal Exposes the Next AI Analytics Battle",
+    "so_what": "SAP entered exclusive negotiations to acquire Pigment, the AI-powered planning platform used by Anthropic, Uber, Unilever and others, explicitly to create 'autonomous planning' where agents handle most planning work while humans set direction, with closing expected in H1 2027. Pigment would become SAP's enterprise planning platform of choice, tying scenario modelling directly into execution systems.",
+    "source_url": "https://www.thecodew.com/2026/12/data-analytics-watch-december-26-2026.html",
+    "impact": -2,
+    "date": "2026-12-26"
+  },
+  {
+    "id": "graphic-designer-gamma-brand-kit-2026-12-23",
+    "match": [
+      "graphic designer",
+      "designer",
+      "design"
+    ],
+    "headline": "New on December 23, 2026: Gamma can build a brand kit from your website, and the agent can save a repeat job as a skill",
+    "so_what": "Gamma's December 23 update pulls colors, fonts, logos and imagery from a website into a brand board, then builds on-brand templates and decks, and lets the agent save repeat jobs as skills. Brand-kit setup and routine deck design — core paid graphic-design work — are now one-click in a $9/month tool.",
+    "source_url": "https://aitooltier.com/tools/gamma",
+    "impact": -2,
+    "date": "2026-12-23",
+    "kind": "tool"
+  },
+  {
+    "id": "radar-2026-12-24-graphic-designer-1rowksb",
+    "match": [
+      "graphic designer",
+      "designer",
+      "design"
+    ],
+    "headline": "Tencent — открытые веса Hy4.1 Flash: computer use 74,9% на OSWorld 2.1 при API-цене $0,07 / $0,281 за 1M токенов",
+    "so_what": "220 млрд параметров суммарно (~12 млрд активных на токен), контекст 1M, веса BF16 (~440 GB) и INT4 (~215 GB), serving-рецепты — 8 GPU; лицензия Tencent Hy License (MaaS выше $50 млн выручки / 100 млн MAU — отдельное разрешение). OSWorld 2.1 (управление десктопом) — 74,9%, +6,8 п.п. к Hy4 Flash — цифра Tencent в собственном WorkBuddy harness, независимого воспроизведения нет; независимое подтверждение роста — Arena.ai (24.12): Agent Arena Index 1 106, #7 среди открытых моделей, +49 баллов к Hy4 Flash. Фокус обучения — офисные документы, таблицы, слайды, фронтенд и computer use (web-навигация, ф",
+    "source_url": "",
+    "impact": 0,
+    "date": "2026-12-24"
+  },
+  {
+    "id": "hvac-technician-california-remote-inspection-2026-12-25",
+    "match": [
+      "hvac technician"
+    ],
+    "headline": "California remote virtual inspection and heat pump permitting laws take effect Jan. 1",
+    "so_what": "HVAC Signal, dated December 25, 2026, reports California's Remote Virtual Inspection Act (AB 1738) takes effect Jan. 1, requiring larger cities and counties to offer remote inspections for residential heat pump water heaters and, at inspector discretion, heat pump HVAC systems by 2028. SB 222's ban on HOA heat pump prohibitions and permit fee caps ($150 HPWH, $200 HVAC) also take effect Jan. 1, cutting install delays for California contractors.",
+    "source_url": "https://www.hvacsignal.ai/p/issue-44",
+    "impact": 1,
+    "date": "2026-12-25"
+  },
+  {
+    "id": "lawyer-tribunals-cap-filings-2026-12-25",
+    "match": [
+      "lawyer"
+    ],
+    "headline": "This week in AI, for legal · 25 December 2026",
+    "so_what": "The December 25 legal briefing reports employment tribunals in England and Wales capped the length of every filing because AI is flooding them with long documents, and now require each witness statement to confirm AI did not shape its substance; it also notes Harvey's own benchmark finds leading models produce complete legal work less than 25% of the time, and Wolters Kluwer bought a second legal AI start-up for up to €30M. Lawyers face new filing limits and AI-disclosure duties while AI output still needs full human verification.",
+    "source_url": "https://insights.flank.ai/briefings/",
+    "impact": -1,
+    "date": "2026-12-25"
+  },
+  {
+    "id": "mathematician-ai-changed-math-forever-2026-12-22",
+    "match": [
+      "mathematician"
+    ],
+    "headline": "How 2026 changed math forever",
+    "so_what": "Scientific American's December 22 review documents AI going in one year from exceptional-high-school level to machine proofs of problems experts expected to take decades — including a Claude-assisted proof of the Riemann hypothesis in November — with AI-generated proofs so complex most mathematicians cannot follow them. The mathematician's role is shifting from producing proofs to verifying, interpreting and directing machine mathematics.",
+    "source_url": "https://www.scientificamerican.com/article/how-2026-changed-math-forever/",
+    "impact": -2,
+    "date": "2026-12-22"
+  },
+  {
+    "id": "nurse-ai-scheduling-timpani-2026-12-22",
+    "match": [
+      "nurse"
+    ],
+    "headline": "Nurses Push Back on Hospital AI Scheduling Tools",
+    "so_what": "The Guardian reported Dec 22 that an AI scheduling tool at a Fort Walton, Florida hospital assigned nurses up to 15 patients and six 12-hour days in a row, and NNU's survey of 256 HCA nurses found most said staffing got worse under Palantir-built Timpani. For nurses, AI is arriving first as a staffing/scheduling layer that cuts floor coverage and control over their own time, not as a clinical helper.",
+    "source_url": "http://nurseforge.ai/articles/nurses-push-back-on-ai-scheduling",
+    "impact": -2,
+    "date": "2026-12-22"
+  },
+  {
+    "id": "nurse-practitioner-kaiser-ai-strike-protections-2026-12-24",
+    "match": [
+      "nurse practitioner"
+    ],
+    "headline": "Nurses Push Back Against AI Use In Hospitals",
+    "so_what": "The California Nurses Association, representing about 25,000 nurses and nurse practitioners at 22 Kaiser facilities, struck for contractual AI protections including safeguards against liability stemming from AI-related medical errors. For NPs, whose diagnoses and orders carry direct liability, who bears the risk when an AI tool errs is now a contract question, not a hypothetical.",
+    "source_url": "https://www.blackenterprise.com/nurses-push-back-against-ai-in-hospitals/",
+    "impact": -1,
+    "date": "2026-12-24"
+  },
+  {
+    "id": "penetration-tester-papercut-ai-attacks-2026-12-24",
+    "match": [
+      "penetration tester"
+    ],
+    "headline": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "so_what": "The exploit chains were found by Anthropic's security research lab and external experts using AI-assisted exploration to identify and reproduce exploits in a lab — AI-assisted offensive research is now how real zero-day chains are being surfaced.",
+    "source_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "impact": 1,
+    "date": "2026-12-24"
+  },
+  {
+    "id": "pentester-papercut-ai-attacks-2026-12-24",
+    "match": [
+      "pentester"
+    ],
+    "headline": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "so_what": "Attackers are using AI techniques to reverse-engineer patches within 24–48 hours, per PaperCut — pentesters who can chain flaws and weaponise patch diffs are the skillset both sides are racing on.",
+    "source_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "impact": 1,
+    "date": "2026-12-24"
+  },
+  {
+    "id": "personal-assistant-always-on-agents-2026-12-25",
+    "match": [
+      "personal assistant"
+    ],
+    "headline": "AI Agents in December 2026: Skydive, Dots, Gemini Agent and the Always-On Future",
+    "so_what": "Published December 25 (tested December 22), the review concludes every major lab has now shipped an always-on agent — ChatGPT Dots delivering morning briefings and monitoring tasks, Gemini Agent working across Gmail/Calendar/Drive, Claude Duet producing background work — and that 'the question is no longer whether AI can answer your question, it is whether AI can do your job while you sleep.' Scheduling, monitoring, briefings and document prep, the core PA stack, are now built into consumer subscriptions.",
+    "source_url": "https://www.aigradelab.com/en/blog/ai-agents-revolution-december-2026",
+    "impact": -3,
+    "date": "2026-12-25"
+  },
+  {
+    "id": "pharmacist-medicare-test-and-treat-2026-12-27",
+    "match": [
+      "pharmacist"
+    ],
+    "headline": "US pharmacy reform package heads to Trump's desk",
+    "so_what": "Congress sent Trump a package under which, from January 2029, Medicare will pay pharmacists directly to test and treat Covid-19, flu, RSV and strep where state law allows, at 85% of the physician fee schedule — the first direct Medicare payment for pharmacist clinical services of this kind. The package also bans PBM spread pricing in Medicaid managed care, improving pharmacy reimbursement.",
+    "source_url": "https://www.pharmawire.org/latest-news/us-pharmacy-reform-package-heads-to-trumps-desk",
+    "impact": 2,
+    "date": "2026-12-27"
+  },
+  {
+    "id": "plumber-healthy-h2o-act-2026-12-22",
+    "match": [
+      "plumber"
+    ],
+    "headline": "Healthy H2O Act Included in 2026 Farm Bill",
+    "so_what": "Contractor Magazine, published 2026-12-22, reports Congress passed the Healthy Drinking Water Affordability Act as part of the 2026 Farm Bill. It will provide financial assistance for water quality testing and certified treatment technologies to households and eligible child care facilities on private wells and small community water systems.",
+    "source_url": "https://www.contractormag.com/around-the-web/news/55426747/healthy-h2o-act-included-in-2026-farm-bill",
+    "impact": 1,
+    "date": "2026-12-22"
+  },
+  {
+    "id": "private-equity-solomon-urges-managers-sell-assets-2026-12-28",
+    "match": [
+      "private equity"
+    ],
+    "headline": "Goldman Sachs CEO David Solomon urges private equity managers to stop blaming markets and sell assets",
+    "so_what": "About 25% of US PE-backed businesses have now been held eight years or longer, distributions fell to 9% of NAV in the first half, and only 98 US IPOs of $50M+ priced in 2026 as AI fears hit software valuations. PE professionals face an exit backlog where value now comes from forcing sales, secondaries (projected record $250B) and continuation vehicles rather than waiting for better markets.",
+    "source_url": "https://www.dimsumdaily.hk/goldman-sachs-ceo-david-solomon-urges-private-equity-managers-to-stop-blaming-markets-and-sell-assets/",
+    "impact": -2,
+    "date": "2026-12-28"
+  },
+  {
+    "id": "product-designer-builder-titles-2026-12-22",
+    "match": [
+      "product designer"
+    ],
+    "headline": "Why Product Design Jobs Are Shifting to AI Builder Titles",
+    "so_what": "59% of 1,478 surveyed designers/builders had built a tool or app with AI in six months, and 'Product Builder / Design Builder / AI Builder' postings are appearing where Product Designer postings used to sit; among design engineers 81% say at least half their building time is AI-generated code.",
+    "source_url": "https://interfacewire.com/articles/59-of-designers-have-shipped-ai-built-tools-as-builder-titles-spread",
+    "impact": -2,
+    "date": "2026-12-22"
+  },
+  {
+    "id": "product-manager-builder-titles-2026-12-22",
+    "match": [
+      "product manager"
+    ],
+    "headline": "Why Product Design Jobs Are Shifting to AI Builder Titles",
+    "so_what": "LinkedIn replaced its Associate Product Manager program with an Associate Product Builder program, and Amazon/Meta are testing 'builder' titles — the PM spec-writing handoff is collapsing as PMs are expected to assemble working prototypes with AI tools themselves.",
+    "source_url": "https://interfacewire.com/articles/59-of-designers-have-shipped-ai-built-tools-as-builder-titles-spread",
+    "impact": -1,
+    "date": "2026-12-22"
+  },
+  {
+    "id": "radar-2026-12-26-product-manager-g77ok5",
+    "match": [
+      "product manager"
+    ],
+    "headline": "Hiring Tempo (срез на 26.12) — открытые вакансии −4,9% за 3 месяца у tech-панели, remote — только 10,5%, на 1 product-вакансию ~14 engineering",
+    "so_what": "фиксированная панель 422 компаний (читаются ежедневно с 20.09.2026, перекос в tech): ~35 100 открытых вакансий в первую неделю → ~33 400 на неделе по 26.12, −4,9%; ~220 компаний сократили список, ~170 — нарастили (медленный широкий спад, не один работодатель). Широкая панель 960 компаний с 01.12: −0,9% за 4 недели — картина спокойнее. Внутри панели: hardware/robotics компании +24% открытых вакансий (~4 600 → ~5 700; Lucid Motors, Pure Storage, Skydio), AI-компании почти flat (~5 500 → ~5 400), Anthropic ~620 → ~730, Cloudflare ~375 → ~535, Cognition ~100 → ~185. Срез 26.12 по 4 907 компаниям: ",
+    "source_url": "",
+    "impact": -1,
+    "date": "2026-12-26"
+  },
+  {
+    "id": "psychiatrist-ghost-networks-jama-2026-12-23",
+    "match": [
+      "psychiatrist"
+    ],
+    "headline": "Access to Psychiatrists and Psychologists in Affordable Care Act Marketplace Plans",
+    "so_what": "The same JAMA Psychiatry study found only 10.7% of evaluable calls to in-network psychiatrists produced an appointment offer, with a mean wait of 52.2 days and directory inaccuracies in 73.8% of calls. Scarcity of reachable psychiatrists is now published evidence, strengthening the position of psychiatrists who keep access open.",
+    "source_url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2858008",
+    "impact": 1,
+    "date": "2026-12-23"
+  },
+  {
+    "id": "psychiatrist-comp360-psilocybin-priority-review-2026-12-27",
+    "match": [
+      "psychiatrist"
+    ],
+    "headline": "FDA accepts a synthetic psilocybin application for treatment-resistant depression and plans to decide early",
+    "so_what": "Compass Pathways announced Dec 23 that the FDA accepted its COMP360 synthetic psilocybin application for treatment-resistant depression under priority review, with a July 4, 2027 action date, no potential review issues identified and no advisory committee planned. If approved, it would be the first classic psychedelic treatment for TRD, delivered in multi-hour supervised sessions — a new psychiatrist-led treatment modality.",
+    "source_url": "https://physicianintheloop.org/posts/2026-12-27/#item-3",
+    "impact": 1,
+    "date": "2026-12-27"
+  },
+  {
+    "id": "psychologist-ghost-networks-jama-2026-12-23",
+    "match": [
+      "psychologist"
+    ],
+    "headline": "Access to Psychiatrists and Psychologists in Affordable Care Act Marketplace Plans",
+    "so_what": "A JAMA Psychiatry secret-shopper study of 6,488 calls found only 10.3% of evaluable calls to in-network psychologists produced an appointment offer, with a mean wait of 40.8 days and directory inaccuracies in 74.6% of calls. Demand for psychologists far exceeds reachable supply — psychologists who are actually findable and bookable capture the unmet demand.",
+    "source_url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2858008",
+    "impact": 1,
+    "date": "2026-12-23"
+  },
+  {
+    "id": "radiation-therapist-sudan-radiotherapy-resumes-2026-12-23",
+    "match": [
+      "radiation therapist"
+    ],
+    "headline": "Sudan resumes radiotherapy with IAEA support",
+    "so_what": "Sudan's National Cancer Institute in Wad Madani restarted radiotherapy on December 20 after a gap of more than three years, on two refurbished machines with new cobalt-60 sources, recommissioning and staff training under the IAEA's Rays of Hope initiative; it is now the country's only operating radiotherapy centre, with up to 10,000 patients a year expected. Restoring treatment capacity creates direct demand for trained radiation therapists and recommissioning skills.",
+    "source_url": "https://www.auntminnie.com/clinical-news/radiation-oncology-therapy/news/16582809/sudan-resumes-radiotherapy-with-iaea-support",
+    "impact": 1,
+    "date": "2026-12-23"
+  },
+  {
+    "id": "realtor-stale-listings-2026-12-27",
+    "match": [
+      "realtor",
+      "real estate agent",
+      "real estate"
+    ],
+    "headline": "Stale Listings Are 69% Less Likely to Get Tours, Redfin Finds",
+    "so_what": "Redfin says buyers are 69% less likely to tour a stale listing than a fresh one, and list price decides which buyers see a home at all. For realtors, pricing right and refreshing stale listings in week one is now measurably decisive, not cosmetic.",
+    "source_url": "https://www.themagichand.io/blog",
+    "impact": -1,
+    "date": "2026-12-27"
+  },
+  {
+    "id": "realtor-zillow-respa-lawsuit-2026-12-25",
+    "match": [
+      "realtor",
+      "real estate agent",
+      "real estate"
+    ],
+    "headline": "Zillow RESPA Lawsuit Over Preferred Agent Steering Moves Forward",
+    "so_what": "A federal judge ruled homebuyers adequately pleaded a RESPA claim over Zillow Preferred leads and Zillow Home Loans referrals. Agents buying portal leads face more legal and platform risk around how those leads are steered.",
+    "source_url": "https://www.themagichand.io/blog",
+    "impact": -1,
+    "date": "2026-12-25"
+  },
+  {
+    "id": "radar-2026-12-24-realtor-18prxt7",
+    "match": [
+      "realtor",
+      "real estate agent",
+      "real estate"
+    ],
+    "headline": "Белый дом — президентский меморандум против офшоринга white-collar jobs: оценка за 45 дней, procurement-обзор за 90 дней, пример — Kroger",
+    "so_what": "свежее — НЕ план Kroger (он из октября, в логе с 21.11; заморозка PERM DOL — сигнал сводки 10.12), а эскалация на президентский уровень. Меморандум сам ничего не запрещает: (1) председатель CEA с Commerce и Labor за 45 дней (~07.02.2027) даёт оценку масштаба, причин и потерь занятости/зарплат от офшоринга white-collar jobs, с разбивкой по отраслям и профессиям; (2) за 90 дней (~24.03.2027) — обзор, можно ли полномочиями по Federal Property and Administrative Services Act 1949 сдерживать/запрещать офшоринг у федеральных подрядчиков и субподрядчиков, с рекомендациями вплоть до Executive Order. Т",
+    "source_url": "",
+    "impact": 0,
+    "date": "2026-12-24"
+  },
+  {
+    "id": "registered-nurse-push-back-ai-hospitals-2026-12-24",
+    "match": [
+      "registered nurse"
+    ],
+    "headline": "Nurses Push Back Against AI Use In Hospitals",
+    "so_what": "About 25,000 Kaiser Permanente nurses and nurse practitioners struck Dec 21 demanding contractual protections on AI: patient-data safeguards, limits on liability for AI-related errors, and the right to reject technology deemed unsafe. Registered nurses who can name and negotiate these protections are shaping the terms under which hospital AI is deployed.",
+    "source_url": "https://www.blackenterprise.com/nurses-push-back-against-ai-in-hospitals/",
+    "impact": -1,
+    "date": "2026-12-24"
+  },
+  {
+    "id": "soc-analyst-w3c-validator-breach-2026-12-28",
+    "match": [
+      "soc analyst"
+    ],
+    "headline": "W3C Resets Passwords After HTML Validator Breach",
+    "so_what": "W3C reset all account passwords after an attacker used a CVSS 9.8 flaw in its public HTML validator to move laterally for 32 hours using found SSH keys and passwords; W3C discovered a second, smaller intrusion on Dec 26. Detection came from an alert on an access token W3C hadn't created — a textbook SOC detection-and-segmentation lesson.",
+    "source_url": "https://www.esecurityplanet.com/threats/news-w3c-password-reset-html-validator-breach/",
+    "impact": 1,
+    "date": "2026-12-28"
+  },
+  {
+    "id": "software-developer-devin-iphone-ipad-2026-12-22",
+    "match": [
+      "software developer"
+    ],
+    "headline": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "so_what": "Devin now runs cloud coding sessions from a phone, pings the developer for input, and can review and merge PRs — the developer's job shifts further from writing code to directing and approving an agent's work.",
+    "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "impact": -2,
+    "date": "2026-12-22",
+    "kind": "tool"
+  },
+  {
+    "id": "sonographer-autonomous-sonography-isman-2026-12-23",
+    "match": [
+      "sonographer"
+    ],
+    "headline": "Could a dual LLM system make autonomous sonography trustworthy?",
+    "so_what": "A Nature Biomedical Engineering study of IS-MAN, a dual-LLM robotic ultrasound system, achieved a 91.7% scanning success rate in 301 participants and beat junior radiologists on scanning completeness and image quality, though it remains a supervised research system. This is the first large clinical evidence that the physical scanning task itself — not just image reading — can be partly automated.",
+    "source_url": "https://www.healthcareitnews.com/news/could-dual-llm-system-make-autonomous-sonography-trustworthy",
+    "impact": -2,
+    "date": "2026-12-23"
+  },
+  {
+    "id": "supply-chain-analyst-jpmorgan-chip-rules-2026-12-25",
+    "match": [
+      "supply chain analyst"
+    ],
+    "headline": "JPMorgan Research Report Interpretation: With U.S.-China chip rules tightening and the trade agreement weakening, the short-term truce is unlikely to reverse the trend of supply chain fragmentation.",
+    "so_what": "Published 2026-12-25, the article reports JPMorgan's December 23 report: Congress passed the Export Control Modernization Act (recorded December 22, with case-by-case chip licensing and a 50% shipment cap for China) and the Connected Vehicle Security Act (enacted December 22), while China retains rare-earth licensing leverage. JPMorgan warns supply chain fragmentation risk continues to rise and parallel chains may raise costs without removing shared bottlenecks.",
+    "source_url": "https://news.platform.elebank.com/en/post/1008321339/jpmorgan-research-report-interpretation-with-us-china-chip-rules-tightening",
+    "impact": -1,
+    "date": "2026-12-25"
+  },
+  {
+    "id": "teacher-pangram-detector-4-2-2026-12-23",
+    "match": [
+      "teacher"
+    ],
+    "headline": "Pangram Labs' December 23 release of detector version 4.2",
+    "so_what": "The education briefing reports Pangram Labs released AI text detector version 4.2 on December 23, with company tests showing a false-negative rate of 0.3% versus 48% for the previous version and fewer human texts flagged as AI. Teachers get a measurably more trustworthy detector, though the briefing stresses it is still no substitute for a follow-up oral check with the student.",
+    "source_url": "https://brief.stonearch.ai/education",
+    "impact": 1,
+    "date": "2026-12-23",
+    "kind": "tool"
+  },
+  {
+    "id": "telemarketers-anti-robocall-42-percent-2026-12-27",
+    "match": [
+      "telemarketers"
+    ],
+    "headline": "Only 42 Percent of US Phone Companies Fully Installed Anti-Robocall Tech, and Spam Calls Still Top 2 Billion a Month",
+    "so_what": "Published December 27 (reporting Engadget, December 26): only 4,853 of nearly 11,500 FCC-registered phone companies have fully installed anti-robocall/caller-ID authentication — 42%, down from 44% in 2025 — while spam stays at ~2.1 billion calls a month. For legitimate telemarketers, unauthenticated routes still let spoofed calls through and put compliant callers at risk of being lumped in with spam labels and blocking.",
+    "source_url": "http://musejournal.genz.wiki/blog/only-42-percent-of-us-phone-companies-fully-installed-anti-robocall-tech-and-spam-calls-st",
+    "impact": -1,
+    "date": "2026-12-27"
+  },
+  {
+    "id": "translator-metareal-three-tasks-2026-12-24",
+    "match": [
+      "translator"
+    ],
+    "headline": "A Japanese firm told employees they can now only do 3 things at work. Everything else goes to AI.",
+    "so_what": "Tokyo-based translation firm MetaReal formally implemented a 'work prohibition order' on Tuesday (announced December 22, reported December 24): staff at MetaReal and Rozetta may only identify problems, make decisions, and do direct people work — everything else, including drafting and editing, must go to AI, with unapproved human work marked down in reviews. A translation company itself is removing translators from the translation-adjacent work.",
+    "source_url": "https://www.techculture.live/articles/a-japanese-firm-told-employees-they-can-now-only-do-3-things-at-work-everything-else-goes-to-ai-my15k8vf",
+    "impact": -3,
+    "date": "2026-12-24"
+  },
+  {
+    "id": "translator-transdocia-offline-2026-12-22",
+    "match": [
+      "translator"
+    ],
+    "headline": "Ambeteco Launches Transdocia Offline AI Translator Following Kickstarter Success",
+    "so_what": "Released December 22, Transdocia is an offline AI desktop translator for 54 languages (58 variants) that runs open-weight models locally with no server uploads, aimed at confidential, NDA-bound, legal, medical and research documents. The privacy objection that kept sensitive documents with human translators now has a cheap local-tool answer.",
+    "source_url": "https://canadianbusinesstoday.com/article/962706190-ambeteco-launches-transdocia-offline-ai-translator-following-kickstarter-success",
+    "impact": -1,
+    "date": "2026-12-22",
+    "kind": "tool"
   }
 ];
